@@ -10,7 +10,7 @@
   <a href="https://github.com/sondreskarsten/norwegian-laws/actions/workflows/deploy.yml"><img alt="Build" src="https://github.com/sondreskarsten/norwegian-laws/actions/workflows/deploy.yml/badge.svg"></a>
   <a href="https://github.com/sondreskarsten/norwegian-laws/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/sondreskarsten/norwegian-laws?label=updated&color=2780e3"></a>
   <img alt="Coverage" src="https://img.shields.io/badge/coverage-4%2C204_documents-2780e3">
-  <img alt="Amendments" src="https://img.shields.io/badge/dated_amendments-39%2C464-ba0c2f">
+  <img alt="Amendments" src="https://img.shields.io/badge/dated_amendments-39%2C478-ba0c2f">
   <img alt="Feeds" src="https://img.shields.io/badge/atom_feeds-2%2C627-7a92b8">
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/code-MIT-success"></a>
   <img alt="Data license" src="https://img.shields.io/badge/data-NLOD_2.0-blue">
@@ -52,11 +52,11 @@ The most recently published lover and forskrifter from Norsk Lovtidend, auto-upd
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-11-30 | Forskrift om endring i forskrift om elsertifikater | [`forskrift/2011-12-16-1398`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2011-12-16-1398.html) |
-| 2026-11-30 | Forskrift om endring i forskrift om bygging av flyttbare innretning… | [`forskrift/1987-09-04-856`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1987-09-04-856.html) [`forskrift/1993-12-22-1239`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1993-12-22-1239.html) [`forskrift/1984-01-31-227`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1984-01-31-227.html) |
-| 2026-11-30 | Forskrift om endring i forskrift om eksport av forsvarsmateriell, f… | [`forskrift/2013-06-19-718`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2013-06-19-718.html) |
-| 2026-11-30 | Forskrift om endring i forskrift om tilskudd til naturrestaurering | [`forskrift/2025-11-02-2228`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-11-02-2228.html) |
-| 2026-11-30 | Endr. i våpenforskrifta | [`forskrift/2021-05-07-1452`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2021-05-07-1452.html) |
+| 2026-12-01 | Endr. i naturgassforskriften | [`forskrift/2003-11-14-1342`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2003-11-14-1342.html) |
+| 2026-12-01 | Endr. i regnskapsførerforskriften | [`forskrift/2022-12-16-2270`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2022-12-16-2270.html) |
+| 2026-12-01 | Endr. i finansforetaksforskriften | [`forskrift/2016-12-09-1502`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-12-09-1502.html) |
+| 2026-12-01 | Endr. i CRR/CRD-forskriften og finansforetaksforskriften | [`forskrift/2014-08-22-1097`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2014-08-22-1097.html) [`forskrift/2016-12-09-1502`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-12-09-1502.html) |
+| 2026-12-01 | Endr. i brann- og redningsvesenforskriften | [`forskrift/2021-09-15-2755`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2021-09-15-2755.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ---
@@ -152,7 +152,7 @@ Pick a law, pick two versions, see exactly what changed. Word-level diff in the 
 |---|---|
 | 📜 **Complete coverage** | All 783 formal laws + 3,421 central regulations |
 | 🔔 **Per-law Atom feeds** | 2,627 subscribable feeds — one per law/forskrift with amendments, plus 35 rettsområde and 16 ministry feeds |
-| 🕰️ **Backdated git history** | 39,464 amendment acts as backdated commits, with commit date = ikrafttredelse |
+| 🕰️ **Backdated git history** | 39,478 amendment acts as backdated commits, with commit date = ikrafttredelse |
 | 📑 **Endringshistorikk per paragraf** | Per-law amendment timeline ([example](https://sondreskarsten.github.io/norwegian-laws/historie/regnskapsloven.html)) plus 13,700+ per-paragraph history pages ([example: § 7-25](https://sondreskarsten.github.io/norwegian-laws/historikk/lov-1998-07-17-56/para-7-25.html)) |
 | 🔍 **Full-text search** | Searches title, body, refid, and common abbreviations (`aml`, `pbl`, `rskl`) |
 | 📊 **Cross-version diff** | Browser-based diff between any two yearly snapshots (`v2001`–`v2027`) |
