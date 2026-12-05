@@ -10,7 +10,7 @@
   <a href="https://github.com/sondreskarsten/norwegian-laws/actions/workflows/deploy.yml"><img alt="Build" src="https://github.com/sondreskarsten/norwegian-laws/actions/workflows/deploy.yml/badge.svg"></a>
   <a href="https://github.com/sondreskarsten/norwegian-laws/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/sondreskarsten/norwegian-laws?label=updated&color=2780e3"></a>
   <img alt="Coverage" src="https://img.shields.io/badge/coverage-4%2C204_documents-2780e3">
-  <img alt="Amendments" src="https://img.shields.io/badge/dated_amendments-39%2C488-ba0c2f">
+  <img alt="Amendments" src="https://img.shields.io/badge/dated_amendments-39%2C496-ba0c2f">
   <img alt="Feeds" src="https://img.shields.io/badge/atom_feeds-2%2C627-7a92b8">
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/code-MIT-success"></a>
   <img alt="Data license" src="https://img.shields.io/badge/data-NLOD_2.0-blue">
@@ -52,11 +52,11 @@ The most recently published lover and forskrifter from Norsk Lovtidend, auto-upd
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-12-03 | Biavlsforskriften | [`forskrift/2001-04-18-426`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2001-04-18-426.html) |
-| 2026-12-03 | Endr. i CRR/CRD-forskriften | [`forskrift/2014-08-22-1097`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2014-08-22-1097.html) |
-| 2026-12-03 | Endr. i innkrevingsforskriften | [`forskrift/2025-07-01-1396`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-07-01-1396.html) |
-| 2026-12-02 | Særavgiftsforskriften | [`forskrift/1975-12-16-1`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1975-12-16-1.html) [`forskrift/1986-07-02-1430`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1986-07-02-1430.html) [`forskrift/1986-07-04-1433`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1986-07-04-1433.html) … |
-| 2026-12-02 | Endr. i sivilforsvarsforskriften | [`forskrift/2022-02-14-253`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2022-02-14-253.html) |
+| 2026-12-04 | Forskrift om endring i forskrift om brukerfinansiering av Parkering… | [`forskrift/2016-12-20-1787`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-12-20-1787.html) |
+| 2026-12-04 | Forskrift om endring i forskrift om bruk av kjøretøy | [`forskrift/1990-01-25-92`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1990-01-25-92.html) |
+| 2026-12-04 | Endr. i CRR/CRD-forskriften | [`forskrift/2014-08-22-1097`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2014-08-22-1097.html) |
+| 2026-12-04 | Forskrift om medlemspremie i pensjonstrygden for fiskere for 2027 | [`forskrift/2025-11-28-2354`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-11-28-2354.html) |
+| 2026-12-04 | Endr. i eForvaltningsforskriften | [`forskrift/2004-06-25-988`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2004-06-25-988.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ---
@@ -152,7 +152,7 @@ Pick a law, pick two versions, see exactly what changed. Word-level diff in the 
 |---|---|
 | 📜 **Complete coverage** | All 783 formal laws + 3,421 central regulations |
 | 🔔 **Per-law Atom feeds** | 2,627 subscribable feeds — one per law/forskrift with amendments, plus 35 rettsområde and 16 ministry feeds |
-| 🕰️ **Backdated git history** | 39,488 amendment acts as backdated commits, with commit date = ikrafttredelse |
+| 🕰️ **Backdated git history** | 39,496 amendment acts as backdated commits, with commit date = ikrafttredelse |
 | 📑 **Endringshistorikk per paragraf** | Per-law amendment timeline ([example](https://sondreskarsten.github.io/norwegian-laws/historie/regnskapsloven.html)) plus 13,700+ per-paragraph history pages ([example: § 7-25](https://sondreskarsten.github.io/norwegian-laws/historikk/lov-1998-07-17-56/para-7-25.html)) |
 | 🔍 **Full-text search** | Searches title, body, refid, and common abbreviations (`aml`, `pbl`, `rskl`) |
 | 📊 **Cross-version diff** | Browser-based diff between any two yearly snapshots (`v2001`–`v2027`) |
