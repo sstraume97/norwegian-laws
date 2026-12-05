@@ -3,10 +3,21 @@
   <title>Arbeids- og inkluderingsdepartementet — endringer</title>
   <link href="https://sondreskarsten.github.io/norwegian-laws/feeds/dept-arbeids--og-inkluderingsdepartementet.xml" rel="self"/>
   <link href="https://sondreskarsten.github.io/norwegian-laws/"/>
-  <updated>2026-12-04T03:09:39Z</updated>
+  <updated>2026-12-05T10:35:43Z</updated>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/dept-arbeids--og-inkluderingsdepartementet.xml</id>
   <author><name>Lovtidend</name></author>
   <subtitle>Endringer i lover og forskrifter under Arbeids- og inkluderingsdepartementet</subtitle>
+<entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2025-11-28-2354/forskrift/2026-12-04-2640</id>
+  <title>Forskrift om medlemspremie i pensjonstrygden for fiskere for 2027</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-11-28-2354.html"/>
+  <updated>2026-12-04T00:00:00Z</updated>
+  <summary>Ikrafttredelse: 2027-01-01, med virkning fra og med første hele premieuke i 2027
+Departement: Arbeids- og inkluderingsdepartementet
+Endrer: forskrift/2025-11-28-2354
+Lovtidend: 2026-1388
+Hjemmel:Fastsatt ved kgl.res. 4. desember 2026 med hjemmel i lov 28. juni 1957 nr. 12 om pensjonstrygd for fiskere § 16 nr. 1. Fremmet av Arbeids- og inkluderingsdepartementet.</summary>
+</entry>
 <entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/1997-02-28-19/forskrift/2026-11-27-2509</id>
   <title>Endring av delt ikraftsetting av lov 10. juni 2025 nr. 30 om endringer i folketrygdloven (yrkessykdommer og elektronisk melding av yrkesskade)</title>
@@ -577,18 +588,5 @@ Departement: Arbeids- og inkluderingsdepartementet
 Endrer: forskrift/2005-12-16-1566
 Lovtidend: 2026-0851
 Hjemmel:Fastsatt av Arbeids- og inkluderingsdepartementet 26. juni 2026 med hjemmel i lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven) § 1-7 fjerde ledd.</summary>
-</entry>
-<entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2009-10-15-1286/forskrift/2026-06-25-1375</id>
-  <title>Endr. i utlendingsforskriften</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2009-10-15-1286.html"/>
-  <updated>2026-06-29T00:00:00Z</updated>
-  <category term="§ 19-5b" label="§ 19-5b"/>
-  <summary>Ikrafttredelse: 2026-06-25
-Departement: Arbeids- og inkluderingsdepartementet
-Endrer: forskrift/2009-10-15-1286
-Lovtidend: 2026-0822
-Berørte paragrafer: § 19-5b
-Hjemmel:Fastsatt av Arbeids- og inkluderingsdepartementet 25. juni 2026 med hjemmel i lov 15. mai 2008 nr. 35 om utlendingers adgang til riket og deres opphold her (utlendingsloven) § 109 fjerde ledd, jf. delegeringsvedtak 9. oktober 2009 nr. 1260 og omorganiseringsvedtak 18. desember 2009 nr. 1582,</summary>
 </entry>
 </feed>

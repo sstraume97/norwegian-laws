@@ -3,10 +3,21 @@
   <title>Kunnskapsdepartementet — endringer</title>
   <link href="https://sondreskarsten.github.io/norwegian-laws/feeds/dept-kunnskapsdepartementet.xml" rel="self"/>
   <link href="https://sondreskarsten.github.io/norwegian-laws/"/>
-  <updated>2026-12-04T03:09:39Z</updated>
+  <updated>2026-12-05T10:35:43Z</updated>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/dept-kunnskapsdepartementet.xml</id>
   <author><name>Lovtidend</name></author>
   <subtitle>Endringer i lover og forskrifter under Kunnskapsdepartementet</subtitle>
+<entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2019-09-23-1468/forskrift/2026-03-13-2635</id>
+  <title>Forskrift om opptak, studier og eksamen ved Høyskolen for Ledelse og Teologi</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2019-09-23-1468.html"/>
+  <updated>2026-12-04T00:00:00Z</updated>
+  <summary>Ikrafttredelse: 2026-03-13
+Departement: Kunnskapsdepartementet
+Endrer: forskrift/2019-09-23-1468
+Lovtidend: 2026-1384
+Hjemmel:Fastsatt av styret ved Høyskolen for Ledelse og Teologi 13. mars 2026 med hjemmel i lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 17-3 og forskrift 28. juni 2024 nr. 1392 til universitets- og høyskoleloven (universitets- og høyskoleforskriften).</summary>
+</entry>
 <entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2025-09-11-1850/forskrift/2026-12-01-2594</id>
   <title>Endr. i opptaksforskrifta</title>
@@ -680,16 +691,5 @@ Departement: Kunnskapsdepartementet
 Endrer: lov/2003-07-04-84,lov/2005-06-17-64,lov/2023-06-09-30,lov/2025-06-20-100,lov/2025-06-20-99
 Lovtidend: 2026-0636
 Prop. 79 L (2025–2026), Innst. 356 L (2025–2026), Lovvedtak 67 (2025–2026). Stortingets første og andre gangs behandling hhv. 4. og 8. juni 2026. Fremmet av Kunnskapsdepartementet.</summary>
-</entry>
-<entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2024-03-08-9/forskrift/2026-06-19-1141</id>
-  <title>Ikraftsetting av lov 19. juni 2026 nr. 60 om endringer i universitets- og høyskoleloven mv. (egenbetaling, advokatutgifter)</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-2024-03-08-9.html"/>
-  <updated>2026-06-19T00:00:00Z</updated>
-  <summary>Ikrafttredelse: 2026-08-01
-Departement: Kunnskapsdepartementet
-Endrer: lov/2005-06-03-37,lov/2024-03-08-9
-Lovtidend: 2026-0726
-Hjemmel:Fastsatt ved kgl.res. 19. juni 2026 med hjemmel i lov 19. juni 2026 nr. 60 om endringer i universitets- og høyskoleloven mv. (egenbetaling, advokatutgifter) del III. Fremmet av Kunnskapsdepartementet.</summary>
 </entry>
 </feed>
