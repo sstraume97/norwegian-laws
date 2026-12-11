@@ -3,21 +3,10 @@
   <title>Forurensninger, klima og utslipp — endringer</title>
   <link href="https://sondreskarsten.github.io/norwegian-laws/feeds/topic-forurensninger-klima-og-utslipp.xml" rel="self"/>
   <link href="https://sondreskarsten.github.io/norwegian-laws/"/>
-  <updated>2026-12-10T16:47:17Z</updated>
+  <updated>2026-12-11T17:59:31Z</updated>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/topic-forurensninger-klima-og-utslipp.xml</id>
   <author><name>Lovtidend</name></author>
   <subtitle>Endringer i lover og forskrifter innen Forurensninger, klima og utslipp</subtitle>
-<entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2003-05-09-31/lov/2026-06-19-36</id>
-  <title>Dataforvaltningsloven</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-2003-05-09-31.html"/>
-  <updated>2026-06-19T00:00:00Z</updated>
-  <summary>Ikrafttredelse: Kongen bestemmer
-Departement: Digitaliserings- og forvaltningsdepartementet
-Endrer: lov/2003-05-09-31,lov/2006-05-19-16
-Lovtidend: 2026-0679
-Prop. 54 LS (2025–2026), Innst. 387 L (2025–2026), Lovvedtak 83 (2025–2026). Stortingets første og andre gangs behandling hhv. 10. og 15. juni 2026. Fremmet av Digitaliserings- og forvaltningsdepartementet.</summary>
-</entry>
 <entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/1981-03-13-6/lov/2026-06-19-54</id>
   <title>Endringslov til klimakvoteloven og forurensningsloven</title>
@@ -28,6 +17,17 @@ Departement: Klima- og miljødepartementet
 Endrer: lov/1981-03-13-6,lov/2004-12-17-99
 Lovtidend: 2026-0671
 Prop. 82 L (2025–2026), Innst. 365 L (2025–2026), Lovvedtak 75 (2025–2026). Stortingets første og andre gangs behandling hhv. 8. og 12. juni 2026. Fremmet av Klima- og miljødepartementet.</summary>
+</entry>
+<entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2003-05-09-31/lov/2026-06-19-36</id>
+  <title>Dataforvaltningsloven</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-2003-05-09-31.html"/>
+  <updated>2026-06-19T00:00:00Z</updated>
+  <summary>Ikrafttredelse: Kongen bestemmer
+Departement: Digitaliserings- og forvaltningsdepartementet
+Endrer: lov/2003-05-09-31,lov/2006-05-19-16
+Lovtidend: 2026-0679
+Prop. 54 LS (2025–2026), Innst. 387 L (2025–2026), Lovvedtak 83 (2025–2026). Stortingets første og andre gangs behandling hhv. 10. og 15. juni 2026. Fremmet av Digitaliserings- og forvaltningsdepartementet.</summary>
 </entry>
 <entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2004-12-17-99/lov/2026-06-19-54</id>
@@ -503,9 +503,9 @@ Lovtidend: 2015-0496
 Prop.91 L (2014–2015), Innst.283 L (2014–2015), Lovvedtak 77 (2014–2015). Stortingets første og andre gangs behandling hhv. 4. og 8. juni 2015. Fremmet av Klima- og miljødepartementet.</summary>
 </entry>
 <entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/1990-12-21-72/lov/2015-06-19-65</id>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2004-12-17-99/lov/2015-06-19-65</id>
   <title>Straffelovens ikraftsettingslov</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-1990-12-21-72.html"/>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-2004-12-17-99.html"/>
   <updated>2015-06-19T00:00:00Z</updated>
   <summary>Ikrafttredelse: 2015-06-19
 Departement: Justis- og beredskapsdepartementet
@@ -514,9 +514,9 @@ Lovtidend: 2015-0544
 Prop.64 L (2014–2015), Innst.331 L (2014–2015), Lovvedtak 90 (2014–2015). Stortingets første og andre gangs behandling hhv. 10. og 15. juni 2015. Fremmet av Justis- og beredskapsdepartementet.</summary>
 </entry>
 <entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2004-12-17-99/lov/2015-06-19-65</id>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/1990-12-21-72/lov/2015-06-19-65</id>
   <title>Straffelovens ikraftsettingslov</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-2004-12-17-99.html"/>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-1990-12-21-72.html"/>
   <updated>2015-06-19T00:00:00Z</updated>
   <summary>Ikrafttredelse: 2015-06-19
 Departement: Justis- og beredskapsdepartementet
