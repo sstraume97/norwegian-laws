@@ -457,6 +457,10 @@ refid: "lov/1973-03-09-14"
 
 *Tredje og femte ledd oppheves. Fjerde ledd blir tredje ledd.*
 
+### 2026-12-11 — lov/2026-12-11-78
+
+*Nåværende annet og tredje ledd blir tredje og nytt fjerde ledd.*
+
 ## § 1
 
 ### 2002-06-21 — lov/2002-06-21-33
@@ -703,6 +707,28 @@ refid: "lov/1973-03-09-14"
 ### 2022-06-17 — lov/2022-06-17-52
 
 *§ 15 nåværende tredje ledd blir nytt fjerde ledd.*
+
+### 2026-12-11 — lov/2026-12-11-78
+
+*§ 15 annet ledd skal lyde:*
+
+> Bevillingshavere skal betale en årlig avgift for å dekke myndighetenes kostnader tilgjennomføring av Europaparlaments- og rådsdirektiv 2014/40/EUgjennomføring av protokoll 12. november 2012 mot ulovlig handel med tobakksvarertilsyn med grossister og salgssteder etter § 35 og drift og forvaltning av register over grossister og salgssteder, jf. § 35 ainformasjon og holdningsskapende arbeid overfor forbrukere om forsøpling og miljøkonsekvenser av tobakks- og nikotinprodukter.
+>
+> gjennomføring av Europaparlaments- og rådsdirektiv 2014/40/EU
+>
+> gjennomføring av protokoll 12. november 2012 mot ulovlig handel med tobakksvarer
+>
+> tilsyn med grossister og salgssteder etter § 35 og drift og forvaltning av register over grossister og salgssteder, jf. § 35 a
+>
+> informasjon og holdningsskapende arbeid overfor forbrukere om forsøpling og miljøkonsekvenser av tobakks- og nikotinprodukter.
+>
+
+### 2026-12-11 — lov/2026-12-11-78
+
+*§ 15 fjerde ledd skal lyde:*
+
+> Departementet kan gi forskrift om satser for og innbetaling av gebyrer og avgifter etter denne paragrafen.
+>
 
 ## § 16
 
@@ -967,6 +993,15 @@ refid: "lov/1973-03-09-14"
 *§ 2 tiende ledd skal lyde:*
 
 > Med nikotinprodukter forstås i denne lov ethvert produkt som inneholder nikotin, og som er beregnet for konsum ved inhalasjon, tygging, absorpsjon eller i oppløsninger, eller som inntas på annen måte, med unntak av tobakksvarer, jf. annet ledd.
+>
+
+### 2026-12-11 — lov/2026-12-11-78
+
+*§ 2 skal lyde:*
+
+> § 2.DefinisjonerI denne loven gjelder følgende definisjoner:tobakk:tobakksblader og andre naturlige, bearbeidede eller ubearbeidede deler av tobakksplanten, herunder ekspandert og rekonstituert tobakktobakksvarer:varer som kan brukes, og som helt eller delvis består av tobakk, uavhengig av om varen er genmodifisert eller ikketobakksutstyr:varer som etter sitt formål hovedsakelig benyttes i forbindelse med tobakksvarer og tobakkssurrogatertobakkssurrogat:produkt som etter sin bruksmåte tilsvarer tobakksvarer, men som ikke inneholder tobakksigarett:sammenrullet tobakk som kan brukes via forbrenning, og som er nærmere definert i artikkel 2 nr. 10 i Europaparlaments- og rådsdirektiv 2014/40/EUelektronisk sigarett:tobakkssurrogater til engangsbruk eller for gjenoppfylling som kan brukes til inntak av damp gjennom et munnstykke, eller deler av et slikt produkt, herunder en patron, en tank og utstyret uten patron eller tankgjenoppfyllingsbeholder:en beholder som inneholder væske som kan brukes til gjenoppfylling av en elektronisk sigaretturtebasert røykeprodukt:tobakkssurrogat basert på planter, urter eller frukter, som kan forbrukes gjennom en forbrenningsprosesstobakksimitasjon:produkter som etter sin utforming har en nær likhet med tobakksvarer eller tobakksutstyr, men som ikke inneholder tobakk eller tobakkssurrogatnikotinprodukter:ethvert produkt som inneholder nikotin, og som er beregnet for konsum ved inhalasjon, tygging, absorpsjon eller i oppløsninger, eller som inntas på annen måte, med unntak av tobakksvarertobakk til bruk i munnen:tobakksvarer beregnet på bruk i munnen på annen måte enn å bli inhalert eller tygget, og som helt eller delvis er framstilt av tobakk, i form av pulver, fine partikler eller enhver kombinasjon av disse formene, særlig i porsjonsposer eller porøse posersalg:overdragelse av tobakksvarer til forbruker mot vederlagengrossalg:overdragelse av tobakksvarer mot vederlag som ikke omfattes av bokstav lgrensekryssende fjernsalg:salg der forbrukeren på tidspunktet for bestilling av varen fra et detaljsalgssted er i et annet land enn der detaljsalgsstedet er etablertspesialforretning:fysisk utsalgssted som hovedsakelig selger tobakksvarer, tobakkssurrogater eller tobakksutstyrkarakteristisk aroma:en fremtredende lukt eller smak av annet enn tobakk, som følge av et tilsetningsstoff eller en kombinasjon av tilsetningsstoffer, for eksempel frukt, krydder, urter, alkohol, sukkertøy, mentol eller vanilje, og som er merkbar før eller mens tobakksvaren brukesDepartementet kan gi forskrift om hvilke produkter som skal regnes som tobakksvarer, tobakkssurrogater, tobakksimitasjoner, tobakksutstyr, elektroniske sigaretter og gjenoppfyllingsbeholdere, og nærmere kriterier for hva som menes med spesialforretning. I tvilstilfeller kan departementet avgjøre spørsmålene med bindende virkning.
+>
+> § 2.Definisjoner
 >
 
 ## § 20
@@ -1508,6 +1543,13 @@ refid: "lov/1973-03-09-14"
 > Det er forbudt å innføre eller selge sigaretter, rulletobakk og produkter med oppvarmet tobakk med karakteristisk aroma. Departementet kan i forskrift gi utfyllende bestemmelser, herunder om saksbehandlingen for vurderingen av om et produkt skal anses å ha karakteristisk aroma, og gjøre unntak fra forbudet.
 >
 
+### 2026-12-11 — lov/2026-12-11-78
+
+*§ 32 tredje ledd skal lyde:*
+
+> Departementet kan i forskrift fastsette gebyrer for myndighetenes arbeid med og kontroll av ingredienser og utslippsmålinger som ikke dekkes av avgiften i § 15 annet ledd bokstav a.
+>
+
 ## § 32 a
 
 ### 2023-12-20 — lov/2023-12-20-107
@@ -1588,6 +1630,15 @@ refid: "lov/1973-03-09-14"
 > Med nye tobakks- og nikotinprodukter forstås produkter som er brakt i omsetning etter 19. mai 2014 og som ikke faller inn under følgende kategorier: sigaretter, rulletobakk, pipetobakk, vannpipetobakk, sigarer, sigarillos, tyggetobakk, nesetobakk eller snus.
 >
 > Helsedirektoratet skal ta stilling til en søknad om godkjenning av et nytt produkt senest innen seks måneder. Produktet anses ikke for godkjent selv om saksbehandlingstiden er utløpt.
+>
+
+### 2026-12-11 — lov/2026-12-11-78
+
+*§ 34 d skal lyde:*
+
+> § 34 d.Godkjenningsordning for nye tobakks- og nikotinprodukterDet er forbudt å innføre, selge eller overlate til andre nye tobakks- eller nikotinprodukter uten at produktet er godkjent av Helsedirektoratet.Med nye tobakks- og nikotinprodukter forstås produkter som er brakt i omsetning etter 19. mai 2014, og som ikke faller inn under følgende kategorier: sigaretter, rulletobakk, pipetobakk, vannpipetobakk, sigarer, sigarillos, tyggetobakk, nesetobakk eller tobakk til bruk i munnen.Helsedirektoratet skal ta stilling til en søknad om godkjenning av et nytt produkt senest innen seks måneder. Produktet anses ikke for godkjent selv om saksbehandlingstiden er utløpt.Departementet kan gi forskrift om vilkår for godkjenning, nødvendig dokumentasjon, krav om undersøkelser, rapporteringsplikter, gebyrer for godkjenning og tilsynsavgift.
+>
+> § 34 d.Godkjenningsordning for nye tobakks- og nikotinprodukter
 >
 
 ## § 35
@@ -1927,6 +1978,10 @@ refid: "lov/1973-03-09-14"
 > § 7 andre ledd, § 29 femte ledd første og andre punktum, § 35 fjerde ledd første og andre punktum, § 36 b tredje ledd første og andre punktum og § 37 a tredje ledd første punktum
 >
 
+### 2026-12-11 — lov/2026-12-11-78
+
+*§ 37 a oppheves.*
+
 ## § 38
 
 ### 2017-02-10 — lov/2017-02-10-5
@@ -1978,6 +2033,10 @@ refid: "lov/1973-03-09-14"
 >
 > Helsedirektoratet kan selv iverksette slike undersøkelser, og kan pålegge tilvirker eller importør å bære kostnadene ved undersøkelsen. Kostnadene er tvangsgrunnlag for utlegg.
 >
+
+### 2026-12-11 — lov/2026-12-11-78
+
+*§ 38 syvende ledd oppheves.*
 
 ## § 38 a
 
@@ -2122,6 +2181,15 @@ refid: "lov/1973-03-09-14"
 > Medverknad blir ikkje straffa.
 >
 
+### 2026-12-11 — lov/2026-12-11-78
+
+*§ 41 skal lyde:*
+
+> § 41.Forbud mot eksport av tobakk til bruk i munnenDet er forbudt å eksportere tobakk til bruk i munnen til land som er medlem av det Europeiske Økonomiske Samarbeidsområde, og som har forbud mot omsetning av tobakk til bruk i munnen.Eksportforbudet gjelder ikke for tobakk til bruk i munnen som tas med av en reisende til dennes personlige bruk eller til gave for personlig bruk.
+>
+> § 41.Forbud mot eksport av tobakk til bruk i munnen
+>
+
 ## § 42
 
 ### 2013-05-24 — lov/2013-05-24-17
@@ -2144,6 +2212,13 @@ refid: "lov/1973-03-09-14"
 > § 42.Forbud mot enkelte produktkategorier
 >
 > Departementet kan forby innførsel og salg av bestemte produktkategorier på bakgrunn av særlige forhold dersom dette anses nødvendig for å beskytte folkehelsen.
+>
+
+### 2026-12-11 — lov/2026-12-11-78
+
+*§ 42 nytt annet ledd skal lyde:*
+
+> Departementet kan også forby produksjon av produktkategorier som er forbudt å innføre og selge i medhold av første ledd.
 >
 
 ## § 43
@@ -2200,6 +2275,15 @@ refid: "lov/1973-03-09-14"
 *§ 44 annet ledd skal lyde:*
 
 > Denne bestemmelse får ikke anvendelse på § 28 første ledd.
+>
+
+### 2026-12-11 — lov/2026-12-11-78
+
+*§ 44 første og annet ledd skal lyde:*
+
+> Den som forsettlig eller uaktsomt overtrer forbud eller påbud gitt i eller i medhold av denne lov, straffes med bøter eller fengsel inntil seks måneder. Forsøk straffes på samme måte.
+>
+> Dersom overtredelsen er særlig grov, er straffen bøter eller fengsel inntil 2 år. Ved avgjørelsen skal det legges vekt på om overtredelsen har stort omfang, eller om det foreligger andre omstendigheter av særlig skjerpende art.
 >
 
 ## § 44 a
