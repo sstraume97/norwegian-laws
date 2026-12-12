@@ -3,10 +3,21 @@
   <title>Arbeids- og inkluderingsdepartementet — endringer</title>
   <link href="https://sondreskarsten.github.io/norwegian-laws/feeds/dept-arbeids--og-inkluderingsdepartementet.xml" rel="self"/>
   <link href="https://sondreskarsten.github.io/norwegian-laws/"/>
-  <updated>2026-12-11T17:59:31Z</updated>
+  <updated>2026-12-12T16:54:31Z</updated>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/dept-arbeids--og-inkluderingsdepartementet.xml</id>
   <author><name>Lovtidend</name></author>
   <subtitle>Endringer i lover og forskrifter under Arbeids- og inkluderingsdepartementet</subtitle>
+<entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/1996-12-06-1127/forskrift/2026-12-11-2732</id>
+  <title>Endr. i internkontrollforskriften</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1996-12-06-1127.html"/>
+  <updated>2026-12-11T00:00:00Z</updated>
+  <summary>Ikrafttredelse: 2027-01-01
+Departement: Arbeids- og inkluderingsdepartementet
+Endrer: forskrift/1996-12-06-1127
+Lovtidend: 2026-1447
+Hjemmel:Fastsatt ved kgl.res. 11. desember 2026 med hjemmel i lov 12. mai 1972 nr. 28 om atomenergivirksomhet (atomenergiloven) § 6. Fremmet av Arbeids- og inkluderingsdepartementet.</summary>
+</entry>
 <entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2009-10-15-1286/forskrift/2026-12-10-2729</id>
   <title>Endr. i utlendingsforskriften</title>
@@ -57,6 +68,17 @@ Lovtidend: 2026-1388
 Hjemmel:Fastsatt ved kgl.res. 4. desember 2026 med hjemmel i lov 28. juni 1957 nr. 12 om pensjonstrygd for fiskere § 16 nr. 1. Fremmet av Arbeids- og inkluderingsdepartementet.</summary>
 </entry>
 <entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2025-06-10-30/forskrift/2026-11-27-2509</id>
+  <title>Endring av delt ikraftsetting av lov 10. juni 2025 nr. 30 om endringer i folketrygdloven (yrkessykdommer og elektronisk melding av yrkesskade)</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-2025-06-10-30.html"/>
+  <updated>2026-11-27T00:00:00Z</updated>
+  <summary>Ikrafttredelse: 2027-05-01
+Departement: Arbeids- og inkluderingsdepartementet
+Endrer: forskrift/2025-08-29-1743,lov/1997-02-28-19,lov/2025-06-10-30
+Lovtidend: 2026-1343
+Hjemmel:Fastsatt ved kgl.res. 27. november 2026 med hjemmel i lov 10. juni 2025 nr. 30 om endringer i folketrygdloven (yrkessykdommer og elektronisk melding av yrkesskade) del II. Fremmet av Arbeids- og inkluderingsdepartementet.</summary>
+</entry>
+<entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/1997-02-28-19/forskrift/2026-11-27-2509</id>
   <title>Endring av delt ikraftsetting av lov 10. juni 2025 nr. 30 om endringer i folketrygdloven (yrkessykdommer og elektronisk melding av yrkesskade)</title>
   <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-1997-02-28-19.html"/>
@@ -77,17 +99,6 @@ Departement: Arbeids- og inkluderingsdepartementet
 Endrer: lov/1997-02-28-19,lov/2026-06-23-64
 Lovtidend: 2026-1347
 Hjemmel:Fastsatt ved kgl.res. 27. november 2026 med hjemmel i lov 23. juni 2026 nr. 64 om endringer i folketrygdloven (utvidet arbeidsulykkesbegrep og tydeliggjøring av bevisbyrden) del II. Fremmet av Arbeids- og inkluderingsdepartementet.</summary>
-</entry>
-<entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2025-06-10-30/forskrift/2026-11-27-2509</id>
-  <title>Endring av delt ikraftsetting av lov 10. juni 2025 nr. 30 om endringer i folketrygdloven (yrkessykdommer og elektronisk melding av yrkesskade)</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-2025-06-10-30.html"/>
-  <updated>2026-11-27T00:00:00Z</updated>
-  <summary>Ikrafttredelse: 2027-05-01
-Departement: Arbeids- og inkluderingsdepartementet
-Endrer: forskrift/2025-08-29-1743,lov/1997-02-28-19,lov/2025-06-10-30
-Lovtidend: 2026-1343
-Hjemmel:Fastsatt ved kgl.res. 27. november 2026 med hjemmel i lov 10. juni 2025 nr. 30 om endringer i folketrygdloven (yrkessykdommer og elektronisk melding av yrkesskade) del II. Fremmet av Arbeids- og inkluderingsdepartementet.</summary>
 </entry>
 <entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2009-10-15-1286/forskrift/2026-11-16-2373</id>
@@ -134,39 +145,6 @@ Lovtidend: 2026-1265
 Hjemmel:Fastsatt av Miljødirektoratet og Arbeidstilsynet 4. november 2026 med hjemmel i lov 11. juni 1976 nr. 79 om kontroll med produkter og forbrukertjenester (produktkontrolloven) § 4, § 5 og § 8a, jf. forskrift 5. august 1977 nr. 2 om gjennomføring av lov om kontroll med produkter og forbrukertj</summary>
 </entry>
 <entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2024-10-21-2545/forskrift/2026-10-22-2231</id>
-  <title>Forskrift om delvis allmenngjøring av tariffavtale for renholdsbedrifter</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2024-10-21-2545.html"/>
-  <updated>2026-11-03T00:00:00Z</updated>
-  <summary>Ikrafttredelse: 2026-11-06
-Departement: Arbeids- og inkluderingsdepartementet
-Endrer: forskrift/2024-10-21-2545
-Lovtidend: 2026-1249
-Hjemmel:Fastsatt av Tariffnemnda 22. oktober 2026 med hjemmel i lov 4. juni 1993 nr. 58 om allmenngjøring av tariffavtaler m.v. (allmenngjøringsloven) § 5.</summary>
-</entry>
-<entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2024-10-21-2544/forskrift/2026-10-22-2234</id>
-  <title>Forskrift om delvis allmenngjøring av Fellesoverenskomsten for byggfag</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2024-10-21-2544.html"/>
-  <updated>2026-11-03T00:00:00Z</updated>
-  <summary>Ikrafttredelse: 2026-11-06
-Departement: Arbeids- og inkluderingsdepartementet
-Endrer: forskrift/2024-10-21-2544
-Lovtidend: 2026-1252
-Hjemmel:Fastsatt av Tariffnemnda 22. oktober 2026 med hjemmel i lov 4. juni 1993 nr. 58 om allmenngjøring av tariffavtaler m.v. (allmenngjøringsloven) § 5.</summary>
-</entry>
-<entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2024-10-21-2535/forskrift/2026-10-22-2229</id>
-  <title>Forskrift om delvis allmenngjøring av Industrioverenskomsten/VO-delen for skips- og verftsindustrien</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2024-10-21-2535.html"/>
-  <updated>2026-11-03T00:00:00Z</updated>
-  <summary>Ikrafttredelse: 2026-11-06
-Departement: Arbeids- og inkluderingsdepartementet
-Endrer: forskrift/2024-10-21-2535
-Lovtidend: 2026-1247
-Hjemmel:Fastsatt av Tariffnemnda 22. oktober 2026 med hjemmel i lov 4. juni 1993 nr. 58 om allmenngjøring av tariffavtaler m.v. (allmenngjøringsloven) § 5.</summary>
-</entry>
-<entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2024-10-21-2543/forskrift/2026-10-22-2235</id>
   <title>Forskrift om delvis allmenngjøring av tariffavtale for overnattings-, serverings- og cateringvirksomheter</title>
   <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2024-10-21-2543.html"/>
@@ -186,6 +164,17 @@ Hjemmel:Fastsatt av Tariffnemnda 22. oktober 2026 med hjemmel i lov 4. juni 1993
 Departement: Arbeids- og inkluderingsdepartementet
 Endrer: forskrift/2024-10-21-2534
 Lovtidend: 2026-1248
+Hjemmel:Fastsatt av Tariffnemnda 22. oktober 2026 med hjemmel i lov 4. juni 1993 nr. 58 om allmenngjøring av tariffavtaler m.v. (allmenngjøringsloven) § 5.</summary>
+</entry>
+<entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2024-10-21-2535/forskrift/2026-10-22-2229</id>
+  <title>Forskrift om delvis allmenngjøring av Industrioverenskomsten/VO-delen for skips- og verftsindustrien</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2024-10-21-2535.html"/>
+  <updated>2026-11-03T00:00:00Z</updated>
+  <summary>Ikrafttredelse: 2026-11-06
+Departement: Arbeids- og inkluderingsdepartementet
+Endrer: forskrift/2024-10-21-2535
+Lovtidend: 2026-1247
 Hjemmel:Fastsatt av Tariffnemnda 22. oktober 2026 med hjemmel i lov 4. juni 1993 nr. 58 om allmenngjøring av tariffavtaler m.v. (allmenngjøringsloven) § 5.</summary>
 </entry>
 <entry>
@@ -211,6 +200,28 @@ Lovtidend: 2026-1250
 Hjemmel:Fastsatt av Tariffnemnda 22. oktober 2026 med hjemmel i lov 4. juni 1993 nr. 58 om allmenngjøring av tariffavtaler m.v. (allmenngjøringsloven) § 5.</summary>
 </entry>
 <entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2024-10-21-2544/forskrift/2026-10-22-2234</id>
+  <title>Forskrift om delvis allmenngjøring av Fellesoverenskomsten for byggfag</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2024-10-21-2544.html"/>
+  <updated>2026-11-03T00:00:00Z</updated>
+  <summary>Ikrafttredelse: 2026-11-06
+Departement: Arbeids- og inkluderingsdepartementet
+Endrer: forskrift/2024-10-21-2544
+Lovtidend: 2026-1252
+Hjemmel:Fastsatt av Tariffnemnda 22. oktober 2026 med hjemmel i lov 4. juni 1993 nr. 58 om allmenngjøring av tariffavtaler m.v. (allmenngjøringsloven) § 5.</summary>
+</entry>
+<entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2024-10-21-2545/forskrift/2026-10-22-2231</id>
+  <title>Forskrift om delvis allmenngjøring av tariffavtale for renholdsbedrifter</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2024-10-21-2545.html"/>
+  <updated>2026-11-03T00:00:00Z</updated>
+  <summary>Ikrafttredelse: 2026-11-06
+Departement: Arbeids- og inkluderingsdepartementet
+Endrer: forskrift/2024-10-21-2545
+Lovtidend: 2026-1249
+Hjemmel:Fastsatt av Tariffnemnda 22. oktober 2026 med hjemmel i lov 4. juni 1993 nr. 58 om allmenngjøring av tariffavtaler m.v. (allmenngjøringsloven) § 5.</summary>
+</entry>
+<entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2026-04-13-592/forskrift/2026-10-22-2237</id>
   <title>Forskrift om delvis allmenngjøring av biloverenskomsten</title>
   <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2026-04-13-592.html"/>
@@ -222,9 +233,9 @@ Lovtidend: 2026-1255
 Hjemmel:Fastsatt av Tariffnemnda 22. oktober 2026 med hjemmel i lov 4. juni 1993 nr. 58 om allmenngjøring av tariffavtaler m.v. (allmenngjøringsloven) § 5.</summary>
 </entry>
 <entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2020-11-06-127/forskrift/2026-10-30-2188</id>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2026-06-12-23/forskrift/2026-10-30-2188</id>
   <title>Ikraftsetting av lov 12. juni 2026 nr. 23 om endringer i integreringsloven (integreringserklæring)</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-2020-11-06-127.html"/>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-2026-06-12-23.html"/>
   <updated>2026-10-30T00:00:00Z</updated>
   <summary>Ikrafttredelse: 2027-01-01
 Departement: Arbeids- og inkluderingsdepartementet
@@ -233,9 +244,9 @@ Lovtidend: 2026-1236
 Hjemmel:Fastsatt ved kgl.res. 30. oktober 2026 med hjemmel i lov 12. juni 2026 nr. 23 om endringer i integreringsloven (integreringserklæring) del II. Fremmet av Arbeids- og inkluderingsdepartementet.</summary>
 </entry>
 <entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2026-06-12-23/forskrift/2026-10-30-2188</id>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2020-11-06-127/forskrift/2026-10-30-2188</id>
   <title>Ikraftsetting av lov 12. juni 2026 nr. 23 om endringer i integreringsloven (integreringserklæring)</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-2026-06-12-23.html"/>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-2020-11-06-127.html"/>
   <updated>2026-10-30T00:00:00Z</updated>
   <summary>Ikrafttredelse: 2027-01-01
 Departement: Arbeids- og inkluderingsdepartementet
@@ -349,17 +360,6 @@ Berørte paragrafer: § 1-2
 Hjemmel:Fastsatt av Direktoratet for arbeidstilsynet 29. september 2026 med hjemmel i lov 17. juni 2005 nr. 62 om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven) § 1-4 tredje ledd og § 4-5 sjette ledd, jf. delegeringsvedtak 29. juni 2021 nr. 2280.</summary>
 </entry>
 <entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/1997-02-28-19/forskrift/2026-09-25-1893</id>
-  <title>Delt ikraftsetting av lov 23. juni 2026 nr. 64 om endringer i folketrygdloven (utvidet arbeidsulykkesbegrep og tydeliggjøring av bevisbyrden)</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-1997-02-28-19.html"/>
-  <updated>2026-09-25T00:00:00Z</updated>
-  <summary>Ikrafttredelse: 2027-01-01
-Departement: Arbeids- og inkluderingsdepartementet
-Endrer: lov/1997-02-28-19,lov/2026-06-23-64
-Lovtidend: 2026-1087
-Hjemmel:Fastsatt ved kgl.res. 25. september 2026 med hjemmel i lov 23. juni 2026 nr. 64 om endringer i folketrygdloven (utvidet arbeidsulykkesbegrep og tydeliggjøring av bevisbyrden) del II nr. 1. Fremmet av Arbeids- og inkluderingsdepartementet.</summary>
-</entry>
-<entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/1962-06-22-12/forskrift/2026-09-25-1892</id>
   <title>Delt ikraftsetting av lov 12. juni 2026 nr. 24 om endringer i folketrygdloven og enkelte andre lover (oppfølging av Stortingets vedtak om økt fribeløp for uføre)</title>
   <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-1962-06-22-12.html"/>
@@ -380,6 +380,17 @@ Departement: Arbeids- og inkluderingsdepartementet
 Endrer: lov/1962-06-22-12,lov/2026-06-12-24
 Lovtidend: 2026-1086
 Hjemmel:Fastsatt ved kgl.res. 25. september 2026 med hjemmel i lov 12. juni 2026 nr. 24 om endringer i folketrygdloven og enkelte andre lover (oppfølging av Stortingets vedtak om økt fribeløp for uføre) del VI første ledd. Fremmet av Arbeids- og inkluderingsdepartementet.</summary>
+</entry>
+<entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/1997-02-28-19/forskrift/2026-09-25-1893</id>
+  <title>Delt ikraftsetting av lov 23. juni 2026 nr. 64 om endringer i folketrygdloven (utvidet arbeidsulykkesbegrep og tydeliggjøring av bevisbyrden)</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-1997-02-28-19.html"/>
+  <updated>2026-09-25T00:00:00Z</updated>
+  <summary>Ikrafttredelse: 2027-01-01
+Departement: Arbeids- og inkluderingsdepartementet
+Endrer: lov/1997-02-28-19,lov/2026-06-23-64
+Lovtidend: 2026-1087
+Hjemmel:Fastsatt ved kgl.res. 25. september 2026 med hjemmel i lov 23. juni 2026 nr. 64 om endringer i folketrygdloven (utvidet arbeidsulykkesbegrep og tydeliggjøring av bevisbyrden) del II nr. 1. Fremmet av Arbeids- og inkluderingsdepartementet.</summary>
 </entry>
 <entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2022-12-21-2456/forskrift/2026-09-24-1890</id>
@@ -468,9 +479,9 @@ Lovtidend: 2026-1029
 Hjemmel:Meddelelse fra Tariffnemnda 8. september 2026, jf. forskrift 21. oktober 2024 nr. 2542 om delvis allmenngjøring av tariffavtale for fiskeindustribedrifter § 6, jf. lov 4. juni 1993 nr. 58 om allmenngjøring av tariffavtaler m.v. (allmenngjøringsloven) § 7.</summary>
 </entry>
 <entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2020-03-26-458/forskrift/2026-09-02-1725</id>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2016-06-21-764/forskrift/2026-09-02-1725</id>
   <title>Forskrift om endring i permitteringslønnsforskriften og oppheving av forskrift om permitteringslønnsloven § 3b, forskrift om virkningstidspunkt for bestemmelser i midlertidig forskrift om unntak fra folketrygdloven og arbeidsmiljøloven og forskrift om forsøksordning med kommunalt ansvar for arrangering av tilrettelagt arbeid</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2020-03-26-458.html"/>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-06-21-764.html"/>
   <updated>2026-09-03T00:00:00Z</updated>
   <summary>Ikrafttredelse: 2026-09-02
 Departement: Arbeids- og inkluderingsdepartementet
@@ -479,9 +490,9 @@ Lovtidend: 2026-1018
 Hjemmel:Fastsatt av Arbeids- og inkluderingsdepartementet 2. september 2026 med hjemmel i lov 6. mai 1988 nr. 22 om lønnsplikt under permittering (permitteringslønnsloven) § 3 sjette ledd, lov 10. desember 2004 nr. 76 om arbeidsmarkedstjenester (arbeidsmarkedsloven) § 12 og § 13, lov 28. februar 199</summary>
 </entry>
 <entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2016-06-21-764/forskrift/2026-09-02-1725</id>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2020-03-20-374/forskrift/2026-09-02-1725</id>
   <title>Forskrift om endring i permitteringslønnsforskriften og oppheving av forskrift om permitteringslønnsloven § 3b, forskrift om virkningstidspunkt for bestemmelser i midlertidig forskrift om unntak fra folketrygdloven og arbeidsmiljøloven og forskrift om forsøksordning med kommunalt ansvar for arrangering av tilrettelagt arbeid</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-06-21-764.html"/>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2020-03-20-374.html"/>
   <updated>2026-09-03T00:00:00Z</updated>
   <summary>Ikrafttredelse: 2026-09-02
 Departement: Arbeids- og inkluderingsdepartementet
@@ -501,9 +512,9 @@ Lovtidend: 2026-1018
 Hjemmel:Fastsatt av Arbeids- og inkluderingsdepartementet 2. september 2026 med hjemmel i lov 6. mai 1988 nr. 22 om lønnsplikt under permittering (permitteringslønnsloven) § 3 sjette ledd, lov 10. desember 2004 nr. 76 om arbeidsmarkedstjenester (arbeidsmarkedsloven) § 12 og § 13, lov 28. februar 199</summary>
 </entry>
 <entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2020-03-20-374/forskrift/2026-09-02-1725</id>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2020-03-26-458/forskrift/2026-09-02-1725</id>
   <title>Forskrift om endring i permitteringslønnsforskriften og oppheving av forskrift om permitteringslønnsloven § 3b, forskrift om virkningstidspunkt for bestemmelser i midlertidig forskrift om unntak fra folketrygdloven og arbeidsmiljøloven og forskrift om forsøksordning med kommunalt ansvar for arrangering av tilrettelagt arbeid</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2020-03-20-374.html"/>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2020-03-26-458.html"/>
   <updated>2026-09-03T00:00:00Z</updated>
   <summary>Ikrafttredelse: 2026-09-02
 Departement: Arbeids- og inkluderingsdepartementet
@@ -580,16 +591,5 @@ Departement: Arbeids- og inkluderingsdepartementetKlima- og miljødepartementet
 Endrer: forskrift/2017-04-18-480
 Lovtidend: 2026-0942
 Hjemmel:Fastsatt av Miljødirektoratet og Arbeidstilsynet 16. juli 2026 med hjemmel i lov 11. juni 1976 nr. 79 om kontroll med produkter og forbrukertjenester (produktkontrolloven) § 4 og § 8a, jf. forskrift 5. august 1977 nr. 2 om gjennomføring av lov om kontroll med produkter og forbrukertjenester </summary>
-</entry>
-<entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2008-05-30-516/forskrift/2026-07-13-1559</id>
-  <title>Endr. i REACH-forskriften</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2008-05-30-516.html"/>
-  <updated>2026-07-15T00:00:00Z</updated>
-  <summary>Ikrafttredelse: 2026-07-13
-Departement: Arbeids- og inkluderingsdepartementetKlima- og miljødepartementet
-Endrer: forskrift/2008-05-30-516
-Lovtidend: 2026-0935
-Hjemmel:Fastsatt av Miljødirektoratet og Arbeidstilsynet 13. juli 2026 med hjemmel i lov 11. juni 1976 nr. 79 om kontroll med produkter og forbrukertjenester (produktkontrolloven) § 4, § 5 og § 8a, jf. forskrifter 5. august 1977 nr. 2 om gjennomføring av lov om kontroll med produkter og forbrukertje</summary>
 </entry>
 </feed>
