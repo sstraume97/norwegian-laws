@@ -3,10 +3,23 @@
   <title>Sivil- og straffeprosess — endringer</title>
   <link href="https://sondreskarsten.github.io/norwegian-laws/feeds/topic-sivil--og-straffeprosess.xml" rel="self"/>
   <link href="https://sondreskarsten.github.io/norwegian-laws/"/>
-  <updated>2026-12-15T21:36:08Z</updated>
+  <updated>2026-12-16T13:25:47Z</updated>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/topic-sivil--og-straffeprosess.xml</id>
   <author><name>Lovtidend</name></author>
   <subtitle>Endringer i lover og forskrifter innen Sivil- og straffeprosess</subtitle>
+<entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/1983-02-15-86/forskrift/2026-12-14-2796</id>
+  <title>Endr. i rettsgebyrforskriften</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1983-02-15-86.html"/>
+  <updated>2026-12-15T00:00:00Z</updated>
+  <category term="§ 3-1" label="§ 3-1"/>
+  <summary>Ikrafttredelse: 2027-04-01
+Departement: Justis- og beredskapsdepartementet
+Endrer: forskrift/1983-02-15-86
+Lovtidend: 2026-1463
+Berørte paragrafer: § 3-1
+Hjemmel:Fastsatt av Justis- og beredskapsdepartementet 14. desember 2026 med hjemmel i lov 17. desember 1982 nr. 86 om rettsgebyr (rettsgebyrloven) § 3 annet ledd.</summary>
+</entry>
 <entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/1997-12-03-1441/forskrift/2026-12-07-2679</id>
   <title>Forskrift om endring i stykkprisforskriften og salærforskriften</title>
@@ -558,16 +571,5 @@ Departement: Justis- og beredskapsdepartementet
 Endrer: forskrift/1983-02-15-86,forskrift/1985-10-11-1810,forskrift/2002-02-22-183,forskrift/2021-12-01-3314,forskrift/2022-09-19-1612,forskrift/2023-12-14-2088,forskrift/2024-10-22-2546
 Lovtidend: 2025-1562
 Hjemmel:Fastsatt av Justis- og beredskapsdepartementet 14. desember 2025 med hjemmel i lov 17. desember 1982 nr. 86 om rettsgebyr (rettsgebyrloven) § 6, lov 13. august 1915 nr. 5 om domstolene (domstolloven) §§ 163a og 197a jf. delegeringsvedtak 3. februar 2012 nr. 119 og delegeringsvedtak 17. novem</summary>
-</entry>
-<entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/1980-06-13-35/forskrift/2025-09-19-1881</id>
-  <title>Ikraftsetting av lov 20. desember 2023 nr. 109 om endringer i rettshjelploven (ny modell for økonomisk behovsprøving)</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-1980-06-13-35.html"/>
-  <updated>2025-09-22T00:00:00Z</updated>
-  <summary>Ikrafttredelse: 2025-10-15
-Departement: Justis- og beredskapsdepartementet
-Endrer: lov/1980-06-13-35
-Lovtidend: 2025-1212
-Hjemmel:Fastsatt ved kgl.res. 19. september 2025 med hjemmel i lov 20. desember 2023 nr. 109 om endringer i rettshjelploven (ny modell for økonomisk behovsprøving) del II nr. 1. Fremmet av Justis- og beredskapsdepartementet.</summary>
 </entry>
 </feed>

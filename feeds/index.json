@@ -3832,7 +3832,7 @@
    "path": "feeds/forskrift-2022-06-28-1233.xml",
    "tittel": "Forskrift om godkjenning av bil og tilhenger til bil (bilforskriften)",
    "korttittel": "Bilforskriften",
-   "count": 36
+   "count": 37
   },
   "forskrift/2022-09-19-1612": {
    "path": "feeds/forskrift-2022-09-19-1612.xml",
@@ -4049,6 +4049,12 @@
    "tittel": "Forskrift om materiale og dokumentasjon ved undersøkelse etter og utnyttelse av undersjøiske reservoarer på kontinentalsokkelen til lagring av CO2(Forskrift om dokumentasjon ved lagring av CO2på sokkelen)",
    "korttittel": "Forskrift om dokumentasjon ved lagring av CO2på sokkelen",
    "count": 3
+  },
+  "forskrift/2025-12-12-2507": {
+   "path": "feeds/forskrift-2025-12-12-2507.xml",
+   "tittel": "Forskrift om norsk farmakopé",
+   "korttittel": "",
+   "count": 1
   },
   "forskrift/1998-10-28-999": {
    "path": "feeds/forskrift-1998-10-28-999.xml",
@@ -4672,7 +4678,7 @@
    "path": "feeds/forskrift-2022-06-11-1171.xml",
    "tittel": "Forskrift om økologisk produksjon og merking av økologiske landbruksprodukter, akvakulturprodukter, næringsmidler og fôr m.m. (økologiforskriften)",
    "korttittel": "Økologiforskriften",
-   "count": 26
+   "count": 27
   },
   "forskrift/2007-12-21-1737": {
    "path": "feeds/forskrift-2007-12-21-1737.xml",
@@ -6832,7 +6838,7 @@
    "path": "feeds/forskrift-2025-01-14-50.xml",
    "tittel": "Forskrift om strømnettselskapenes inntekter (nettinntektsforskriften)",
    "korttittel": "Nettinntektsforskriften",
-   "count": 2
+   "count": 3
   },
   "forskrift/2014-12-11-1583": {
    "path": "feeds/forskrift-2014-12-11-1583.xml",
@@ -6982,7 +6988,7 @@
    "path": "feeds/forskrift-2022-04-06-634.xml",
    "tittel": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om forebygging og bekjempelse av smittsomme dyresykdommer (dyresykdomsbekjempelsesforskriften)",
    "korttittel": "Dyresykdomsbekjempelsesforskriften",
-   "count": 6
+   "count": 8
   },
   "forskrift/2008-04-16-362": {
    "path": "feeds/forskrift-2008-04-16-362.xml",
@@ -7252,7 +7258,7 @@
    "path": "feeds/forskrift-2025-07-01-1396.xml",
    "tittel": "Forskrift om innkreving av statlige krav mv. (innkrevingsforskriften)",
    "korttittel": "Innkrevingsforskriften",
-   "count": 6
+   "count": 7
   },
   "forskrift/2010-06-29-989": {
    "path": "feeds/forskrift-2010-06-29-989.xml",
@@ -9028,7 +9034,7 @@
    "path": "feeds/forskrift-2022-10-27-1938.xml",
    "tittel": "Forskrift om tollavgift (tollavgiftsforskriften)",
    "korttittel": "Tollavgiftsforskriften",
-   "count": 8
+   "count": 9
   },
   "forskrift/2022-06-23-1161": {
    "path": "feeds/forskrift-2022-06-23-1161.xml",
@@ -9454,7 +9460,7 @@
    "path": "feeds/forskrift-2022-10-27-1901.xml",
    "tittel": "Forskrift om inn- og utførsel av varer (vareførselsforskriften)",
    "korttittel": "Vareførselsforskriften",
-   "count": 37
+   "count": 38
   },
   "forskrift/2025-12-19-2822": {
    "path": "feeds/forskrift-2025-12-19-2822.xml",
@@ -9844,7 +9850,7 @@
    "path": "feeds/forskrift-2022-05-19-902.xml",
    "tittel": "Forskrift om offentlige kontrollprogrammer for rester av plantevernmidler i næringsmidler og fôrvarer",
    "korttittel": "",
-   "count": 7
+   "count": 8
   },
   "forskrift/2021-11-24-3371": {
    "path": "feeds/forskrift-2021-11-24-3371.xml",
@@ -10108,7 +10114,7 @@
    "path": "feeds/forskrift-2011-02-23-190.xml",
    "tittel": "Forskrift om miljøvennlig utforming av energirelaterte produkter (økodesignforskriften)",
    "korttittel": "Økodesignforskriften",
-   "count": 17
+   "count": 18
   },
   "forskrift/2020-02-28-702": {
    "path": "feeds/forskrift-2020-02-28-702.xml",
@@ -10234,7 +10240,7 @@
    "path": "feeds/forskrift-2016-12-16-1659.xml",
    "tittel": "Forskrift om strålevern og bruk av stråling (strålevernforskriften)",
    "korttittel": "Strålevernforskriften",
-   "count": 6
+   "count": 7
   },
   "forskrift/2003-01-15-119": {
    "path": "feeds/forskrift-2003-01-15-119.xml",
@@ -10570,7 +10576,7 @@
    "path": "feeds/forskrift-2022-04-06-632.xml",
    "tittel": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om melding, rapportering, overvåkning, utryddelsesprogram og sykdomsfri status for bestemte dyresykdommer (dyrehelseovervåkningsforskriften)",
    "korttittel": "Dyrehelseovervåkningsforskriften",
-   "count": 24
+   "count": 25
   },
   "forskrift/2021-03-12-721": {
    "path": "feeds/forskrift-2021-03-12-721.xml",
@@ -10618,7 +10624,7 @@
    "path": "feeds/forskrift-2022-02-01-1149.xml",
    "tittel": "Forskrift for graden philosophiae doctor (ph.d.) ved Universitetet i Agder",
    "korttittel": "",
-   "count": 1
+   "count": 2
   },
   "forskrift/2007-03-30-366": {
    "path": "feeds/forskrift-2007-03-30-366.xml",
@@ -10901,6 +10907,12 @@
    "tittel": "Forskrift om pasientjournal (pasientjournalforskriften)",
    "korttittel": "Pasientjournalforskriften",
    "count": 5
+  },
+  "forskrift/2000-01-05-4": {
+   "path": "feeds/forskrift-2000-01-05-4.xml",
+   "tittel": "Forskrift om aldersgrenser for sykepleiere.",
+   "korttittel": "Forskrift om aldersgrense for sykepleiere",
+   "count": 1
   },
   "forskrift/2013-02-14-199": {
    "path": "feeds/forskrift-2013-02-14-199.xml",
@@ -12108,6 +12120,12 @@
    "korttittel": "Forskrift om krav til sykkel",
    "count": 7
   },
+  "forskrift/2024-06-12-1347": {
+   "path": "feeds/forskrift-2024-06-12-1347.xml",
+   "tittel": "Forskrift om høyere yrkesfaglig utdanning ved Norges grønne fagskole – Vea",
+   "korttittel": "",
+   "count": 1
+  },
   "forskrift/2011-06-01-565": {
    "path": "feeds/forskrift-2011-06-01-565.xml",
    "tittel": "Forskrift om dagpenger for fiskere og fangstfolk under arbeidsløshet (A-trygdforskriften)",
@@ -12814,7 +12832,7 @@
    "path": "feeds/forskrift-1983-02-15-86.xml",
    "tittel": "Forskrift etter rettsgebyrloven m.m. (rettsgebyrforskriften)",
    "korttittel": "Rettsgebyrforskriften",
-   "count": 24
+   "count": 25
   },
   "forskrift/2012-12-07-1147": {
    "path": "feeds/forskrift-2012-12-07-1147.xml",
@@ -12940,7 +12958,7 @@
    "path": "feeds/forskrift-2022-04-06-631.xml",
    "tittel": "Forskrift om dyrehelse (dyrehelseforskriften)",
    "korttittel": "Dyrehelseforskriften",
-   "count": 5
+   "count": 6
   },
   "forskrift/2021-04-20-1210": {
    "path": "feeds/forskrift-2021-04-20-1210.xml",
@@ -13614,6 +13632,12 @@
    "korttittel": "Forskrift om tilskudd til veterinærreiser",
    "count": 10
   },
+  "forskrift/2021-09-15-3067": {
+   "path": "feeds/forskrift-2021-09-15-3067.xml",
+   "tittel": "Forskrift om graden doctor philosophiae (dr.philos.) ved Universitetet i Agder",
+   "korttittel": "Forskrift om dr.philos., UiA",
+   "count": 1
+  },
   "forskrift/2002-07-05-715": {
    "path": "feeds/forskrift-2002-07-05-715.xml",
    "tittel": "Forskrift om arbeid som utføres i arbeidstakers hjem",
@@ -13678,7 +13702,7 @@
    "path": "feeds/forskrift-2021-09-15-4051.xml",
    "tittel": "Forskrift for graden philosophiae doctor (ph.d.) i kunstnerisk utviklingsarbeid ved Universitetet i Agder",
    "korttittel": "",
-   "count": 1
+   "count": 2
   },
   "forskrift/1997-04-15-314": {
    "path": "feeds/forskrift-1997-04-15-314.xml",
@@ -14332,7 +14356,7 @@
    "path": "feeds/forskrift-2018-09-01-1295.xml",
    "tittel": "Økonomiforskrift til privatskolelova",
    "korttittel": "",
-   "count": 12
+   "count": 13
   },
   "forskrift/2020-12-11-2714": {
    "path": "feeds/forskrift-2020-12-11-2714.xml",
@@ -14740,7 +14764,7 @@
    "path": "feeds/forskrift-2021-11-19-3223.xml",
    "tittel": "Forskrift om avgiftssatser for bruk av lufthavner drevet av Avinor AS",
    "korttittel": "",
-   "count": 8
+   "count": 9
   },
   "forskrift/2007-12-21-1747": {
    "path": "feeds/forskrift-2007-12-21-1747.xml",
@@ -15028,7 +15052,7 @@
    "path": "feeds/forskrift-2020-11-23-2476.xml",
    "tittel": "Forskrift til privatskolelova kapittel 6A",
    "korttittel": "",
-   "count": 6
+   "count": 7
   },
   "forskrift/2012-11-30-1115": {
    "path": "feeds/forskrift-2012-11-30-1115.xml",
@@ -15406,7 +15430,7 @@
    "path": "feeds/forskrift-2026-02-04-140.xml",
    "tittel": "Forskrift om endring i forskrift om håndtering av brannfarlig, reaksjonsfarlig og trykksatt stoff samt utstyr og anlegg som benyttes ved håndteringen (forskrift om håndtering av farlig stoff)",
    "korttittel": "",
-   "count": 1
+   "count": 2
   },
   "forskrift/2016-10-28-1258": {
    "path": "feeds/forskrift-2016-10-28-1258.xml",
@@ -15448,7 +15472,7 @@
    "path": "feeds/forskrift-1997-02-28-153.xml",
    "tittel": "Forskrift om kringkasting og audiovisuelle bestillingstjenester mv. (kringkastingsforskriften)",
    "korttittel": "Kringkastingsforskriften",
-   "count": 24
+   "count": 25
   },
   "forskrift/1966-12-31-4099": {
    "path": "feeds/forskrift-1966-12-31-4099.xml",
@@ -15923,6 +15947,12 @@
    "tittel": "Forskrift om krav til spesialisthelsetjenester, godkjenning av nasjonale tjenester i spesialisthelsetjenesten og bruk av betegnelsen universitetssykehus",
    "korttittel": "Forskrift om krav til spesialisthelsetjenester, betegnelsen universitetssykehus m.m.",
    "count": 3
+  },
+  "forskrift/2025-08-21-1693": {
+   "path": "feeds/forskrift-2025-08-21-1693.xml",
+   "tittel": "Forskrift til folkehøgskoleloven (folkehøgskoleforskriften)",
+   "korttittel": "Folkehøgskoleforskriften",
+   "count": 1
   },
   "forskrift/1996-07-19-735": {
    "path": "feeds/forskrift-1996-07-19-735.xml",
