@@ -3810,6 +3810,12 @@
    "korttittel": "Animaliehygieneforskriften",
    "count": 50
   },
+  "forskrift/2025-09-08-1790": {
+   "path": "feeds/forskrift-2025-09-08-1790.xml",
+   "tittel": "Forskrift om Norgespris",
+   "korttittel": "",
+   "count": 1
+  },
   "forskrift/2021-12-22-3856": {
    "path": "feeds/forskrift-2021-12-22-3856.xml",
    "tittel": "Forskrift om overgangsregler til lov om endringer i pensjonslovgivningen mv. (pensjon fra første krone og dag, garanterte pensjonsprodukter)",
@@ -3832,7 +3838,7 @@
    "path": "feeds/forskrift-2022-06-28-1233.xml",
    "tittel": "Forskrift om godkjenning av bil og tilhenger til bil (bilforskriften)",
    "korttittel": "Bilforskriften",
-   "count": 37
+   "count": 38
   },
   "forskrift/2022-09-19-1612": {
    "path": "feeds/forskrift-2022-09-19-1612.xml",
@@ -4882,7 +4888,7 @@
    "path": "feeds/forskrift-2021-11-24-3370.xml",
    "tittel": "Forskrift om opptak til studier og emner ved Universitetet i Agder",
    "korttittel": "Forskrift om opptak til studier og emner ved Universitetet i Agder",
-   "count": 1
+   "count": 2
   },
   "forskrift/1999-09-17-1012": {
    "path": "feeds/forskrift-1999-09-17-1012.xml",
@@ -5578,7 +5584,7 @@
    "path": "feeds/forskrift-2015-06-25-793.xml",
    "tittel": "Forskrift om pasienters, ledsageres og pårørendes rett til dekning av utgifter ved reise til helsetjenester (pasientreiseforskriften)",
    "korttittel": "Pasientreiseforskriften",
-   "count": 19
+   "count": 20
   },
   "forskrift/2009-08-06-1032": {
    "path": "feeds/forskrift-2009-08-06-1032.xml",
@@ -5782,7 +5788,7 @@
    "path": "feeds/forskrift-2017-06-19-840.xml",
    "tittel": "Forskrift om tekniske krav til byggverk (Byggteknisk forskrift)",
    "korttittel": "Byggteknisk forskrift (TEK17)",
-   "count": 18
+   "count": 19
   },
   "forskrift/2022-06-21-1172": {
    "path": "feeds/forskrift-2022-06-21-1172.xml",
@@ -5818,7 +5824,7 @@
    "path": "feeds/forskrift-2015-04-09-418.xml",
    "tittel": "Forskrift om godkjenning av annen utdanning i stedet for mesterutdanning",
    "korttittel": "Forskrift om godkjenning av annen utdanning, mesterutdanning",
-   "count": 3
+   "count": 4
   },
   "forskrift/2003-08-13-1046": {
    "path": "feeds/forskrift-2003-08-13-1046.xml",
@@ -5922,11 +5928,17 @@
    "korttittel": "Forskrift om fastsetting av normpriser",
    "count": 4
   },
+  "forskrift/2025-06-20-1152": {
+   "path": "feeds/forskrift-2025-06-20-1152.xml",
+   "tittel": "Forskrift om HMS-kort i virksomheter som transporterer andres varer med bil",
+   "korttittel": "",
+   "count": 1
+  },
   "forskrift/2022-06-30-1273": {
    "path": "feeds/forskrift-2022-06-30-1273.xml",
    "tittel": "Midlertidig forskrift om støtte som følge av ekstraordinære utgifter til elektrisk kraft for jordbruksforetak, veksthus og vanningslag",
    "korttittel": "",
-   "count": 11
+   "count": 12
   },
   "forskrift/2010-02-26-252": {
    "path": "feeds/forskrift-2010-02-26-252.xml",
@@ -6352,7 +6364,7 @@
    "path": "feeds/forskrift-2015-12-18-1775.xml",
    "tittel": "Forskrift om årsregnskap for skadeforsikringsforetak",
    "korttittel": "",
-   "count": 8
+   "count": 9
   },
   "forskrift/2023-02-09-190": {
    "path": "feeds/forskrift-2023-02-09-190.xml",
@@ -6388,7 +6400,7 @@
    "path": "feeds/forskrift-2011-12-16-1349.xml",
    "tittel": "Forskrift om egenandel for kommunale helse- og omsorgstjenester",
    "korttittel": "Forskrift om egenandel for helse- og omsorgstjenester",
-   "count": 19
+   "count": 20
   },
   "forskrift/2011-06-21-617": {
    "path": "feeds/forskrift-2011-06-21-617.xml",
@@ -6952,7 +6964,7 @@
    "path": "feeds/forskrift-1999-03-11-302.xml",
    "tittel": "Forskrift om tariffer og rapporteringsplikt for omsetningskonsesjonærer (forskrift for omsetningskonsesjonærer)",
    "korttittel": "Forskrift for omsetningskonsesjonærer",
-   "count": 41
+   "count": 42
   },
   "forskrift/1960-06-02-2": {
    "path": "feeds/forskrift-1960-06-02-2.xml",
@@ -7198,7 +7210,7 @@
    "path": "feeds/forskrift-2000-12-08-1281.xml",
    "tittel": "Forskrift om hvilke fag som er lagt under lov om mesterbrev i håndverk og annen næring",
    "korttittel": "Forskrift om fag underlagt mesterbrevloven",
-   "count": 21
+   "count": 22
   },
   "forskrift/2014-11-25-1567": {
    "path": "feeds/forskrift-2014-11-25-1567.xml",
@@ -7780,7 +7792,7 @@
    "path": "feeds/forskrift-2022-10-27-1806.xml",
    "tittel": "Midlertidig forskrift om bruk av flaskehalsinntekter",
    "korttittel": "",
-   "count": 3
+   "count": 4
   },
   "forskrift/2015-06-26-795": {
    "path": "feeds/forskrift-2015-06-26-795.xml",
@@ -8062,7 +8074,7 @@
    "path": "feeds/forskrift-2024-06-28-1392.xml",
    "tittel": "Forskrift til universitets- og høyskoleloven (universitets- og høyskoleforskriften)",
    "korttittel": "Universitets- og høyskoleforskriften",
-   "count": 5
+   "count": 6
   },
   "forskrift/2020-03-02-703": {
    "path": "feeds/forskrift-2020-03-02-703.xml",
@@ -9628,7 +9640,7 @@
    "path": "feeds/forskrift-1998-12-16-1240.xml",
    "tittel": "Forskrift om årsregnskap for banker, kredittforetak og finansieringsforetak",
    "korttittel": "Forskrift om årsregnskap for banker mv",
-   "count": 23
+   "count": 24
   },
   "forskrift/2003-04-04-418": {
    "path": "feeds/forskrift-2003-04-04-418.xml",
@@ -11206,7 +11218,7 @@
    "path": "feeds/forskrift-2011-12-21-1467.xml",
    "tittel": "Forskrift til verdipapirfondloven",
    "korttittel": "Verdipapirfondforskriften",
-   "count": 23
+   "count": 24
   },
   "forskrift/2016-12-27-1883": {
    "path": "feeds/forskrift-2016-12-27-1883.xml",
@@ -11734,7 +11746,7 @@
    "path": "feeds/forskrift-2000-12-08-1280.xml",
    "tittel": "Forskrift om vilkår for å få mesterbrev",
    "korttittel": "Forskrift om tildeling av mesterbrev",
-   "count": 1
+   "count": 2
   },
   "forskrift/2018-07-30-1211": {
    "path": "feeds/forskrift-2018-07-30-1211.xml",
@@ -13582,7 +13594,7 @@
    "path": "feeds/forskrift-2024-06-18-1108.xml",
    "tittel": "Forskrift om fulltidsstudiene ved Norges Handelshøyskole, NHH",
    "korttittel": "",
-   "count": 2
+   "count": 3
   },
   "forskrift/2016-01-27-67": {
    "path": "feeds/forskrift-2016-01-27-67.xml",
@@ -14098,7 +14110,7 @@
    "path": "feeds/forskrift-2020-06-22-1397.xml",
    "tittel": "Forskrift om kompensasjon for frivillig redusert verpeperiode",
    "korttittel": "Forskrift om kompensasjon for frivillig redusert verpeperiode",
-   "count": 7
+   "count": 8
   },
   "forskrift/2005-01-01-8": {
    "path": "feeds/forskrift-2005-01-01-8.xml",
@@ -14392,7 +14404,7 @@
    "path": "feeds/forskrift-1990-06-01-435.xml",
    "tittel": "Forskrift om beregning av ansvarlig kapital for banker, kredittforetak, finansieringsforetak, pensjonsforetak, oppgjørssentraler og verdipapirforetak",
    "korttittel": "Forskrift om beregning av ansvarlig kapital",
-   "count": 13
+   "count": 14
   },
   "forskrift/2020-01-13-40": {
    "path": "feeds/forskrift-2020-01-13-40.xml",
@@ -14566,7 +14578,7 @@
    "path": "feeds/forskrift-2015-12-18-1764.xml",
    "tittel": "Forskrift om konsolidering mv. i tverrsektorielle grupper",
    "korttittel": "Forskrift om konsolidering mv. i tverrsektorielle grupper",
-   "count": 2
+   "count": 3
   },
   "forskrift/2026-01-16-55": {
    "path": "feeds/forskrift-2026-01-16-55.xml",
@@ -14740,7 +14752,7 @@
    "path": "feeds/forskrift-1999-08-23-957.xml",
    "tittel": "Forskrift om årsregnskap m.m. for verdipapirforetak, forvaltningsselskap og AIF-forvaltere med tillatelse",
    "korttittel": "Forskrift om årsregnskap for verdipapirforetak m.m.",
-   "count": 11
+   "count": 12
   },
   "forskrift/2022-09-21-1626": {
    "path": "feeds/forskrift-2022-09-21-1626.xml",
@@ -15130,7 +15142,7 @@
    "path": "feeds/forskrift-2019-12-18-1900.xml",
    "tittel": "Forskrift om verdipapirsentraler og verdipapiroppgjør (verdipapirsentralforskriften)",
    "korttittel": "Verdipapirsentralforskriften",
-   "count": 8
+   "count": 9
   },
   "forskrift/2017-05-23-638": {
    "path": "feeds/forskrift-2017-05-23-638.xml",
@@ -15274,7 +15286,7 @@
    "path": "feeds/forskrift-2010-03-26-488.xml",
    "tittel": "Forskrift om byggesak (byggesaksforskriften)",
    "korttittel": "Byggesaksforskriften (SAK 10)",
-   "count": 45
+   "count": 46
   },
   "forskrift/2000-01-18-46": {
    "path": "feeds/forskrift-2000-01-18-46.xml",
@@ -15304,7 +15316,7 @@
    "path": "feeds/forskrift-2015-12-18-1824.xml",
    "tittel": "Forskrift om årsregnskap for livsforsikringsforetak",
    "korttittel": "",
-   "count": 11
+   "count": 12
   },
   "forskrift/2021-09-08-2707": {
    "path": "feeds/forskrift-2021-09-08-2707.xml",
@@ -15556,7 +15568,7 @@
    "path": "feeds/forskrift-2014-06-26-877.xml",
    "tittel": "Forskrift til lov om forvaltning av alternative investeringsfond",
    "korttittel": "AIF-forskriften",
-   "count": 14
+   "count": 15
   },
   "forskrift/2000-11-28-1194": {
    "path": "feeds/forskrift-2000-11-28-1194.xml",
@@ -16096,7 +16108,7 @@
    "path": "feeds/forskrift-2019-11-18-1546.xml",
    "tittel": "Forskrift om lån fra Husbanken",
    "korttittel": "Forskrift om lån fra Husbanken",
-   "count": 4
+   "count": 5
   },
   "forskrift/2011-01-10-12": {
    "path": "feeds/forskrift-2011-01-10-12.xml",
