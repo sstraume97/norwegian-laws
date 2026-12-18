@@ -10,7 +10,7 @@
   <a href="https://github.com/sondreskarsten/norwegian-laws/actions/workflows/deploy.yml"><img alt="Build" src="https://github.com/sondreskarsten/norwegian-laws/actions/workflows/deploy.yml/badge.svg"></a>
   <a href="https://github.com/sondreskarsten/norwegian-laws/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/sondreskarsten/norwegian-laws?label=updated&color=2780e3"></a>
   <img alt="Coverage" src="https://img.shields.io/badge/coverage-4%2C204_documents-2780e3">
-  <img alt="Amendments" src="https://img.shields.io/badge/dated_amendments-39%2C618-ba0c2f">
+  <img alt="Amendments" src="https://img.shields.io/badge/dated_amendments-39%2C627-ba0c2f">
   <img alt="Feeds" src="https://img.shields.io/badge/atom_feeds-2%2C627-7a92b8">
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/code-MIT-success"></a>
   <img alt="Data license" src="https://img.shields.io/badge/data-NLOD_2.0-blue">
@@ -52,11 +52,11 @@ The most recently published lover and forskrifter from Norsk Lovtidend, auto-upd
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-12-16 | Endr. i utlendingsforskriften | [`forskrift/2009-10-15-1286`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2009-10-15-1286.html) |
-| 2026-12-16 | Forskrift om endring i forskrift om kompensasjon for frivillig redu… | [`forskrift/2020-06-22-1397`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2020-06-22-1397.html) |
-| 2026-12-16 | Forskrift om opptak til studier og emner ved Universitetet i Agder | [`forskrift/2021-11-24-3370`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2021-11-24-3370.html) |
-| 2026-12-16 | Dokumentasjonsforskriften | [`forskrift/2015-04-09-418`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2015-04-09-418.html) |
-| 2026-12-16 | Forskrift om endring i forskrift om tildeling av mesterbrev | [`forskrift/2000-12-08-1280`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2000-12-08-1280.html) |
+| 2026-12-17 | Forskrift om endring i forskrift om prisnedskriving ved salg til sp… | [`forskrift/2020-06-22-1400`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2020-06-22-1400.html) |
+| 2026-12-17 | Forskrift om endring i forskrift om Norgespris og strømstønad til h… | [`forskrift/2025-09-08-1792`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-09-08-1792.html) |
+| 2026-12-17 | Forskrift om endring i forskrift om strømstønad | [`forskrift/2025-09-08-1791`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-09-08-1791.html) |
+| 2026-12-17 | Endr. i forskrift om losavgifter | [`forskrift/1994-12-23-1128`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1994-12-23-1128.html) |
+| 2026-12-17 | Endr. i CBAM-forskriften | [`forskrift/2026-11-27-2556`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2026-11-27-2556.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ---
@@ -152,7 +152,7 @@ Pick a law, pick two versions, see exactly what changed. Word-level diff in the 
 |---|---|
 | 📜 **Complete coverage** | All 783 formal laws + 3,421 central regulations |
 | 🔔 **Per-law Atom feeds** | 2,627 subscribable feeds — one per law/forskrift with amendments, plus 35 rettsområde and 16 ministry feeds |
-| 🕰️ **Backdated git history** | 39,618 amendment acts as backdated commits, with commit date = ikrafttredelse |
+| 🕰️ **Backdated git history** | 39,627 amendment acts as backdated commits, with commit date = ikrafttredelse |
 | 📑 **Endringshistorikk per paragraf** | Per-law amendment timeline ([example](https://sondreskarsten.github.io/norwegian-laws/historie/regnskapsloven.html)) plus 13,700+ per-paragraph history pages ([example: § 7-25](https://sondreskarsten.github.io/norwegian-laws/historikk/lov-1998-07-17-56/para-7-25.html)) |
 | 🔍 **Full-text search** | Searches title, body, refid, and common abbreviations (`aml`, `pbl`, `rskl`) |
 | 📊 **Cross-version diff** | Browser-based diff between any two yearly snapshots (`v2001`–`v2027`) |
