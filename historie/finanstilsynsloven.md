@@ -60,3 +60,7 @@ refid: "lov/2024-06-21-41"
 >
 > § 6-5.Offentliggjøring av vedtak om administrative sanksjoner mv.
 >
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*I lov 21. juni 2024 nr. 41 om Finanstilsynet skal § 6-5 fjerde ledd lyde:*

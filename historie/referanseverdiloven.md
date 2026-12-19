@@ -141,9 +141,27 @@ refid: "lov/2015-12-04-95"
 
 *Nåværende annet ledd blir nytt tredje ledd.*
 
+### 2026-12-18 — lov/2026-12-18-81
+
+*Nåværende § 14 blir ny § 15.*
+
+## § 1
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 1 første ledd skal lyde:*
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 1 fjerde ledd skal lyde:*
+
 ## § 10
 
 ### 2026-06-19 — lov/2026-06-19-40
+
+*§ 10 annet ledd skal lyde:*
+
+### 2026-12-18 — lov/2026-12-18-81
 
 *§ 10 annet ledd skal lyde:*
 
@@ -154,4 +172,22 @@ refid: "lov/2015-12-04-95"
 *§ 12 annet ledd annet punktum skal lyde:*
 
 > Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på vegne av foretaket, forsettlig eller uaktsomt har begått en overtredelse som nevnt i første ledd.
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 12 første ledd første punktum skal lyde:*
+
+> Finanstilsynet kan ilegge overtredelsesgebyr ved overtredelse av bestemmelser som nevnt i referanseverdiforordningen artikkel 42 nr. 1, artikkel 28a nr. 1 eller forskrifter gitt til utfylling av disse bestemmelsene.
+>
+
+## § 14
+
+### 2026-12-18 — lov/2026-12-18-81
+
+*§ 14 skal lyde:*
+
+> § 14.Midlertidig forbud mot egenhandel i finansielle instrumenter(1) Dersom ansatte i administratorer av referanseverdier og bidragsytere til en referanseverdi forsettlig eller uaktsomt overtrer bestemmelsene gitt i eller i medhold av markedsmisbruksforordningen artikkel 14 til 20, jf. verdipapirhandelloven § 3-1 første ledd, kan Finanstilsynet fatte vedtak om at vedkommende i en periode på inntil to år ikke skal kunne utføre handel for egen regning i nærmere angitte finansielle instrumenter eller på nærmere angitte markeder.(2) Finanstilsynet kan etter søknad gjøre unntak fra vedtak etter første ledd for nærmere bestemte handler.(3) Adgangen til å ilegge forbud etter bestemmelsen her foreldes to år etter at overtredelsen er opphørt. Fristen avbrytes ved at Finanstilsynet gir forhåndsvarsel eller fatter vedtak om forbud mot å foreta egenhandel.(4) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
+>
+> § 14.Midlertidig forbud mot egenhandel i finansielle instrumenter
 >

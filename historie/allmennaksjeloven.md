@@ -593,6 +593,17 @@ refid: "lov/1997-06-13-45"
 > Ved vurderingen av om en avtale er vesentlig etter annet ledd skal avtaler som datterselskapet eller et annet foretak i samme konsern eller foretaksgruppe, jf. § 8-7 fjerde ledd nr. 3, har inngått med samme tilknyttet part i samme regnskapsår, regnes sammen.
 >
 
+## § 3-20
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*Ny § 3-20 skal lyde:*
+
+> § 3-20.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)(1) Informasjon som gis i samsvar med § 3-15 annet ledd og § 3-19 femte ledd, skal sendes det regulerte markedet der selskapets aksjer er tatt opp til handel, eller Finanstilsynet. Informasjonen skal gis i et datauttrekkbart eller maskinlesbart format. Det regulerte markedet eller Finanstilsynet skal sørge for tilgjengeliggjøring av informasjonen gjennom European Single Access Point (ESAP) i samsvar med forordning (EU) 2023/2859, jf. lov om EØS-finanstilsyn § 3 a første ledd.(2) Informasjonen som sendes etter første ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:selskapets navn og LEI (Legal Entity Identifier)selskapets størrelseskategoriselskapets sektorkategoriinformasjonskategorien indikasjon på om informasjonen inneholder personopplysninger.(3) Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.(4) Det regulerte markedet der selskapets aksjer er tatt opp til handel, kan kreve gebyr av selskapet for å gjøre informasjon nevnt i første ledd tilgjengelig gjennom ESAP.
+>
+> § 3-20.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+>
+
 ## § 4-2
 
 ### 2006-12-15 — lov/2006-12-15-88
@@ -1241,6 +1252,13 @@ refid: "lov/1997-06-13-45"
 *§ 6-16 a fjerde ledd nytt andre punktum skal lyde:*
 
 > Første punktum gjelder tilsvarende ved generalforsamlingens fastsettelse av godtgjørelse til styrets medlemmer etter § 6-10.
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 6-16 a sjette ledd første punktum skal lyde:*
+
+> Retningslinjer som er godkjent av generalforsamlingen og resultatet av avstemningen samt dato, skal uten opphold tilgjengeliggjøres på selskapets nettside og sendes inn og tilgjengeliggjøres som angitt i § 3-20.
 >
 
 ## § 6-16 b
@@ -3097,6 +3115,13 @@ refid: "lov/1997-06-13-45"
 > § 7-6.Bærekraftsrapportering(1) I selskap som har plikt til å utarbeide bærekraftsrapportering etter regnskapsloven § 2-3, skal revisor attestere bærekraftsrapporteringen. Generalforsamlingen kan i stedet velge en annen revisor til å attestere bærekraftsrapporteringen eller en uavhengig tilbyder av attestasjonstjenester dersom det er adgang til dette etter revisorloven § 1-3. Godtgjørelsen skal godkjennes av generalforsamlingen.(2) Den som attesterer bærekraftsrapporteringen, skal hvert regnskapsår avgi en attestasjonsuttalelse om bærekraftsrapportering etter revisorloven § 9-7 a til generalforsamlingen. Uttalelsen skal være styret i hende senest to uker før den ordinære generalforsamlingen. I selskaper som nevnt i § 5-11 b skal uttalelsen være styret i hende senest 22 dager før generalforsamlingen.(3) §§ 7-2, 7-3 og 7-5 gjelder tilsvarende for den som er valgt til å attestere bærekraftsrapporteringen etter første ledd.
 >
 > § 7-6.Bærekraftsrapportering
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*I lov 13. juni 1997 nr. 45 om allmennaksjeselskaper skal § 7-5 a første ledd første punktum lyde:*
+
+> Styret i selskaper som ikke er små foretak etter regnskapsloven, skal hvert år ha et møte med revisor uten at daglig leder eller andre fra den daglige ledelsen er til stede.
 >
 
 ## § 23

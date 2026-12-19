@@ -243,3 +243,12 @@ refid: "lov/2024-03-08-9"
 ### 2025-06-20 — lov/2025-06-20-101
 
 *§ 16-4 nåværende fjerde og femte ledd blir femte og nytt sjette ledd.*
+
+## (annet)
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*I lov 8. mars 2024 nr. 9 om universiteter og høyskoler skal § 6-6 første ledd første punktum lyde:*
+
+> Regnskapslovens unntak for små foretak gjelder ikke for private universiteter og høyskoler.
+>

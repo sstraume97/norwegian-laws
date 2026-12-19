@@ -83,3 +83,10 @@ refid: "lov/2005-12-21-123"
 
 > avgiftsinntekter ved utslipp av CO2i petroleumsvirksomhet på kontinentalsokkelen
 >
+
+### 2026-12-18 — lov/2026-12-18-86
+
+*§ 4 tredje ledd nr. 1 skal lyde:*
+
+> de samlede skatte- og avgiftsinntekter som innkreves ifølge lov 26. mars 1999 nr. 14 om skatt av formue og inntekt kapittel 20 og lov 29. november 1996 nr. 72 om petroleumsvirksomhet
+>

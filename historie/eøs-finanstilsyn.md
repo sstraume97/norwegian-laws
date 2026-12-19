@@ -26,6 +26,15 @@ refid: "lov/2016-06-17-30"
 
 *I § 7 oppheves ny § 13-6 a i nr. 1 om endringer i lov 29. juni 2007 nr. 75 om verdipapirhandel.*
 
+### 2026-12-18 — lov/2026-12-18-83
+
+*I lov 17. juni 2016 nr. 30 om EØS-finanstilsyn skal ny § 3 a lyde:*
+
+> § 3 a.ESAP-forordningen(1) Forordning (EU) 2023/2859 om opprettelse av et felles europeisk tilgangspunkt som gir sentralisert tilgang til offentlig tilgjengelig informasjon med relevans for finansielle tjenester, kapitalmarkeder og bærekraft (ESAP-forordningen), som inntatt i EØS-avtalen vedlegg IX nr. 31s, gjelder som lov. Forordningen gjelder med tilpasningene som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.(2) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her, herunder utpeke et eller flere innsamlingsorgan etter forordningens artikkel 3 nr. 2, og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter EØS-avtalen.
+>
+> § 3 a.ESAP-forordningen
+>
+
 ## § 1
 
 ### 2025-05-27 — lov/2025-05-27-20

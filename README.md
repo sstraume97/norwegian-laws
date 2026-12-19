@@ -10,7 +10,7 @@
   <a href="https://github.com/sondreskarsten/norwegian-laws/actions/workflows/deploy.yml"><img alt="Build" src="https://github.com/sondreskarsten/norwegian-laws/actions/workflows/deploy.yml/badge.svg"></a>
   <a href="https://github.com/sondreskarsten/norwegian-laws/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/sondreskarsten/norwegian-laws?label=updated&color=2780e3"></a>
   <img alt="Coverage" src="https://img.shields.io/badge/coverage-4%2C204_documents-2780e3">
-  <img alt="Amendments" src="https://img.shields.io/badge/dated_amendments-39%2C627-ba0c2f">
+  <img alt="Amendments" src="https://img.shields.io/badge/dated_amendments-39%2C710-ba0c2f">
   <img alt="Feeds" src="https://img.shields.io/badge/atom_feeds-2%2C627-7a92b8">
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/code-MIT-success"></a>
   <img alt="Data license" src="https://img.shields.io/badge/data-NLOD_2.0-blue">
@@ -42,21 +42,21 @@ The most recently published lover and forskrifter from Norsk Lovtidend, auto-upd
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-12-11 | Endringslov til tobakksskadeloven | [`lov/1973-03-09-14`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1973-03-09-14.html) [`lov/2017-02-10-5`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2017-02-10-5.html) |
-| 2026-06-23 | Endringslov til endringslov til merverdiavgiftsloven | [`lov/2009-06-19-58`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2009-06-19-58.html) [`lov/2025-12-22-121`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2025-12-22-121.html) |
-| 2026-06-23 | Endringslov til utleveringsloven | [`lov/1975-06-13-39`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1975-06-13-39.html) |
-| 2026-06-23 | Endringslov til folketrygdloven | [`lov/1997-02-28-19`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1997-02-28-19.html) |
-| 2026-06-23 | Endringslov til folketrygdloven | [`lov/1997-02-28-19`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1997-02-28-19.html) |
+| 2026-12-18 | Endringslov til regnskapsloven mv. | [`lov/1997-06-13-44`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1997-06-13-44.html) [`lov/1997-06-13-45`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1997-06-13-45.html) [`lov/1998-07-17-56`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1998-07-17-56.html) … |
+| 2026-12-18 | Endringslov til verdipapirfondloven | [`lov/2011-11-25-44`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2011-11-25-44.html) |
+| 2026-12-18 | Endringslov til verdipapirhandelloven mv. | [`lov/2007-06-29-75`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2007-06-29-75.html) [`lov/2015-12-04-95`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2015-12-04-95.html) [`lov/2025-06-20-106`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2025-06-20-106.html) |
+| 2026-12-18 | Endringslov til verdipapirhandelloven | [`lov/2007-06-29-75`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2007-06-29-75.html) |
+| 2026-12-18 | Endringslov til finansmarkedslovgivningen | [`lov/1997-06-13-45`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1997-06-13-45.html) [`lov/1998-07-17-56`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-1998-07-17-56.html) [`lov/2007-06-29-75`](https://sondreskarsten.github.io/norwegian-laws/lover/lov-2007-06-29-75.html) … |
 
 **Forskrifter:**
 
 | Date | Amendment | Targets |
 |---|---|---|
-| 2026-12-17 | Forskrift om endring i forskrift om prisnedskriving ved salg til sp… | [`forskrift/2020-06-22-1400`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2020-06-22-1400.html) |
-| 2026-12-17 | Forskrift om endring i forskrift om Norgespris og strømstønad til h… | [`forskrift/2025-09-08-1792`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-09-08-1792.html) |
-| 2026-12-17 | Forskrift om endring i forskrift om strømstønad | [`forskrift/2025-09-08-1791`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2025-09-08-1791.html) |
-| 2026-12-17 | Endr. i forskrift om losavgifter | [`forskrift/1994-12-23-1128`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1994-12-23-1128.html) |
-| 2026-12-17 | Endr. i CBAM-forskriften | [`forskrift/2026-11-27-2556`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2026-11-27-2556.html) |
+| 2026-12-18 | Endr. i CBAM-forskriften | [`forskrift/2026-11-27-2556`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2026-11-27-2556.html) |
+| 2026-12-18 | Forskrift om endring av satser | [`forskrift/1998-09-16-890`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1998-09-16-890.html) [`forskrift/2017-12-13-2100`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2017-12-13-2100.html) [`forskrift/2015-07-02-867`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2015-07-02-867.html) … |
+| 2026-12-18 | Forskrift om endring i forskrift om standarder og nasjonale e-helse… | [`forskrift/2015-07-01-853`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2015-07-01-853.html) |
+| 2026-12-18 | Forskrift om endring i forskrift om omsetningsavgift på jordbruksva… | [`forskrift/1999-06-29-763`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1999-06-29-763.html) |
+| 2026-12-18 | Forskrift om endring i forskrift om tilskudd til audiovisuell produ… | [`forskrift/2016-10-31-1264`](https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2016-10-31-1264.html) |
 <!-- RECENT_AMENDMENTS_END -->
 
 ---
@@ -152,7 +152,7 @@ Pick a law, pick two versions, see exactly what changed. Word-level diff in the 
 |---|---|
 | 📜 **Complete coverage** | All 783 formal laws + 3,421 central regulations |
 | 🔔 **Per-law Atom feeds** | 2,627 subscribable feeds — one per law/forskrift with amendments, plus 35 rettsområde and 16 ministry feeds |
-| 🕰️ **Backdated git history** | 39,627 amendment acts as backdated commits, with commit date = ikrafttredelse |
+| 🕰️ **Backdated git history** | 39,710 amendment acts as backdated commits, with commit date = ikrafttredelse |
 | 📑 **Endringshistorikk per paragraf** | Per-law amendment timeline ([example](https://sondreskarsten.github.io/norwegian-laws/historie/regnskapsloven.html)) plus 13,700+ per-paragraph history pages ([example: § 7-25](https://sondreskarsten.github.io/norwegian-laws/historikk/lov-1998-07-17-56/para-7-25.html)) |
 | 🔍 **Full-text search** | Searches title, body, refid, and common abbreviations (`aml`, `pbl`, `rskl`) |
 | 📊 **Cross-version diff** | Browser-based diff between any two yearly snapshots (`v2001`–`v2027`) |

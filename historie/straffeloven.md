@@ -3085,6 +3085,13 @@ refid: "lov/2005-05-20-28"
 > Er eieren eller rettighetshaveren ukjent eller uten kjent oppholdssted i Norge, kan inndragning av beslaglagt utbytte eller ting foretas i sak mot lovbryteren eller den som var besitter ved beslaget, såfremt det finnes rimelig av hensyn til eieren.
 >
 
+### 2026-12-18 — lov/2026-12-18-89
+
+*§ 74 nytt femte ledd skal lyde:*
+
+> Sak om selvstendig inndragning etter § 68 a reises etter reglene i straffeprosessloven kapittel 28.
+>
+
 ## § 76
 
 ### 2007-04-13 — lov/2007-04-13-14

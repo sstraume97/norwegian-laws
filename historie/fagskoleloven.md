@@ -41,6 +41,13 @@ refid: "lov/2018-06-08-28"
 > Departementet kan fastsette forskrift om saksbehandlingsregler for NOKUTs virksomhet.
 >
 
+### 2026-12-18 — lov/2026-12-18-79
+
+*I lov 8. juni 2018 nr. 28 om høyere yrkesfaglig utdanning skal § 33 første ledd annet punktum lyde:*
+
+> Regnskapslovens unntak for små foretak gjelder ikke for private fagskoler.
+>
+
 ## § 14 a
 
 ### 2019-06-21 — lov/2019-06-21-61

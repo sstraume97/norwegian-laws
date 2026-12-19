@@ -5,6 +5,17 @@ refid: "lov/2007-06-29-75"
 
 # Endringshistorikk: Verdipapirhandelloven – vphl
 
+## § 1-4
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 1-4 skal lyde:*
+
+> § 1-4.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)(1) Informasjon som omfattes av § 9-30 tredje ledd, § 9-31 tredje ledd nr. 3, 4 og 6, § 9-56 tredje ledd, § 11-10 femte ledd tredje punktum, § 12-3 tredje ledd og § 15-3 første ledd nr. 2, skal sendes mottakeren i et datauttrekkbart eller maskinlesbart format.(2) Informasjonen som sendes etter første ledd, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:navn og, hvis tilgjengelig, LEI (Legal Entity Identifier) på verdipapirforetaket, markedsoperatøren, utstederen eller den tilknyttede agenten som informasjonen gjelderstørrelseskategori på verdipapirforetaket, markedsoperatøren eller utstederen som informasjonen gjelderinformasjonskategorien indikasjon på om informasjonen inneholder personopplysninger.(3) Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.(4) Den offisielt utpekte lagringsmekanismen eller operatøren av den multilaterale handelsfasiliteten kan kreve gebyr av utsteder for å gjøre informasjon omfattet av § 5-12 og § 9-31 tredje ledd tilgjengelig gjennom ESAP.
+>
+> § 1-4.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+>
+
 ## § 2-1
 
 ### 2019-06-21 — lov/2019-06-21-41
@@ -110,6 +121,45 @@ refid: "lov/2007-06-29-75"
 
 > (1) EØS-avtalen vedlegg IX nr. 29a forordning (EU) nr. 596/2014 (markedsmisbruksforordningen), som endret ved forordning (EU) 2016/1011 om referanseverdier og forordning (EU) 2019/2115 om å fremme bruken av SMB-vekstmarkeder, gjelder som lov med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
 >
+
+### 2026-12-18 — lov/2026-12-18-81
+
+*§ 3-1 første ledd skal lyde:*
+
+> forordning (EU) 2016/1011
+>
+> forordning (EU) 2019/2115
+>
+> forordning (EU) 2023/2869
+>
+> forordning (EU) 2024/2809
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 3-1 første ledd skal lyde:*
+
+> forordning (EU) 2016/1011
+>
+> forordning (EU) 2019/2115
+>
+> forordning (EU) 2023/2869
+>
+> forordning (EU) 2024/2809
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 3-1 tredje ledd nytt andre punktum skal lyde:*
+
+> Innsamlingsorgan for opplysninger etter markedsmisbruksforordningen artikkel 17 nr. 1 og 2 og artikkel 19 nr. 3 skal være operatøren av handelsplassen der det finansielle instrumentet eller utslippskvoten er tatt opp til handel, jf. artikkel 21a.
+>
+
+## § 3-5
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 3-5 første ledd skal lyde:*
 
 ## § 3-6
 
@@ -372,6 +422,10 @@ refid: "lov/2007-06-29-75"
 >
 > (3) Melding etter dette kapittelet kan gis på norsk eller engelsk.
 >
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 4-8 annet ledd skal lyde:*
 
 ## § 5-1
 
@@ -646,6 +700,17 @@ refid: "lov/2007-06-29-75"
 > (6) Innkalling til generalforsamling for beslutning av vedtektsfestede tiltak som nevnt i tredje og fjerde ledd kan, uten hensyn til fristen for innkalling til generalforsamling etter allmennaksjeloven § 5-11 b nr. 1, sendes aksjeeierne senest to uker før møtet skal holdes. Vedtektene kan sette en lengre frist for innkalling til generalforsamling for beslutning av vedtak som nevnt i fjerde ledd.
 >
 
+## § 6-24
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*Ny § 6-24 skal lyde:*
+
+> § 6-24.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)(1) Informasjon som gis i samsvar med § 6-8 første ledd, § 6-16 første ledd første punktum eller forskrift med hjemmel i § 6-10 fjerde ledd annet punktum, skal sendes tilbudsmyndigheten i et datauttrekkbart eller maskinlesbart format. Tilbudsmyndigheten skal sørge for tilgjengeliggjøring av informasjonen gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.(2) Informasjonen som sendes etter første ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:foretakets navn og LEI (Legal Entity Identifier)foretakets størrelseskategoriinformasjonskategorien indikasjon på om informasjonen inneholder personopplysninger.(3) Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
+>
+> § 6-24.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+>
+
 ## § 7-1
 
 ### 2021-12-22 — lov/2021-12-22-162
@@ -666,6 +731,32 @@ refid: "lov/2007-06-29-75"
 
 *§ 7-1 første ledd skal lyde:*
 
+### 2026-12-18 — lov/2026-12-18-81
+
+*§ 7-1 første ledd skal lyde:*
+
+> forordning (EU) 2019/2115
+>
+> forordning (EU) 2021/337
+>
+> forordning (EU) 2023/2869
+>
+> forordning (EU) 2024/2809
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 7-1 første ledd skal lyde:*
+
+> forordning (EU) 2019/2115
+>
+> forordning (EU) 2021/337
+>
+> forordning (EU) 2023/2869
+>
+> forordning (EU) 2024/2809
+>
+
 ## § 7-2
 
 ### 2012-06-22 — lov/2012-06-22-35
@@ -673,6 +764,17 @@ refid: "lov/2007-06-29-75"
 *§ 7-2 første punktum skal lyde:*
 
 > Ved tilbud om tegning eller kjøp av omsettelige verdipapirer som rettes til 150 personer eller flere i det norske verdipapirmarkedet og gjelder et beløp på minst 1 000 000 euro beregnet over en periode på 12 måneder, skal det utarbeides prospekt etter reglene i dette kapittelet.
+>
+
+## § 7-3
+
+### 2026-12-18 — lov/2026-12-18-81
+
+*§ 7-3 skal lyde:*
+
+> § 7-3.Beløpsgrense for plikt til å utarbeide EØS-prospektOffentlig tilbud om tegning eller kjøp av verdipapirer er unntatt fra kravet om å utarbeide EØS-prospekt etter artikkel 3 nr. 2 i prospektforordningen dersom det samlede vederlaget for hvert slikt tilbud i EØS er mindre enn 12 millioner euro beregnet over en periode på tolv måneder.
+>
+> § 7-3.Beløpsgrense for plikt til å utarbeide EØS-prospekt
 >
 
 ## § 7-4
@@ -721,6 +823,10 @@ refid: "lov/2007-06-29-75"
 > verdipapirer som tilbys som vederlag ved oppkjøp, forutsatt at det foreligger et dokument som prospektmyndigheten anser at gir tilsvarende opplysninger som det som følger av § 7-13,aksjer som tilbys vederlagsfritt til eksisterende aksjeeiere, og utbytte utbetalt i form av aksjer i samme klasse som de aksjer slikt utbytte utbetales for, forutsatt at nevnte aksjer er i samme klasse som allerede noterte aksjer, og at det foreligger et dokument med opplysninger om aksjeklasse, antall aksjer samt bakgrunn og vilkår for tilbudet,
 >
 
+### 2026-12-18 — lov/2026-12-18-81
+
+*§ 7-5 første ledd skal lyde:*
+
 ## § 7-6
 
 ### 2012-06-22 — lov/2012-06-22-35
@@ -746,11 +852,56 @@ refid: "lov/2007-06-29-75"
 > tilbud som gjelder beløp under 5 000 000 euro, forutsatt at det er utarbeidet prospekt etter bestemmelsene i medhold av § 7-13 annet ledd og §§ 7-14 til 7-21.
 >
 
+### 2026-12-18 — lov/2026-12-18-81
+
+*§ 7-7 første ledd skal lyde:*
+
 ## § 7-8
 
 ### 2010-06-04 — lov/2010-06-04-20
 
 *§ 7-8 sjette ledd annet punktum oppheves.*
+
+### 2026-12-18 — lov/2026-12-18-81
+
+*§ 7-8 skal lyde:*
+
+> § 7-8.Offentliggjøring av nasjonale prospekter(1) Nasjonale prospekter skal offentliggjøres i samsvar med prospektforordningen artikkel 21 nr. 2, jf. § 7-1. Offentliggjøring skal senest skje når tilbudsperioden starter.(2) Dersom det orienteres om tilbud i annonser eller på annen måte, skal det samtidig informeres om at nærmere opplysninger fremgår av det nasjonale prospektet, samt hvor prospektet er elektronisk tilgjengelig. Informasjonen skal være i overensstemmelse med opplysningene i prospektet.(3) Akseptformular kan bare gis ut sammen med et fullstendig nasjonalt prospekt.
+>
+> § 7-8.Offentliggjøring av nasjonale prospekter
+>
+
+## § 7-9
+
+### 2026-12-18 — lov/2026-12-18-81
+
+*§ 7-9 paragrafoverskriften og første ledd skal lyde:*
+
+> § 7-9.Gyldigheten av nasjonale prospekterNasjonale prospekter er gyldige i 12 måneder etter offentliggjøring, forutsatt at det utarbeides et tillegg som nevnt i § 7-10, der det er krav om dette.
+>
+> § 7-9.Gyldigheten av nasjonale prospekter
+>
+
+### 2026-12-18 — lov/2026-12-18-81
+
+*§ 7-9 annet til fjerde ledd oppheves.*
+
+## § 7-10
+
+### 2026-12-18 — lov/2026-12-18-81
+
+*§ 7-10 skal lyde:*
+
+> § 7-10.Tillegg til nasjonale prospekter(1) Enhver ny vesentlig omstendighet, feil eller unøyaktighet som kan få betydning for vurderingen av verdipapirene, og som oppstår eller blir kjent mellom tidspunktet for offentliggjøring etter § 7-8 og tidspunktet for akseptperiodens utløp, skal fremgå av et tillegg til prospektet.(2) Tillegget skal offentliggjøres i samsvar med § 7-8 uten ugrunnet opphold.
+>
+> § 7-10.Tillegg til nasjonale prospekter
+>
+
+## § 7-11
+
+### 2026-12-18 — lov/2026-12-18-81
+
+*§ 7-11 første og annet ledd skal lyde:*
 
 ## § 7-12
 
@@ -775,6 +926,15 @@ refid: "lov/2007-06-29-75"
 *§ 7-13 annet ledd skal lyde:*
 
 > (2) Departementet kan i forskrift fastsette regler for innholdet i EØS-prospekter, herunder hvilke utstedere eller tilbud som kan følge forenklede krav.
+>
+
+### 2026-12-18 — lov/2026-12-18-82
+
+*§ 7-13 første ledd nr. 3 og nytt nr. 4 skal lyde:*
+
+> suspendere, eller pålegge relevante handelsplasser å suspendere, handelen i inntil ti sammenhengende arbeidsdager,
+>
+> ilegge pålegg eller forbud som nevnt i nr. 1 eller 2 på ubestemt tid når utstederen ikke har rettet forholdet innen utløpet av ti arbeidsdager.
 >
 
 ## § 7-14
@@ -861,6 +1021,32 @@ refid: "lov/2007-06-29-75"
 ### 2026-02-06 — lov/2026-02-06-3
 
 *§ 8-1 første ledd skal lyde:*
+
+### 2026-12-18 — lov/2026-12-18-81
+
+*§ 8-1 første ledd skal lyde:*
+
+> forordning (EU) nr. 1033/2016
+>
+> forordning (EU) 2022/858
+>
+> forordning (EU) 2023/2869
+>
+> forordning (EU) 2024/2809
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 8-1 første ledd skal lyde:*
+
+> forordning (EU) nr. 1033/2016
+>
+> forordning (EU) 2022/858
+>
+> forordning (EU) 2023/2869
+>
+> forordning (EU) 2024/2809
+>
 
 ## § 8-2
 
@@ -1228,6 +1414,19 @@ refid: "lov/2007-06-29-75"
 > (4) Departementet kan gi forskrift om retningslinjer for aktivt eierskap.
 >
 
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 9-16 a fjerde og nytt femte ledd skal lyde:*
+
+> verdipapirforetakets navn og LEI (Legal Entity Identifier)
+>
+> verdipapirforetakets størrelseskategori
+>
+> informasjonskategori
+>
+> en indikasjon på om informasjonen inneholder personopplysninger.
+>
+
 ## § 9-18
 
 ### 2013-06-14 — lov/2013-06-14-34
@@ -1370,6 +1569,19 @@ refid: "lov/2007-06-29-75"
 > Finanstilsynet skal kreve at andre markedsplasser og systematiske internaliserere som handler det aktuelle finansielle instrumentet, suspenderer eller stryker instrumentet fra handel dersom beslutningen om suspensjon eller strykning er begrunnet i overtakelsestilbud, mistanke om markedsmisbruk eller ikke-offentliggjøring av innsideinformasjon om utstederen eller det finansielle instrumentet i strid med artikkel 7 og 17 i markedsmisbruksforordningen, jf. § 3-1, med mindre dette kan medføre vesentlig ulempe for eierne av instrumentet eller fasilitetens funksjon.
 >
 
+### 2026-12-18 — lov/2026-12-18-81
+
+*§ 9-30 femte ledd skal lyde:*
+
+> at en operatør av en multilateral handelsfasilitet eller en organisert handelsfasilitet skal suspendere eller stryke et finansielt instrument på fasiliteten i medhold av første og annet ledd hvis det ikke lenger tilfredsstiller vilkårene for opptak til handel,
+>
+> at en operatør av en multilateral handelsfasilitet eller en organisert handelsfasilitet skal suspendere et finansielt instrument på fasiliteten i medhold av første og annet ledd ved mistanke om overtredelse av plikt til offentliggjøring av innsideinformasjon i strid med artikkel 17 i markedsmisbruksforordningen, jf. § 3-1.
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 9-30 tredje ledd skal lyde:*
+
 ## § 9-30 a
 
 ### 2019-06-21 — lov/2019-06-21-41
@@ -1389,6 +1601,12 @@ refid: "lov/2007-06-29-75"
 >
 > § 9-30 a.Saksbehandling mv.
 >
+
+## § 9-31
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 9-31 fjerde ledd skal lyde:*
 
 ## § 9-33
 
@@ -1432,6 +1650,12 @@ refid: "lov/2007-06-29-75"
 > annen informasjon som Finanstilsynet finner nødvendig for å muliggjøre en allsidig overvåkning av filialens virksomhet.
 >
 
+## § 9-39
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 9-39 første ledd skal lyde:*
+
 ## § 9-42
 
 ### 2021-06-18 — lov/2021-06-18-100
@@ -1467,6 +1691,12 @@ refid: "lov/2007-06-29-75"
 ### 2024-06-21 — lov/2024-06-21-41
 
 *§ 9-47 sjette ledd skal lyde:*
+
+## § 9-56
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 9-56 nytt tredje ledd skal lyde:*
 
 ## § 10-1a
 
@@ -1672,6 +1902,15 @@ refid: "lov/2007-06-29-75"
 > (3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her, og kan i forskrift fastsette tidsbegrensede unntak fra første ledd.
 >
 
+## § 10-22
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 10-22 tredje ledd andre punktum skal lyde:*
+
+> Registeret skal føres av Finanstilsynet, som skal sørge for tilgjengeliggjøring av opplysningene i registeret gjennom European Single Access Point (ESAP) slik det fremgår av ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.
+>
+
 ## § 10-23
 
 ### 2022-06-22 — lov/2022-06-22-79
@@ -1701,6 +1940,15 @@ refid: "lov/2007-06-29-75"
 *§ 11-3 første ledd nr. 5 skal lyde:*
 
 > markedsoperatøren ikke etterkommer pålegg gitt i medhold av § 19-7 eller finanstilsynsloven § 4-1.
+>
+
+## § 11-10
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 11-10 femte ledd tredje og nytt fjerde punktum skal lyde:*
+
+> Markedsoperatøren skal offentliggjøre opplysninger om egne og det regulerte markedets eiere og eierandeler og sende opplysningene til Finanstilsynet i samsvar med § 1-4. Finanstilsynet skal sørge for tilgjengeliggjøring av informasjonen gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.
 >
 
 ## § 11-13
@@ -1770,6 +2018,19 @@ refid: "lov/2007-06-29-75"
 
 > Finanstilsynet skal kreve at andre handelsplasser og systematiske internaliserere som handler det aktuelle finansielle instrumentet, suspenderer eller stryker instrumentet fra handel dersom beslutningen om suspensjon eller strykning er begrunnet i overtakelsestilbud, mistanke om markedsmisbruk eller manglende offentliggjøring av innsideinformasjon om utstederen eller det finansielle instrumentet i strid med artikkel 7 og 17 i markedsmisbruksforordningen, jf. § 3-1, med mindre dette kan medføre vesentlig ulempe for eierne av instrumentet eller markedets funksjon.
 >
+
+### 2026-12-18 — lov/2026-12-18-81
+
+*§ 12-3 femte ledd skal lyde:*
+
+> at markedsoperatøren skal suspendere eller stryke et finansielt instrument på et regulert marked i medhold av første og annet ledd hvis det ikke lenger tilfredsstiller vilkårene for opptak til handel,
+>
+> at markedsoperatøren skal suspendere et finansielt instrument på et regulert marked i medhold av første og annet ledd ved mistanke om overtredelse av plikt til offentliggjøring av innsideinformasjon i strid med artikkel 17 i markedsmisbruksforordningen, jf. § 3-1.
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 12-3 tredje ledd skal lyde:*
 
 ## § 12-8
 
@@ -2011,6 +2272,13 @@ refid: "lov/2007-06-29-75"
 > (3) Medlemmer på regulert marked, deltakere på multilaterale handelsfasiliteter og kunder av organiserte handelsfasiliteter skal minst daglig rapportere følgende til verdipapirforetaket eller markedsoperatøren som driver handelsplassen:opplysninger om sine egne posisjoner som innehas gjennom kontrakter som handles på denne handelsplassen, ogopplysninger om posisjonene som innehas av kundene og kundenes kunder ned til sluttkundenivå.
 >
 > (4) Pliktene etter første til tredje ledd gjelder ikke for de varederivatene som er omsettelige verdipapirer som nevnt i § 2-4 første ledd nr. 3.
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 15-3 første ledd nr. 2 skal lyde:*
+
+> Den ukentlige rapporten skal sendes til Finanstilsynet og Den europeiske verdipapir- og markedstilsynsmyndighet i samsvar med § 1-4.
 >
 
 ## § 15-6
@@ -2464,6 +2732,10 @@ refid: "lov/2007-06-29-75"
 
 *§ 19-2 første ledd skal lyde:*
 
+### 2026-12-18 — lov/2026-12-18-82
+
+*§ 19-2 niende ledd skal lyde:*
+
 ## § 19-3
 
 ### 2018-06-15 — lov/2018-06-15-35
@@ -2492,6 +2764,12 @@ refid: "lov/2007-06-29-75"
 ### 2024-06-25 — lov/2024-06-25-60
 
 *§ 19-4 oppheves.*
+
+## § 19-5
+
+### 2026-12-18 — lov/2026-12-18-82
+
+*§ 19-5 første ledd innledningen skal lyde:*
 
 ## § 19-6
 
@@ -2658,6 +2936,25 @@ refid: "lov/2007-06-29-75"
 
 *§ 21-1 femte ledd oppheves.*
 
+### 2026-12-18 — lov/2026-12-18-81
+
+*§ 21-1 tredje ledd skal lyde:*
+
+> Ved overtredelse av markedsmisbruksforordningen artikkel 14 bokstav c, artikkel 15 og § 3-7 kan det fastsettes et overtredelsesgebyr på inntil 127 millioner kroner eller på opptil 15 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap.
+>
+> Ved overtredelse av markedsmisbruksforordningen artikkel 16 kan det fastsettes et overtredelsesgebyr på inntil 22 millioner kroner eller på opptil 2 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap.
+>
+> Ved overtredelse av markedsmisbruksforordningen artikkel 17 kan det fastsettes et overtredelsesgebyr på opptil 2 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap. Dersom Finanstilsynet finner at gebyr utmålt etter samlet årsomsetning blir uforholdsmessig lavt på bakgrunn av momentene i § 21-14, kan det i stedet fastsettes et overtredelsesgebyr på inntil 22 millioner kroner eller på inntil 9 millioner dersom den juridiske personen er et SMB som definert i artikkel 2 i Vedlegg til Kommisjonsanbefaling 2003/361/EC.
+>
+> Ved overtredelse av markedsmisbruksforordningen artikkel 18 og 19 kan det fastsettes et overtredelsesgebyr på opptil 0,8 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap. Dersom Finanstilsynet finner at gebyr utmålt etter samlet årsomsetning blir uforholdsmessig lavt ut fra momentene i § 21-14, kan det i stedet fastsettes et overtredelsesgebyr på inntil 22 millioner kroner eller på inntil 4 millioner dersom den juridiske personen er et SMB som definert i artikkel 2 i Vedlegg til Kommisjonsanbefaling 2003/361/EC.
+>
+> Ved overtredelse av markedsmisbruksforordningen artikkel 20 kan det fastsettes et overtredelsesgebyr på inntil 9 millioner kroner eller på opptil 0,8 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap.
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 21-1 første ledd skal lyde:*
+
 ## § 21-2
 
 ### 2018-06-15 — lov/2018-06-15-35
@@ -2666,6 +2963,10 @@ refid: "lov/2007-06-29-75"
 
 > (1) Dersom det er oppnådd vinning ved en uaktsom eller forsettlig overtredelse av § 3-3 første ledd, § 3-4, § 3-6 første og annet ledd, § 3-7, § 3-8, § 3-9, § 3-10, § 9-8, § 10-3, § 10-4, § 10-9 til § 10-17, eller shortsalgforordningen artiklene 12 til 15 som gjennomført i § 3-14 eller forskrifter gitt til utfylling av disse bestemmelsene, kan den som vinningen er tilfalt, pålegges helt eller delvis å avstå denne. Dette gjelder også når den som vinningen tilfaller, er en annen enn lovovertrederen. Kan størrelsen av vinningen ikke godtgjøres, fastsettes beløpet skjønnsmessig.
 >
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 21-2 første ledd skal lyde:*
 
 ## § 21-3
 
@@ -2690,6 +2991,10 @@ refid: "lov/2007-06-29-75"
 > (1) Finanstilsynet kan ilegge overtredelsesgebyr ved overtredelse av reglene i kapittel 4 og § 5-8 første og tredje ledd og forskrifter gitt til utfylling av disse bestemmelsene.
 >
 
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 21-3 annet ledd skal lyde:*
+
 ## § 21-4
 
 ### 2018-06-15 — lov/2018-06-15-35
@@ -2701,6 +3006,17 @@ refid: "lov/2007-06-29-75"
 > (2) Finanstilsynet kan ilegge foretak som nevnt i § 19-1 tredje ledd overtredelsesgebyr dersom foretakets finansielle rapportering eller rapportering om betaling til myndigheter, ikke er i samsvar med lov eller forskrift når overtredelsen har skjedd forsettlig eller uaktsomt. Klage over slikt vedtak følger reglene i § 19-8.
 >
 > (3) Ved forsettlig eller uaktsom overtredelse av bestemmelsene i §§ 5-2 eller 5-3, samt forskrifter gitt for å utfylle disse bestemmelsene, kan Finanstilsynet ilegge overtredelsesgebyr. Første ledd annet og tredje punktum gjelder tilsvarende. Dersom Finanstilsynets myndighet til å føre tilsyn med overholdelsen av §§ 5-2 og 5-3 er delegert til regulert marked i henhold til § 19-1 annet ledd, kan vedkommende regulerte marked ilegge overtredelsesgebyr etter dette ledd. Klage over vedtak av regulert marked følger reglene i § 12-10. Bestemmelsen i § 19-6 tredje ledd gjelder tilsvarende for regulert marked.
+>
+
+## § 21-4 a
+
+### 2026-12-18 — lov/2026-12-18-82
+
+*Ny § 21-4 a skal lyde:*
+
+> § 21-4 a.Overtredelse av regler om europeiske grønne obligasjoner(1) Finanstilsynet kan ilegge overtredelsesgebyr ved overtredelse av artikkel 10 til 15 om offentliggjøring og ekstern kontroll, artikkel 18 og 19 om verdipapiriseringsbaserte obligasjoner, og artikkel 21 om maler for andre bærekraftsrelaterte obligasjoner i forordningen om europeiske grønne obligasjoner, jf. § 7-11 a, og forskrifter gitt til utfylling av disse bestemmelsene.(2) For juridiske personer kan det fastsettes overtredelsesgebyr på inntil 6 millioner kroner, eller opptil 0,5 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap.(3) For fysiske personer kan det fastsettes overtredelsesgebyr på inntil 600 000 kroner.(4) Overtredelsesgebyret kan fastsettes til inntil to ganger oppnådd fortjeneste eller unngått tap som følge av overtredelsen, dersom dette gir høyere gebyr enn utmålingen etter annet og tredje ledd.(5) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
+>
+> § 21-4 a.Overtredelse av regler om europeiske grønne obligasjoner
 >
 
 ## § 21-5
@@ -2756,6 +3072,15 @@ refid: "lov/2007-06-29-75"
 *§ 21-14 nytt nr. 9 skal lyde:*
 
 > eventuelle følger av overtredelsen for finansiell stabilitet,
+>
+
+## § 21-15
+
+### 2026-12-18 — lov/2026-12-18-82
+
+*§ 21-15 fjerde ledd nr. 5 skal lyde:*
+
+> artikkel 10 til 15 om offentliggjøring og ekstern kontroll eller artikkel 18 og 19 om verdipapiriseringsbaserte obligasjoner i forordningen om europeiske grønne obligasjoner, jf. § 7-11 a,
 >
 
 ## § 22-2
@@ -5263,3 +5588,47 @@ refid: "lov/2007-06-29-75"
 ### 2026-06-19 — lov/2026-06-19-40
 
 *Nåværende tredje ledd blir nytt fjerde ledd.*
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*I lov 29. juni 2007 nr. 75 om verdipapirhandel skal § 5-5 tredje ledd første punktum lyde:*
+
+> Dersom utstederen skal utarbeide konsernregnskap etter regnskapsloven § 3-2 annet ledd eller lovgivningen i en EØS-stat, skal det reviderte årsregnskapet bestå av konsernregnskap utarbeidet i samsvar med forordning (EF) nr. 1606/2002, jf. regnskapsloven § 3-9 første og annet ledd.
+>
+
+### 2026-12-18 — lov/2026-12-18-82
+
+*Kapittel 7 avsnitt III skal lyde:*
+
+> III. Europeiske grønne obligasjoner
+>
+> § 7-11 a.Forordning (EU) 2023/2631 om europeiske grønne obligasjoner(1) Forordning (EU) 2023/2631 om europeiske grønne obligasjoner, som inntatt i EØS-avtalen vedlegg IX nr. 29be, gjelder som lov. Forordningen gjelder med tilpasningene som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning (EU) 2023/2869.(2) Når det i loven her vises til forordningen om europeiske grønne obligasjoner, menes forordningen slik den til enhver tid er gjennomført eller endret etter første eller tredje ledd.(3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter EØS-avtalen.(4) Finanstilsynet er innsamlingsorgan etter forordningen som nevnt i første ledd.(5) Departementet kan i forskrift gi nærmere regler om ikke-samarbeidsvillige jurisdiksjoner for skattemessige formål som nevnt i artikkel 9 i forordningen om europeiske grønne obligasjoner, jf. § 7-11 a.
+>
+> § 7-11 a.Forordning (EU) 2023/2631 om europeiske grønne obligasjoner
+>
+> § 7-11 b.Utlevering av opplysninger til EFTA-domstolenNår EFTA-domstolen behandler en sak som angår bestemmelsene gjennomført i forordningen om europeiske grønne obligasjoner, jf. § 7-11 a, eller i forskrift gitt til utfylling av disse bestemmelsene, kan enhver uten hinder av lovbestemt taushetsplikt gi domstolen de opplysninger som domstolen kan kreve i medhold av avtale om Det europeiske økonomiske samarbeidsområde og avtale mellom EFTA-statene om opprettelse av et overvåkingsorgan og en domstol.
+>
+> § 7-11 b.Utlevering av opplysninger til EFTA-domstolen
+>
+> § 7-11 c.Tillatelse fra tingretten og bistand fra politiet(1) Stedlig tilsyn etter artikkel 56 i forordningen om europeiske grønne obligasjoner, jf. § 7-11 a, krever tillatelse fra tingretten.(2) Finanstilsynet kan kreve bistand fra politiet for å gjennomføre rettens beslutning om stedlig tilsyn.(3) Begjæring om tillatelse etter første ledd fremsettes av Finanstilsynet eller EFTAs overvåkingsorgan for tingretten på det stedet hvor det mest praktisk kan skje. Retten treffer sin avgjørelse ved beslutning. En anke over beslutningen har ikke oppsettende virkning. Straffeprosessloven § 201 første ledd, §§ 117 til 120 jf. § 204, § 207, § 208, § 209, § 213 og kapittel 26 samt forvaltningsloven § 15 annet ledd gjelder så langt de passer. Dersom varsel om stedlig tilsyn kan unnlates etter artikkel 56 nr. 1 i forordningen om europeiske grønne obligasjoner, og Finanstilsynet eller EFTAs overvåkingsorgan anmoder retten om det, skal den begjæringen retter seg mot ikke varsles om begjæringen eller beslutningen.
+>
+> § 7-11 c.Tillatelse fra tingretten og bistand fra politiet
+>
+> § 7-11 d.TvangsfullbyrdelseVed tvangsfullbyrdelse etter artikkel 62 nr. 3 i forordningen om europeiske grønne obligasjoner, jf. § 7-11 a, fører Finanstilsynet kontroll med tvangsgrunnlagets ekthet etter bestemmelsene om tvangsfullbyrdelse i EØS-avtalen artikkel 110.
+>
+> § 7-11 d.Tvangsfullbyrdelse
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*Nåværende fjerde ledd blir nytt sjette ledd og skal lyde:*
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*Nåværende fjerde til sjette ledd blir femte til nytt syvende ledd*
+
+## § 17A-1
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 17A-1 første ledd skal lyde:*

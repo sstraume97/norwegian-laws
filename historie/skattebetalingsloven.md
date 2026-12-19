@@ -116,6 +116,17 @@ refid: "lov/2005-06-17-67"
 
 *§ 1-1 andre ledd bokstav i oppheves.*
 
+### 2026-12-18 — lov/2026-12-18-84
+
+*§ 1-1 annet ledd bokstav a skal lyde:*
+
+> skatt på formue og inntekt og tonnasjeskatt etter skatteloven (formues- og inntektsskatt) og trygdeavgift etter folketrygdloven kapittel 23, herunder forskuddstrekk, skattetrekk etter §§ 5-4, 5-4a og 5-4b, forskuddsskatt, terminskatt og restskatt etter kapitlene 5 til 7 i loven her, samt krav på skatt fastsatt ved summarisk fellesoppgjør etter skatteforvaltningsloven § 12-4
+>
+
+### 2026-12-18 — lov/2026-12-18-84
+
+*§ 1-1 annet ledd bokstav d oppheves.*
+
 ## § 1-3
 
 ### 2006-12-15 — lov/2006-12-15-85
@@ -417,6 +428,21 @@ refid: "lov/2005-06-17-67"
 > (2) Når arbeidstakere stilles til rådighet for andre, svarer både oppdragsgiver og oppdragstaker for at pliktene og ansvaret etter denne lov oppfylles. Pliktene og ansvaret påhviler også den som oppgir å være arbeidsgiver i saker etter utlendingsloven §§ 23 tredje ledd og 24 annet ledd. De ansvarlige kan avtale at en av dem skal utføre pliktene etter denne loven. Slik avtale fritar likevel bare for disse pliktene når og så langt dette bestemmes av skattekontoret.
 >
 
+## § 4-2
+
+### 2026-12-18 — lov/2026-12-18-84
+
+*§ 4-2 nytt femte ledd skal lyde:*
+
+## § 4-3
+
+### 2026-12-18 — lov/2026-12-18-84
+
+*§ 4-3 første punktum skal lyde:*
+
+> Forvaltningslovens regler gjelder ikke for utskriving av forskuddstrekk og forskuddsskatt etter kapitlene 4 til 6 og terminskatt etter kapittel 6a.
+>
+
 ## § 4-4
 
 ### 2006-12-15 — lov/2006-12-15-85
@@ -440,6 +466,10 @@ refid: "lov/2005-06-17-67"
 > Skattyter plikter å sende de meldinger og å gi de opplysninger som er nødvendige for at skattekontoret skal få fastsatt og regulert forskuddstrekk, forskuddsskatt og skattetrekk etter § 5-4 i samsvar med bestemmelsene i denne del av loven.
 >
 
+### 2026-12-18 — lov/2026-12-18-84
+
+*§ 4-4 første ledd skal lyde:*
+
 ## § 4-5
 
 ### 2006-12-15 — lov/2006-12-15-85
@@ -454,6 +484,10 @@ refid: "lov/2005-06-17-67"
 >
 > (2) Skattedirektoratet kan uttøve de funksjoner som tilligger skattekontorene.
 >
+
+### 2026-12-18 — lov/2026-12-18-84
+
+*§ 4-5 første ledd skal lyde:*
 
 ## § 4-6
 
@@ -676,6 +710,13 @@ refid: "lov/2005-06-17-67"
 *§ 5-4 første ledd tredje punktum skal lyde:*
 
 > Arbeidsgiver som utbetaler lønn mv. til skattyter etter reglene i skatteloven kapittel 20 (kildeskattordning), plikter å foreta skattetrekk i henhold til det til enhver tid gjeldende skattekortet og reglene om skattetrekk av slike utbetalinger i dette kapitlet.
+>
+
+### 2026-12-18 — lov/2026-12-18-84
+
+*§ 5-4 første ledd tredje punktum skal lyde:*
+
+> Arbeidsgiver som utbetaler lønn mv. til skattyter etter reglene i skatteloven kapittel 21 (kildeskatteordning), plikter å foreta skattetrekk i henhold til det til enhver tid gjeldende skattekortet og reglene om skattetrekk av slike utbetalinger i dette kapitlet.
 >
 
 ## § 5-4a
@@ -1265,6 +1306,15 @@ refid: "lov/2005-06-17-67"
 > § 5-17.Omgjøring av skattetrekk etter § 5-4 første ledd (kildeskatteordning)
 >
 
+### 2026-12-18 — lov/2026-12-18-84
+
+*§ 5-17 skal lyde:*
+
+> § 5-17.Omgjøring av skattetrekk etter § 5-4 første ledd (kildeskatteordning)Trukket skatt etter § 5-4 første ledd og betalt skatt, jf. § 10-10 første ledd, omgjøres til forskudd på skatt når skattyter trer ut av kildeskatteordningen innenfor et inntektsår, jf. reglene i skatteloven kapittel 21.
+>
+> § 5-17.Omgjøring av skattetrekk etter § 5-4 første ledd (kildeskatteordning)
+>
+
 ## § 6-2
 
 ### 2024-01-01 — lov/2024-01-12-5
@@ -1427,6 +1477,10 @@ refid: "lov/2005-06-17-67"
 
 > (1) Når skattefastsettingen er gjennomført, skal forskuddstrekk, utskrevet forskuddsskatt og tilleggsforskudd innbetalt innen fristen i § 4-7 gå til fradrag i fastsatt skatt. Avregningen foretas av skattekontoret.
 >
+
+### 2026-12-18 — lov/2026-12-18-84
+
+*§ 7-1 første ledd skal lyde:*
 
 ## § 7-3
 
@@ -1609,6 +1663,13 @@ refid: "lov/2005-06-17-67"
 > når petroleumsskatt er godskrevet skattekontorets konto.
 >
 
+### 2026-12-18 — lov/2026-12-18-84
+
+*§ 9-2 annet ledd bokstav c skal lyde:*
+
+> når skatt som nevnt i skatteloven § 20-3, er godskrevet skattekontorets konto.
+>
+
 ## § 9-3
 
 ### 2006-12-15 — lov/2006-12-15-85
@@ -1656,6 +1717,13 @@ refid: "lov/2005-06-17-67"
 *§ 10-1 fyrste ledd skal lyde:*
 
 > (1) Skatte- og avgiftskrav skal betales ved forfall og med de beløp som opprinnelig er fastsatt, selv om fastsettingen er under endring, påklaget eller brakt inn for domstolene. Første punktum gjelder ikke når det kan gis utsatt iverksetting av vedtak etter skatteforvaltningsloven § 14-10 annet ledd, tollavgiftsloven § 12-7 og vareførselsloven § 12-2 fjerde og femte ledd.
+>
+
+### 2026-12-18 — lov/2026-12-18-84
+
+*§ 10-1 tredje ledd første punktum skal lyde:*
+
+> Annet ledd gjelder ikke utbetalinger etter skatteloven § 20-32.
 >
 
 ## § 10-3
@@ -2251,6 +2319,10 @@ refid: "lov/2005-06-17-67"
 
 *§ 11-2 syvende ledd skal lyde:*
 
+### 2026-12-18 — lov/2026-12-18-84
+
+*§ 11-2 fjerde ledd skal lyde:*
+
 ## § 11-3
 
 ### 2005-12-09 — lov/2005-12-09-115
@@ -2339,6 +2411,10 @@ refid: "lov/2005-06-17-67"
 
 > (6) Ved refusjon av for mye betalt kildeskatt på utbytte til utenlandsk aksjonær, jf. skatteforvaltningsloven § 9-6, skal det beregnes renter fra 1. juli i inntektsåret og frem til forfallstidspunktet i § 10-60.
 >
+
+### 2026-12-18 — lov/2026-12-18-84
+
+*§ 11-4 femte ledd skal lyde:*
 
 ## § 11-5
 
@@ -2486,6 +2562,10 @@ refid: "lov/2005-06-17-67"
 >
 
 ### 2025-12-22 — lov/2025-12-22-120
+
+*§ 11-7 tredje ledd skal lyde:*
+
+### 2026-12-18 — lov/2026-12-18-84
 
 *§ 11-7 tredje ledd skal lyde:*
 
@@ -3485,6 +3565,22 @@ refid: "lov/2005-06-17-67"
 
 *§§ 16-41 og 16-42 oppheves.*
 
+### 2026-12-18 — lov/2026-12-18-84
+
+*Overskriften til § 5-4 skal lyde:*
+
+> § 5-4.Plikt til å foreta forskuddstrekk og plikt til å foreta skattetrekk i inntekt etter reglene i skatteloven kapittel 21
+>
+> § 5-4.Plikt til å foreta forskuddstrekk og plikt til å foreta skattetrekk i inntekt etter reglene i skatteloven kapittel 21
+>
+
+### 2026-12-18 — lov/2026-12-18-84
+
+*Overskrift til nytt kapittel 6a skal lyde:*
+
+> Terminskatt
+>
+
 ## § 1
 
 ### 2005-12-09 — lov/2005-12-09-115
@@ -3571,4 +3667,15 @@ refid: "lov/2005-06-17-67"
 *§ 32 første ledd skal lyde:*
 
 > Ved utbetaling eller utlevering av avgiftspliktige midler plikter tingretten å holde tilbake det nødvendige for å dekke vedkommende avgift for så vidt forfallstiden ikke er utsatt i henhold til skattebetalingsloven § 10-31 tredje ledd og § 10-32.
+>
+
+## § 6a-1
+
+### 2026-12-18 — lov/2026-12-18-84
+
+*Ny § 6a-1 skal lyde:*
+
+> § 6a-1.Terminskatt(1) Det skal betales terminskatt på inntekt som nevnt i skatteloven § 20-3 etter reglene i annet til femte ledd nedenfor.(2) Terminskatt etter første ledd skal skrives ut til det beløp som fastsatt skatt ventes å utgjøre for vedkommende inntektsår. Ved utskrivningen fordeles terminskatten i ti deler, jf. § 10-22 første ledd. Hvis særlige forhold tilsier det, kan det i enkelte tilfelle fattes vedtak om at terminene ikke skal være like store. Den skattepliktige skal ha adgang til å uttale seg før utskrivningen finner sted.(3) Terminskatt kan forhøyes eller nedsettes fram til forfallstid for sjette termin med virkning for de fem siste terminene når det er overveiende sannsynlig at den skattepliktige med den utskrevne terminskatten vil få en resterende skatt eller en tilgodesum ved skattefastsettingen for vedkommende år. Den skattepliktige skal ha adgang til å uttale seg før forhøyelse eller nedsettelse finner sted. Endringer i utskrevet terminskatt betales sammen med eller kommer til fradrag ved betaling av de fem siste terminene.(4) Skattyteren kan ved forfall for andre termin, med virkning for de fem første terminene, innbetale tillegg til utskrevet terminskatt når denne antas utilstrekkelig til å dekke den skatt som ventes fastsatt. Tillegget betales med tre like store beløp sammen med andre, tredje og fjerde termin. Tilsvarende kan skattyteren ved forfall for sjuende termin, med virkning for de fem siste terminene, innbetale tillegg til utskrevet terminskatt. Tillegget betales med tre like store beløp sammen med sjuende, åttende og niende termin.(5) Den skattepliktige skal ha melding om utskrevet terminskatt og senere endringer i slik skatt.(6) Departementet kan gjøre vedtak om ansvar for og gjennomføring av betaling av skatt etter denne paragrafen, samt gi utfyllende forskrifter om utskrivning av terminskatt.
+>
+> § 6a-1.Terminskatt
 >

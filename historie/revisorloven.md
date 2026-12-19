@@ -155,6 +155,17 @@ refid: "lov/2020-11-20-128"
 > § 6-4.Opplysninger om revisjonsforetak
 >
 
+## § 6-5
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*Ny § 6-5 skal lyde:*
+
+> § 6-5.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)(1) Finanstilsynet skal sørge for at informasjon som omfattes av § 6-1 sendes til European Single Access Point (ESAP) i et datauttrekkbart format.(2) Innsendingen skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:navn og, hvis tilgjengelig, LEI (Legal Entity Identifier) på den statsautoriserte revisoren eller revisjonsselskapet som informasjonen gjelderinformasjonskategorien indikasjon på om informasjonen inneholder personopplysninger.(3) Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadatainnsendingen skal omfatte, datastruktur og plikt til å bruke elektronisk segl.
+>
+> § 6-5.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+>
+
 ## § 7-1
 
 ### 2024-06-21 — lov/2024-06-21-42
@@ -227,6 +238,13 @@ refid: "lov/2020-11-20-128"
 
 *§ 9-2 første og annet ledd skal lyde:*
 
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 9-2 annet ledd første punktum skal lyde:*
+
+> Før et revisjonsforetak påtar seg eller fortsetter en lovfestet revisjon av et foretak som ikke er et lite foretak etter regnskapsloven § 1-5, eller påtar seg eller fortsetter attestasjon av pliktig bærekraftsrapportering etter regnskapsloven § 2-3, skal det vurderes om revisjonsforetaket har nødvendig tilgang på kompetente personer, tid og ressurser til å utføre oppdraget og om den oppdragsansvarlige revisoren har nødvendig godkjenning.
+>
+
 ## § 9-3
 
 ### 2024-06-21 — lov/2024-06-21-42
@@ -296,6 +314,23 @@ refid: "lov/2020-11-20-128"
 > § 9-7 a.Attestasjonsuttalelse om bærekraftsrapportering
 >
 
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 9-7 a tredje ledd bokstav c skal lyde:*
+
+> gi uttrykk for en mening på grunnlag av et attestasjonsoppdrag som skal gi moderat sikkerhet, ombærekraftsrapporteringen er i samsvar med kravene i regnskapsloven kapittel 2, inkludert standardene for bærekraftsrapportering, og i samsvar med rapporteringskravene i taksonomiforordningen artikkel 8,prosessen som foretaket har gjennomført for å identifisere informasjonen som er rapportert i henhold til standardene, ogoverholdelsen av kravet om å merke bærekraftsrapporteringen i samsvar med kravene til elektronisk rapporteringsformat etter regnskapsloven § 2-7.
+>
+> bærekraftsrapporteringen er i samsvar med kravene i regnskapsloven kapittel 2, inkludert standardene for bærekraftsrapportering, og i samsvar med rapporteringskravene i taksonomiforordningen artikkel 8,
+>
+> prosessen som foretaket har gjennomført for å identifisere informasjonen som er rapportert i henhold til standardene, og
+>
+> overholdelsen av kravet om å merke bærekraftsrapporteringen i samsvar med kravene til elektronisk rapporteringsformat etter regnskapsloven § 2-7.
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 9-7 a fjerde ledd skal lyde:*
+
 ## § 9-8
 
 ### 2024-06-21 — lov/2024-06-21-42
@@ -334,6 +369,14 @@ refid: "lov/2020-11-20-128"
 
 *§ 12-1 første ledd skal lyde:*
 
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 12-1 første ledd skal lyde:*
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 12-1 tredje ledd skal lyde:*
+
 ## § 12-6
 
 ### 2024-06-21 — lov/2024-06-21-42
@@ -346,6 +389,10 @@ refid: "lov/2020-11-20-128"
 
 > Departementet kan i forskrift pålegge meldeplikt og fastsette krav til melding for revisjonsforetak som er hjemmehørende i et land utenfor EØS, og som reviderer årsregnskapet eller attesterer bærekraftsrapporteringen til et foretak notert på regulert marked i Norge, og som ikke er registreringspliktige.
 >
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 12-6 syvende ledd skal lyde:*
 
 ## § 13-1
 
@@ -424,3 +471,11 @@ refid: "lov/2020-11-20-128"
 
 > Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på foretakets vegne, forsettlig eller uaktsomt har overtrådt bestemmelsene nevnt i første ledd.
 >
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*Nåværende § 9-7 a fjerde og femte ledd blir femte og nytt sjette ledd.*
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*Nåværende tredje ledd blir nytt fjerde ledd*

@@ -1295,6 +1295,13 @@ refid: "lov/2005-06-17-90"
 
 *Nåværende tredje og fjerde ledd blir fjerde og nytt femte ledd.*
 
+### 2026-12-18 — lov/2026-12-18-91
+
+*I lov 17. juni 2005 nr. 90 om mekling og rettergang i sivile tvister skal § 6-2 første ledd bokstav c lyde:*
+
+> saker om patenter, kretsmønstre til integrerte kretser, planteforedlerretter, varemerker, design og opphavsrett og nærstående rettigheter, herunder kollektiv forvaltning av opphavsrett mv.,
+>
+
 ## § 152
 
 ### 2007-12-21 — lov/2007-12-21-127

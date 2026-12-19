@@ -143,6 +143,13 @@ refid: "lov/2017-06-16-51"
 > Opplysningene kan bare gis i den utstrekning de er nødvendige for å undersøke om arbeidsgiver har overholdt sin aktivitets- og dokumentasjonsplikt etter likestillings- og diskrimineringsloven § 26.
 >
 
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 26 b annet ledd skal lyde:*
+
+> Opplysningene kan bare gis i den utstrekning de er nødvendige for å undersøke om arbeidsgiver har overholdt sin aktivitets- og dokumentasjonsplikt etter § 26.
+>
+
 ## § 26 c
 
 ### 2019-06-21 — lov/2019-06-21-57
@@ -152,6 +159,13 @@ refid: "lov/2017-06-16-51"
 > § 26 c.Forankring i selskapers styre
 >
 > Styret i aksjeselskaper og allmennaksjeselskaper skal sørge for at plikten til aktivt likestillingsarbeid og plikten til å redegjøre for dette oppfylles i samsvar med likestillings- og diskrimineringsloven §§ 26 og 26 a og regnskapsloven § 3-3 c.
+>
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*§ 26 c første ledd skal lyde:*
+
+> Styret i aksjeselskaper og allmennaksjeselskaper skal sørge for at plikten til aktivt likestillingsarbeid og plikten til å redegjøre for dette oppfylles i samsvar med §§ 26 og 26 a.
 >
 
 ## § 26a

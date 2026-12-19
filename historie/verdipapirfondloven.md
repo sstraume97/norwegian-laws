@@ -56,6 +56,10 @@ refid: "lov/2011-11-25-44"
 > (3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter EØS-avtalen.
 >
 
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 1-7 første ledd skal lyde:*
+
 ## § 1-8
 
 ### 2022-06-22 — lov/2022-06-22-79
@@ -140,6 +144,21 @@ refid: "lov/2011-11-25-44"
 
 > (5) Forvaltningsselskapet skal informere Finanstilsynet og myndigheten i vertslandet skriftlig før det gjennomfører endringer i det som tidligere er opplyst. Der det er etablert filial, skal informasjon om endring gis minst én måned før endringen gjennomføres. Dersom endringen i en filial medfører at forvaltningsselskapet ikke vil overholde loven, skal Finanstilsynet innen 15 virkedager fra komplett melding er mottatt, informere forvaltningsselskapet om at endringen ikke kan iverksettes, samt informere myndigheten i vertslandet. Dersom forvaltningsselskapet likevel gjennomfører endringen, skal Finanstilsynet iverksette nødvendige tiltak og uten ugrunnet opphold informere vertslandet.
 >
+
+## § 4-5
+
+### 2026-12-18 — lov/2026-12-18-80
+
+*§ 4-5 overskriften skal lyde:*
+
+> § 4-5.Lik rett i fondet
+>
+> § 4-5.Lik rett i fondet
+>
+
+### 2026-12-18 — lov/2026-12-18-80
+
+*§ 4-5 fjerde ledd og nytt femte ledd skal lyde:*
 
 ## § 4-10
 
@@ -290,6 +309,17 @@ refid: "lov/2011-11-25-44"
 > Departementet kan i forskrift også gjøre unntak fra regler om nøkkelinformasjon i denne loven med forskrifter når forvaltningsselskapet for fondet følger kravene til nøkkelinformasjonsdokument etter PRIIPs-loven med forskrifter.
 >
 
+## § 8-4 a
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*Ny § 8-4 a skal lyde:*
+
+> § 8-4 a.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)(1) Informasjon som gis, offentliggjøres eller utarbeides i samsvar med § 8-1 første ledd, § 8-2 første ledd og § 8-3 første ledd, skal sendes Finanstilsynet i et datauttrekkbart eller maskinlesbart format. Finanstilsynet skal sørge for tilgjengeliggjøring av informasjonen gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.(2) Informasjonen som sendes etter første ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:verdipapirfondets navn og LEI (Legal Entity Identifier)verdipapirfondets størrelseskategoriinformasjonskategorien indikasjon på om informasjonen inneholder personopplysninger.(3) Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
+>
+> § 8-4 a.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+>
+
 ## § 8-8
 
 ### 2019-12-06 — lov/2019-12-06-77
@@ -305,6 +335,19 @@ refid: "lov/2011-11-25-44"
 > (3) Forvaltningsselskapet skal årlig offentliggjøre hvordan retningslinjene er gjennomført.
 >
 > (4) Departementet kan gi forskrift om retningslinjene for aktivt eierskap.
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 8-8 fjerde og nytt femte ledd skal lyde:*
+
+> forvaltningsselskapets navn og LEI (Legal Entity Identifier)
+>
+> forvaltningsselskapets størrelseskategori
+>
+> informasjonskategori
+>
+> en indikasjon på om informasjonen inneholder personopplysninger.
 >
 
 ## § 9-2
@@ -652,3 +695,7 @@ refid: "lov/2011-11-25-44"
 ### 2026-06-19 — lov/2026-06-19-40
 
 *I lov 25. november 2011 nr. 44 om verdipapirfond skal § 11-6 femte ledd lyde:*
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*Fjerde ledd blir nytt sjette ledd og skal lyde:*

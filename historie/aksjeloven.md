@@ -2915,3 +2915,10 @@ refid: "lov/1997-06-13-44"
 >
 > § 7-9 a.Bærekraftsrapportering
 >
+
+### 2026-12-18 — lov/2026-12-18-79
+
+*I lov 13. juni 1997 nr. 44 om aksjeselskaper skal § 7-5 a første ledd første punktum lyde:*
+
+> Styret i selskaper som ikke er små foretak etter regnskapsloven, skal hvert år ha et møte med revisor uten at daglig leder eller andre fra den daglige ledelsen er til stede.
+>

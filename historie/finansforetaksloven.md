@@ -1036,6 +1036,17 @@ refid: "lov/2015-04-10-17"
 > (2) Kredittforetaket skal offentliggjøre informasjon som setter investorer i stand til å vurdere OMF-programmets profil og risiko. Dersom løpetiden kan forlenges etter § 11-12 annet ledd, skal foretaket offentliggjøre informasjon om løpetidsstruktur, herunder om hvilke hendelser som gir grunnlag for forlengelse av løpetiden. Departementet kan i forskrift fastsette nærmere krav til hvilke opplysninger som skal offentliggjøres, og til hvordan og hvor ofte informasjonen skal offentliggjøres.
 >
 
+## § 11-13 a
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*Ny § 11-13 a skal lyde:*
+
+> § 11-13 a.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)(1) Informasjon som offentliggjøres i samsvar med § 11-13 annet ledd, skal sendes regulert marked eller Finanstilsynet. Informasjonen skal sendes i et datauttrekkbart eller maskinlesbart format. Det regulerte markedet eller Finanstilsynet skal sørge for tilgjengeliggjøring av informasjonen gjennom ESAP i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.(2) Informasjonen som sendes etter første ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:kredittinstitusjonens navn og LEI (Legal Entity Identifier)kredittinstitusjonens størrelseskategoriinformasjonskategorien indikasjon på om informasjonen inneholder personopplysninger.(3) Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.(4) Det regulerte markedet kan kreve gebyr av kredittforetaket for å gjøre informasjon nevnt i § 11-13 annet ledd tilgjengelig gjennom ESAP.
+>
+> § 11-13 a.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+>
+
 ## § 11-14
 
 ### 2022-05-23 — lov/2022-05-23-31
@@ -1342,6 +1353,17 @@ refid: "lov/2015-04-10-17"
 > (2) Departementet kan gi forskrift om behandling av betalingsinformasjon. Departementet kan i forskrift gi nærmere regler om betalingstjenestetilbyderes behandling av personopplysninger. Forskriften kan gi hjemmel til behandling av sensitive betalingsopplysninger.
 >
 
+## § 13-24
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*Ny § 13-24 skal lyde:*
+
+> § 13-24.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)(1) Informasjon som tilgjengeliggjøres eller offentliggjøres i samsvar med § 13-22 første og tredje ledd og § 13-23 første og annet ledd, skal sendes Finanstilsynet i et datauttrekkbart eller maskinlesbart format. Finanstilsynet skal sørge for tilgjengeliggjøring av informasjonen gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.(2) Informasjonen som sendes etter første ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:pensjonsforetaket eller livsforsikringsselskapets navn og LEI (Legal Entity Identifier)pensjonsforetakets eller livsforsikringsselskapets størrelseskategoriinformasjonskategorien indikasjon på om informasjonen inneholder personopplysninger.(3) Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
+>
+> § 13-24.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+>
+
 ## § 14-1
 
 ### 2021-06-18 — lov/2021-06-18-100
@@ -1480,6 +1502,17 @@ refid: "lov/2015-04-10-17"
 *§ 14-9 annet ledd skal lyde:*
 
 > (2) Ansvarlig kapital kan bestå av basiskapital og supplerende kapital. Som basiskapital regnes differansen mellom verdien av eiendeler og forpliktelser med tillegg av ansvarlig lånekapital. Annen kapital enn basiskapital som foretaket har rett til å innkalle til dekning av tap, og som er godkjent av Finanstilsynet, regnes som supplerende kapital.
+>
+
+## § 14-12 a
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*Ny § 14-12 a skal lyde:*
+
+> § 14-12 a.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)(1) Informasjon som offentliggjøres i samsvar med § 14-12 eller tilhørende forskrift, skal sendes Finanstilsynet i et datauttrekkbart eller maskinlesbart format. Finanstilsynet skal sørge for tilgjengeliggjøring gjennom European Single Access Point (ESAP) i samsvar med ESAP-forordningen som inntatt i lov om EØS-finanstilsyn § 3 a første ledd.(2) Informasjonen som sendes etter første ledd første punktum, skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:forsikrings- eller gjenforsikringsforetakets navn og LEI (Legal Entity Identifier)forsikrings- eller gjenforsikringsforetakets størrelseskategoriinformasjonskategorien indikasjon på om informasjonen inneholder personopplysninger.(3) Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
+>
+> § 14-12 a.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
 >
 
 ## § 14-16
@@ -1795,6 +1828,17 @@ refid: "lov/2015-04-10-17"
 > (2) Finanstilsynet skal underrette departementet om vedtak og annen utøvelse av kompetanse som krisehåndteringsmyndighet etter første ledd. Vedtak med betydning for finansiell stabilitet, og vedtak om nedskriving og konvertering av ansvarlig kapital etter § 20-14, skal godkjennes av departementet før de settes i verk. Hovedtrekkene i utkast til krisetiltaksplaner etter § 20-6 for systemviktige foretak hvor Finanstilsynet er konsolidert tilsynsmyndighet og det er opprettet et kriseutvalg for foretaket, skal forelegges departementet både før utkastet første gang oversendes kriseutvalget og før den endelige krisetiltaksplanen som skal fastsettes, oversendes kriseutvalget.
 >
 
+## § 20-4 a
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*Ny § 20-4 a skal lyde:*
+
+> § 20-4 a.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)(1) Informasjon som skal tilgjengeliggjøres gjennom ESAP etter reglene i kapitlet her, skal sendes mottakeren eller gis i et datauttrekkbart eller maskinlesbart format.(2) Informasjonen etter første ledd skal inneholde følgende metadata i samsvar med forskrift gitt etter lov om EØS-finanstilsyn § 3 a annet ledd:foretakets navn og LEI (Legal Entity Identifier)foretakets størrelseskategoriinformasjonskategorien indikasjon på om informasjonen inneholder personopplysninger.(3) Departementet kan i forskrift gi nærmere bestemmelser om hvilke andre metadata innsendingen skal omfatte, datastruktur og plikt til å bruke maskinlesbart format og elektronisk segl.
+>
+> § 20-4 a.Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+>
+
 ## § 20-6
 
 ### 2021-06-18 — lov/2021-06-18-100
@@ -1832,6 +1876,12 @@ refid: "lov/2015-04-10-17"
 
 > å forenkle strukturen i foretaket eller konsernet for å sikre at kritiske funksjoner kan skilles ut juridisk og operasjonelt fra øvrig virksomhet for å sikre kontinuitet og digital operasjonell motstandsdyktighet,
 >
+
+## § 20-8
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 20-8 syvende ledd skal lyde:*
 
 ## § 20-9
 
@@ -1900,6 +1950,12 @@ refid: "lov/2015-04-10-17"
 > (5) Departementet kan i forskrift fastsette nærmere regler om kontraktsmessig tilrettelegging for nedskriving og konvertering for kapital og gjeldsinstrumenter undergitt lov i fremmed stat utenfor EØS, herunder regler om unntak fra kravet om kontraktsmessig tilrettelegging.
 >
 
+## § 20-12
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 20-12 tredje ledd skal lyde:*
+
 ## § 20-14
 
 ### 2021-04-23 — lov/2021-04-23-22
@@ -1910,6 +1966,12 @@ refid: "lov/2015-04-10-17"
 >
 > Etter § 20-31 skal nytt avsnitt VI A lyde:
 >
+
+## § 20-17
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 20-17 første ledd skal lyde:*
 
 ## § 20-18
 
@@ -2002,6 +2064,12 @@ refid: "lov/2015-04-10-17"
 > Omorganiseringsplanen skal gi en redegjørelse for tiltak som kan gjenopprette den finansielle stillingen og levedyktigheten til hele eller deler av foretaket innen rimelig tid.
 >
 
+## § 20-29
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 20-29 annet ledd skal lyde:*
+
 ## § 20-32
 
 ### 2021-04-23 — lov/2021-04-23-22
@@ -2045,6 +2113,10 @@ refid: "lov/2015-04-10-17"
 > (7) Departementet kan i forskrift gi nærmere regler om suspensjon av fordringer og sikkerhetsretter etter paragrafen her.
 >
 
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 20-35 annet ledd skal lyde:*
+
 ## § 20-36
 
 ### 2021-06-18 — lov/2021-06-18-100
@@ -2067,6 +2139,10 @@ refid: "lov/2015-04-10-17"
 >
 > (7) Departementet kan i forskrift gi nærmere regler om suspensjon av hevingsrett mv. etter paragrafen her.
 >
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 20-36 første ledd skal lyde:*
 
 ## § 20-48
 

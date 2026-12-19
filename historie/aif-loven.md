@@ -111,6 +111,19 @@ refid: "lov/2014-06-20-28"
 > (4) Departementet kan gi forskrift om retningslinjer for aktivt eierskap.
 >
 
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 4-7 fjerde og nytt femte ledd skal lyde:*
+
+> forvalterens navn og LEI (Legal Entity Identifier)
+>
+> forvalterens størrelseskategori
+>
+> informasjonskategori
+>
+> en indikasjon på om informasjonen inneholder personopplysninger.
+>
+
 ## § 5-2
 
 ### 2026-02-06 — lov/2026-02-06-3
@@ -495,6 +508,39 @@ refid: "lov/2014-06-20-28"
 
 *I lov 20. juni 2014 nr. 28 om forvaltning av alternative investeringsfond skal § 9-6 femte ledd lyde:*
 
+### 2026-12-18 — lov/2026-12-18-83
+
+*Kapittel 1a overskriften skal lyde:*
+
+> Kapittel 1A. Gjennomføring av internasjonale forpliktelser
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*Nåværende fjerde ledd blir nytt sjette ledd og skal lyde:*
+
+## § 1a-1
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 1a-1 paragrafoverskriften og første ledd skal lyde:*
+
+> § 1A-1.Gjennomføring av EuVECA-forordningen(1) Forordning (EU) nr. 345/2013 om venturekapitalfond (EuVECA-forordningen), som inntatt i EØS-avtalen vedlegg IX nr. 31bd, gjelder som lov. Forordningen gjelder med tilpasningene som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning (EU) 2017/1991 og forordning (EU) 2023/2869.
+>
+> § 1A-1.Gjennomføring av EuVECA-forordningen
+>
+
+## § 1a-2
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 1a-2 paragrafoverskriften og første ledd skal lyde:*
+
+> § 1A-2.Gjennomføring av EuSEF-forordningen(1) Forordning (EU) nr. 346/2013 om europeiske fond for sosialt entreprenørskap (EuSEF-forordningen), som inntatt i EØS-avtalen vedlegg IX nr. 31be, gjelder som lov. Forordningen gjelder med tilpasningene som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning (EU) 2017/1991 og forordning (EU) 2023/2869.
+>
+> § 1A-2.Gjennomføring av EuSEF-forordningen
+>
+
 ## § 1a-3
 
 ### 2026-02-06 — lov/2026-02-06-4
@@ -504,6 +550,26 @@ refid: "lov/2014-06-20-28"
 > § 1a-3.Gjennomføring av ELTIF-forordningen(1) EØS-avtalen vedlegg IX forordning (EU) 2015/760 (om europeiske langsiktige investeringsfond (ELTIF-forordningen)), som endret ved forordning (EU) 2023/606, gjelder som lov med de endringer og tillegg som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.(2) Når det i loven her vises til ELTIF-forordningen, menes forordningen slik den til enhver tid er gjennomført og endret etter første eller tredje ledd.(3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter EØS-avtalen.(4) Departementet kan i forskrift gi nærmere regler om ikke-samarbeidsvillige jurisdiksjoner for skattemessige formål som nevnt i forordning (EU) 2015/760 artikkel 11.
 >
 > § 1a-3.Gjennomføring av ELTIF-forordningen
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 1a-3 paragrafoverskriften og første ledd skal lyde:*
+
+> § 1A-3.Gjennomføring av ELTIF-forordningen(1) Forordning (EU) 2015/760 om europeiske langsiktige investeringsfond (ELTIF-forordningen), som inntatt i EØS-avtalen vedlegg IX nr. 31bgc, gjelder som lov. Forordningen gjelder med tilpasningene som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning (EU) 2023/2869.
+>
+> § 1A-3.Gjennomføring av ELTIF-forordningen
+>
+
+## § 1a-4
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 1a-4 paragrafoverskriften skal lyde:*
+
+> § 1A-4.Pengemarkedsfondsforordningen
+>
+> § 1A-4.Pengemarkedsfondsforordningen
 >
 
 ## § 1a-5
@@ -519,4 +585,13 @@ refid: "lov/2014-06-20-28"
 > (2) Når det i loven her vises til forordning om grensekryssende distribusjon av fond, menes forordningen slik den til enhver tid er gjennomført og endret etter første eller tredje ledd.
 >
 > (3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter EØS-avtalen.
+>
+
+### 2026-12-18 — lov/2026-12-18-83
+
+*§ 1a-5 paragrafoverskriften skal lyde:*
+
+> § 1A-5.Gjennomføring av forordning om grensekryssende distribusjon av fond
+>
+> § 1A-5.Gjennomføring av forordning om grensekryssende distribusjon av fond
 >
