@@ -70,7 +70,7 @@
    "path": "feeds/lov-2024-03-08-9.xml",
    "tittel": "Lov om universiteter og høyskoler (universitets- og høyskoleloven)",
    "korttittel": "Universitets- og høyskoleloven",
-   "count": 9
+   "count": 11
   },
   "lov/1975-12-12-59": {
    "path": "feeds/lov-1975-12-12-59.xml",
@@ -256,7 +256,7 @@
    "path": "feeds/lov-2020-11-20-128.xml",
    "tittel": "Lov om revisjon og revisorer (revisorloven)",
    "korttittel": "Revisorloven",
-   "count": 5
+   "count": 9
   },
   "lov/1884-06-14-3": {
    "path": "feeds/lov-1884-06-14-3.xml",
@@ -292,7 +292,7 @@
    "path": "feeds/lov-2026-02-06-2.xml",
    "tittel": "Lov om folkefinansiering av næringsvirksomhet (folkefinansieringsloven)",
    "korttittel": "Folkefinansieringsloven",
-   "count": 3
+   "count": 4
   },
   "lov/1981-04-08-7": {
    "path": "feeds/lov-1981-04-08-7.xml",
@@ -340,7 +340,7 @@
    "path": "feeds/lov-2025-06-20-106.xml",
    "tittel": "Lov om Foretaksregisteret (foretaksregisterloven)",
    "korttittel": "Foretaksregisterloven",
-   "count": 1
+   "count": 2
   },
   "lov/2022-03-18-12": {
    "path": "feeds/lov-2022-03-18-12.xml",
@@ -370,6 +370,12 @@
    "path": "feeds/lov-1918-08-14-4.xml",
    "tittel": "Lov om rettergangsordningens ikrafttræden",
    "korttittel": "Rettergangsordningens ikrafttrædelseslov",
+   "count": 2
+  },
+  "lov/2025-06-20-95": {
+   "path": "feeds/lov-2025-06-20-95.xml",
+   "tittel": "Lov om behandling av personopplysninger i Norges idrettsforbund og olympiske og paralympiske komité og dets organisasjonsledd for å forebygge, avdekke og reagere mot seksuelle overgrep, trakassering og vold mv. i idretten",
+   "korttittel": "Lov om behandling av personopplysninger i Norges idrettsforbund mv",
    "count": 2
   },
   "lov/2025-06-20-80": {
@@ -634,7 +640,7 @@
    "path": "feeds/lov-2018-06-08-28.xml",
    "tittel": "Lov om høyere yrkesfaglig utdanning (fagskoleloven)",
    "korttittel": "Fagskoleloven",
-   "count": 21
+   "count": 23
   },
   "lov/2004-12-17-99": {
    "path": "feeds/lov-2004-12-17-99.xml",
@@ -706,7 +712,7 @@
    "path": "feeds/lov-2021-12-22-163.xml",
    "tittel": "Lov om forsikringsformidling (forsikringsformidlingsloven)",
    "korttittel": "Forsikringsformidlingsloven",
-   "count": 7
+   "count": 8
   },
   "lov/1987-06-12-48": {
    "path": "feeds/lov-1987-06-12-48.xml",
@@ -922,7 +928,7 @@
    "path": "feeds/lov-2024-06-21-40.xml",
    "tittel": "Lov om nøkkelinformasjon om sammensatte og forsikringsbaserte investeringsprodukter (PRIIPs-loven)",
    "korttittel": "PRIIPs-loven",
-   "count": 1
+   "count": 3
   },
   "lov/2025-02-28-2": {
    "path": "feeds/lov-2025-02-28-2.xml",
@@ -946,7 +952,7 @@
    "path": "feeds/lov-2010-05-28-16.xml",
    "tittel": "Lov om behandling av opplysninger i politiet og påtalemyndigheten (politiregisterloven)",
    "korttittel": "Politiregisterloven",
-   "count": 46
+   "count": 47
   },
   "lov/1967-12-15-9": {
    "path": "feeds/lov-1967-12-15-9.xml",
@@ -976,7 +982,7 @@
    "path": "feeds/lov-2017-06-16-50.xml",
    "tittel": "Lov om Likestillings- og diskrimineringsombudet og Diskrimineringsnemnda (diskrimineringsombudsloven)",
    "korttittel": "Diskrimineringsombudsloven – diskrol",
-   "count": 22
+   "count": 24
   },
   "lov/1994-03-25-7": {
    "path": "feeds/lov-1994-03-25-7.xml",
@@ -1120,7 +1126,7 @@
    "path": "feeds/lov-2016-06-17-30.xml",
    "tittel": "Lov om EØS-finanstilsyn",
    "korttittel": "Lov om EØS-finanstilsyn",
-   "count": 10
+   "count": 11
   },
   "lov/1931-02-06": {
    "path": "feeds/lov-1931-02-06.xml",
@@ -1198,7 +1204,7 @@
    "path": "feeds/lov-2021-06-18-136.xml",
    "tittel": "Lov om røystingsrådgjevarar",
    "korttittel": "Lov om røystingsrådgjevarar",
-   "count": 2
+   "count": 3
   },
   "lov/2008-10-17-79": {
    "path": "feeds/lov-2008-10-17-79.xml",
@@ -1480,7 +1486,7 @@
    "path": "feeds/lov-2024-06-21-41.xml",
    "tittel": "Lov om Finanstilsynet (finanstilsynsloven)",
    "korttittel": "Finanstilsynsloven",
-   "count": 8
+   "count": 10
   },
   "lov/1956-11-09-1": {
    "path": "feeds/lov-1956-11-09-1.xml",
@@ -1608,6 +1614,12 @@
    "korttittel": "Boikottloven – boil",
    "count": 1
   },
+  "lov/2021-12-22-161": {
+   "path": "feeds/lov-2021-12-22-161.xml",
+   "tittel": "Lov om offentliggjøring av bærekraftsinformasjon i finanssektoren og et rammeverk for bærekraftige investeringer",
+   "korttittel": "Lov om offentliggjøring av bærekraftsinformasjon i finanssektoren mv.",
+   "count": 1
+  },
   "lov/1990-04-27-9": {
    "path": "feeds/lov-1990-04-27-9.xml",
    "tittel": "Lov om regulering av eksporten av fisk, fiskevarer og marine produkter (fiskeeksportloven)",
@@ -1660,7 +1672,7 @@
    "path": "feeds/lov-2022-12-16-91.xml",
    "tittel": "Lov om låneformidling (låneformidlingsloven)",
    "korttittel": "Låneformidlingsloven",
-   "count": 5
+   "count": 6
   },
   "lov/2017-06-16-69": {
    "path": "feeds/lov-2017-06-16-69.xml",
@@ -1732,7 +1744,7 @@
    "path": "feeds/lov-2026-02-06-3.xml",
    "tittel": "Lov om endringer i verdipapirhandelloven mv. (kapitalkrav for verdipapirforetak)",
    "korttittel": "Endringslov til verdipapirhandelloven mv.",
-   "count": 2
+   "count": 3
   },
   "lov/1931-06-12-1": {
    "path": "feeds/lov-1931-06-12-1.xml",
@@ -1792,7 +1804,7 @@
    "path": "feeds/lov-2017-06-16-51.xml",
    "tittel": "Lov om likestilling og forbud mot diskriminering (likestillings- og diskrimineringsloven)",
    "korttittel": "Likestillings- og diskrimineringsloven – ldl",
-   "count": 10
+   "count": 12
   },
   "lov/2017-06-16-53": {
    "path": "feeds/lov-2017-06-16-53.xml",
@@ -1816,7 +1828,7 @@
    "path": "feeds/lov-2018-06-01-23.xml",
    "tittel": "Lov om tiltak mot hvitvasking og terrorfinansiering (hvitvaskingsloven)",
    "korttittel": "Hvitvaskingsloven – hvvl",
-   "count": 25
+   "count": 26
   },
   "lov/1990-06-29-50": {
    "path": "feeds/lov-1990-06-29-50.xml",
@@ -1936,7 +1948,7 @@
    "path": "feeds/lov-2018-06-15-40.xml",
    "tittel": "Lov om opphavsrett til åndsverk mv. (åndsverkloven)",
    "korttittel": "Åndsverkloven",
-   "count": 11
+   "count": 12
   },
   "lov/2020-06-19-77": {
    "path": "feeds/lov-2020-06-19-77.xml",
@@ -2063,6 +2075,12 @@
    "tittel": "Lov om veksler [vekselloven]",
    "korttittel": "Vekselloven – vl",
    "count": 12
+  },
+  "lov/2026-06-12-28": {
+   "path": "feeds/lov-2026-06-12-28.xml",
+   "tittel": "Lov om endringer i straffeloven (selvstendig inndragning m.m.)",
+   "korttittel": "Endringslov til straffeloven",
+   "count": 1
   },
   "lov/1974-12-20-68": {
    "path": "feeds/lov-1974-12-20-68.xml",
@@ -2410,13 +2428,13 @@
    "path": "feeds/lov-2015-12-04-95.xml",
    "tittel": "Lov om fastsettelse av finansielle referanseverdier (referanseverdiloven)",
    "korttittel": "Referanseverdiloven",
-   "count": 9
+   "count": 12
   },
   "lov/2025-05-27-20": {
    "path": "feeds/lov-2025-05-27-20.xml",
    "tittel": "Lov om kryptoeiendeler (kryptoeiendelsloven)",
    "korttittel": "Kryptoeiendelsloven",
-   "count": 1
+   "count": 3
   },
   "lov/1939-02-17-1": {
    "path": "feeds/lov-1939-02-17-1.xml",
@@ -2566,13 +2584,13 @@
    "path": "feeds/lov-2019-03-15-6.xml",
    "tittel": "Lov om verdipapirsentraler og verdipapiroppgjør mv. (verdipapirsentralloven)",
    "korttittel": "Verdipapirsentralloven",
-   "count": 14
+   "count": 15
   },
   "lov/2005-12-21-123": {
    "path": "feeds/lov-2005-12-21-123.xml",
    "tittel": "Lov om Statens pensjonsfond",
    "korttittel": "Statens pensjonsfond-loven",
-   "count": 9
+   "count": 11
   },
   "lov/2015-09-04-91": {
    "path": "feeds/lov-2015-09-04-91.xml",
@@ -2728,7 +2746,7 @@
    "path": "feeds/lov-2005-06-10-44.xml",
    "tittel": "Lov om forsikringsvirksomhet (forsikringsvirksomhetsloven)",
    "korttittel": "Forsikringsvirksomhetsloven – forsvl",
-   "count": 49
+   "count": 50
   },
   "lov/1984-12-21-101": {
    "path": "feeds/lov-1984-12-21-101.xml",
@@ -2776,7 +2794,7 @@
    "path": "feeds/lov-2014-06-20-28.xml",
    "tittel": "Lov om forvaltning av alternative investeringsfond",
    "korttittel": "AIF-loven",
-   "count": 43
+   "count": 45
   },
   "lov/1994-06-24-39": {
    "path": "feeds/lov-1994-06-24-39.xml",
@@ -2872,7 +2890,7 @@
    "path": "feeds/lov-2011-11-25-44.xml",
    "tittel": "Lov om verdipapirfond (verdipapirfondloven)",
    "korttittel": "Verdipapirfondloven",
-   "count": 47
+   "count": 50
   },
   "lov/2021-04-16-18": {
    "path": "feeds/lov-2021-04-16-18.xml",
@@ -2902,7 +2920,7 @@
    "path": "feeds/lov-2014-06-20-30.xml",
    "tittel": "Lov om kredittvurderingsbyråer",
    "korttittel": "Lov om kredittvurderingsbyråer",
-   "count": 10
+   "count": 12
   },
   "lov/1975-03-21-9": {
    "path": "feeds/lov-1975-03-21-9.xml",
@@ -3106,7 +3124,7 @@
    "path": "feeds/lov-1975-06-13-35.xml",
    "tittel": "Lov om skattlegging av undersjøiske petroleumsforekomster mv. (petroleumsskatteloven)",
    "korttittel": "Petroleumsskatteloven – petrsktl",
-   "count": 36
+   "count": 38
   },
   "lov/1918-08-14-3": {
    "path": "feeds/lov-1918-08-14-3.xml",
@@ -3539,6 +3557,12 @@
    "tittel": "Lov om stønad ved krigsskade på person [krigsskadestønadsloven]",
    "korttittel": "Krigsskadestønadsloven",
    "count": 5
+  },
+  "lov/2021-05-28-49": {
+   "path": "feeds/lov-2021-05-28-49.xml",
+   "tittel": "Lov om kollektiv forvaltning av opphavsrett mv.",
+   "korttittel": "Lov om kollektiv forvaltning av opphavsrett mv.",
+   "count": 1
   },
   "lov/2007-12-14-116": {
    "path": "feeds/lov-2007-12-14-116.xml",
@@ -4446,6 +4470,12 @@
    "korttittel": "Forskrift om Indre Wijdefjorden nasjonalpark",
    "count": 6
   },
+  "forskrift/2025-12-01-2991": {
+   "path": "feeds/forskrift-2025-12-01-2991.xml",
+   "tittel": "Forskrift om opptak, disiplinære sanksjoner, klagebestemmelser og eksamen ved fagskolen Gokstad Akademiet AS",
+   "korttittel": "",
+   "count": 1
+  },
   "forskrift/2016-12-09-1503": {
    "path": "feeds/forskrift-2016-12-09-1503.xml",
    "tittel": "Forskrift om pensjonsforetak",
@@ -4708,7 +4738,7 @@
    "path": "feeds/forskrift-2015-07-01-853.xml",
    "tittel": "Forskrift om standarder og nasjonale e-helseløsninger",
    "korttittel": "",
-   "count": 12
+   "count": 13
   },
   "forskrift/2012-05-04-400": {
    "path": "feeds/forskrift-2012-05-04-400.xml",
@@ -5632,7 +5662,7 @@
    "path": "feeds/forskrift-2023-06-15-1359.xml",
    "tittel": "Forskrift om studium ved Universitetet i Bergen",
    "korttittel": "UiBs studieforskrift",
-   "count": 2
+   "count": 3
   },
   "forskrift/2008-02-08-112": {
    "path": "feeds/forskrift-2008-02-08-112.xml",
@@ -5992,7 +6022,7 @@
    "path": "feeds/forskrift-2013-11-04-1286.xml",
    "tittel": "Forskrift om tiltakspenger mv. (tiltakspengeforskriften)",
    "korttittel": "Tiltakspengeforskriften",
-   "count": 24
+   "count": 25
   },
   "forskrift/2001-03-28-357": {
    "path": "feeds/forskrift-2001-03-28-357.xml",
@@ -6442,7 +6472,7 @@
    "path": "feeds/forskrift-2023-10-10-1650.xml",
    "tittel": "Forskrift om gebyr på tjenester utført av Statens vegvesen på trafikant- og kjøretøyområdet",
    "korttittel": "",
-   "count": 4
+   "count": 5
   },
   "forskrift/1996-07-02-1447": {
    "path": "feeds/forskrift-1996-07-02-1447.xml",
@@ -6928,7 +6958,7 @@
    "path": "feeds/forskrift-2018-11-27-1907.xml",
    "tittel": "Forskrift om opptak til Universitetet i Bergen",
    "korttittel": "Forskrift om opptak til Universitetet i Bergen",
-   "count": 8
+   "count": 9
   },
   "forskrift/2025-07-03-1481": {
    "path": "feeds/forskrift-2025-07-03-1481.xml",
@@ -7114,7 +7144,7 @@
    "path": "feeds/forskrift-2025-07-01-1396.xml",
    "tittel": "Forskrift om innkreving av statlige krav mv. (innkrevingsforskriften)",
    "korttittel": "Innkrevingsforskriften",
-   "count": 7
+   "count": 8
   },
   "forskrift/2021-06-17-2044": {
    "path": "feeds/forskrift-2021-06-17-2044.xml",
@@ -7246,7 +7276,7 @@
    "path": "feeds/forskrift-2017-12-13-2100.xml",
    "tittel": "Forskrift om arbeidsavklaringspenger",
    "korttittel": "",
-   "count": 8
+   "count": 9
   },
   "forskrift/2014-06-20-777": {
    "path": "feeds/forskrift-2014-06-20-777.xml",
@@ -7876,7 +7906,7 @@
    "path": "feeds/forskrift-2013-09-20-1097.xml",
    "tittel": "Forskrift om behandling av opplysninger i politiet og påtalemyndigheten (politiregisterforskriften)",
    "korttittel": "Politiregisterforskriften",
-   "count": 29
+   "count": 31
   },
   "forskrift/2013-05-13-509": {
    "path": "feeds/forskrift-2013-05-13-509.xml",
@@ -7918,7 +7948,7 @@
    "path": "feeds/forskrift-2002-03-01-213.xml",
    "tittel": "Forskrift om ansattes rett til representasjon i AS Vinmonopolets styre og bedriftsforsamling.",
    "korttittel": "Forskr. om ansatterepresentasjon i Vinmonopolet",
-   "count": 2
+   "count": 3
   },
   "forskrift/2000-07-13-772": {
    "path": "feeds/forskrift-2000-07-13-772.xml",
@@ -9682,7 +9712,7 @@
    "path": "feeds/forskrift-1976-06-25-5.xml",
    "tittel": "Forskrift om fastsetting av normpriser",
    "korttittel": "Forskrift om fastsetting av normpriser",
-   "count": 4
+   "count": 5
   },
   "forskrift/2011-08-12-835": {
    "path": "feeds/forskrift-2011-08-12-835.xml",
@@ -11812,7 +11842,7 @@
    "path": "feeds/forskrift-2015-07-02-867.xml",
    "tittel": "Forskrift om stønader til dekning av utgifter knyttet til å komme i eller å beholde arbeid (tilleggsstønadsforskriften)",
    "korttittel": "Tilleggsstønadsforskriften",
-   "count": 17
+   "count": 18
   },
   "forskrift/2011-02-08-130": {
    "path": "feeds/forskrift-2011-02-08-130.xml",
@@ -12838,7 +12868,7 @@
    "path": "feeds/forskrift-2016-10-31-1264.xml",
    "tittel": "Forskrift om tilskudd til audiovisuell produksjon",
    "korttittel": "",
-   "count": 16
+   "count": 17
   },
   "forskrift/2003-02-25-256": {
    "path": "feeds/forskrift-2003-02-25-256.xml",
@@ -14662,7 +14692,7 @@
    "path": "feeds/forskrift-2020-03-27-490.xml",
    "tittel": "Forskrift til lov om statlig garantiordning for lån til små og mellomstore bedrifter",
    "korttittel": "Forskrift til lov om statlig garantiordning for lån til små og mellomstore bedrifter",
-   "count": 15
+   "count": 16
   },
   "forskrift/2025-12-01-2404": {
    "path": "feeds/forskrift-2025-12-01-2404.xml",
@@ -16188,6 +16218,12 @@
    "korttittel": "Forskrift om kameraovervåking i virksomhet",
    "count": 1
   },
+  "forskrift/2022-06-17-1045": {
+   "path": "feeds/forskrift-2022-06-17-1045.xml",
+   "tittel": "Forskrift om deling av taushetsbelagte opplysninger og behandling av personopplysninger m.m. i det tverretatlige samarbeidet mot arbeidslivskriminalitet (a-kriminformasjonsforskriften)",
+   "korttittel": "A-kriminformasjonsforskriften",
+   "count": 1
+  },
   "forskrift/2013-11-18-1403": {
    "path": "feeds/forskrift-2013-11-18-1403.xml",
    "tittel": "Forskrift om sikkerhet ved leketøy (leketøyforskriften)",
@@ -16455,7 +16491,7 @@
   "Menneskerettigheter": {
    "slug": "menneskerettigheter",
    "path": "feeds/topic-menneskerettigheter.xml",
-   "count": 34
+   "count": 36
   },
   "Svalbard og biland": {
    "slug": "svalbard-og-biland",

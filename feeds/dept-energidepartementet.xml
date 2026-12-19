@@ -3,10 +3,21 @@
   <title>Energidepartementet — endringer</title>
   <link href="https://sondreskarsten.github.io/norwegian-laws/feeds/dept-energidepartementet.xml" rel="self"/>
   <link href="https://sondreskarsten.github.io/norwegian-laws/"/>
-  <updated>2026-12-18T08:04:17Z</updated>
+  <updated>2026-12-19T07:48:03Z</updated>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/dept-energidepartementet.xml</id>
   <author><name>Lovtidend</name></author>
   <subtitle>Endringer i lover og forskrifter under Energidepartementet</subtitle>
+<entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/1976-06-25-5/forskrift/2026-12-18-2990</id>
+  <title>Forskrift om opphevelse av forskrift 25. juni 1976 nr. 5 om fastsetting av normpriser</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1976-06-25-5.html"/>
+  <updated>2026-12-18T00:00:00Z</updated>
+  <summary>Ikrafttredelse: 2027-01-01
+Departement: Energidepartementet
+Endrer: forskrift/1976-06-25-5
+Lovtidend: 2026-1643
+Hjemmel:Fastsatt ved kgl.res. 18. desember 2026 med hjemmel i lov 26. mars 1999 nr. 14 om skatt av formue og inntekt (skatteloven) § 20-10. Fremmet av Energidepartementet.</summary>
+</entry>
 <entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2025-09-08-1792/forskrift/2026-12-15-2908</id>
   <title>Forskrift om endring i forskrift om Norgespris og strømstønad til husholdninger som bruker fjernvarme</title>
@@ -590,16 +601,5 @@ Endrer: forskrift/1999-03-11-301
 Lovtidend: 2025-0897
 Berørte paragrafer: § 3-12, § 3-13
 Hjemmel:Fastsatt av Energidepartementet 27. juni 2025 med hjemmel i lov 29. juni 1990 nr. 50 om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven) § 10-6.</summary>
-</entry>
-<entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2022-06-30-1273/forskrift/2025-06-25-1313</id>
-  <title>Forskrift om endring i midlertidig forskrift om støtte som følge av ekstraordinære utgifter til elektrisk kraft for jordbruksforetak, veksthus og vanningslag</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2022-06-30-1273.html"/>
-  <updated>2025-06-26T00:00:00Z</updated>
-  <summary>Ikrafttredelse: 2025-06-25
-Departement: Energidepartementet, Landbruks- og matdepartementet
-Endrer: forskrift/2022-06-30-1273
-Lovtidend: 2025-0859
-Hjemmel:Fastsatt av Energidepartementet og Landbruks- og matdepartementet 25. juni 2025 med hjemmel i midlertidig lov 22. desember 2021 nr. 170 om stønad til husholdninger som følge av ekstraordinære strømutgifter (strømstønadsloven) § 4 og § 11 og lov 12. mai 1995 nr. 23 om jord (jordlova) § 18.</summary>
 </entry>
 </feed>
