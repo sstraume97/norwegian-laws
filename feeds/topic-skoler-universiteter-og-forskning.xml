@@ -3,10 +3,21 @@
   <title>Skoler, universiteter og forskning — endringer</title>
   <link href="https://sondreskarsten.github.io/norwegian-laws/feeds/topic-skoler-universiteter-og-forskning.xml" rel="self"/>
   <link href="https://sondreskarsten.github.io/norwegian-laws/"/>
-  <updated>2026-12-19T07:48:03Z</updated>
+  <updated>2026-12-22T08:50:58Z</updated>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/topic-skoler-universiteter-og-forskning.xml</id>
   <author><name>Lovtidend</name></author>
   <subtitle>Endringer i lover og forskrifter innen Skoler, universiteter og forskning</subtitle>
+<entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2005-06-17-64/lov/2026-12-21-97</id>
+  <title>Endringslov til barnehageloven</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-2005-06-17-64.html"/>
+  <updated>2026-12-21T00:00:00Z</updated>
+  <summary>Ikrafttredelse: 2026-12-21
+Departement: Finansdepartementet
+Endrer: lov/2005-06-17-64
+Lovtidend: 2026-1659
+Prop. 1 LS (2026–2027), Innst. 4 L (2026–2027), Lovvedtak 22 (2026–2027). Stortingets første og andre gangs behandling hhv. 14. og 18. desember 2026. Fremmet av Finansdepartementet.</summary>
+</entry>
 <entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2024-03-08-9/forskrift/2026-12-18-2979</id>
   <title>Ikraftsetting av lov 18. desember 2026 nr. 79 om endringer i regnskapsloven mv. (forenkling)</title>
@@ -597,19 +608,5 @@ Endrer: lov/1991-07-04-47,lov/1997-02-28-19,lov/1997-06-19-62,lov/1999-07-02-63,
 Lovtidend: 2025-0662
 Berørte paragrafer: § 24-3, § 24-4
 Prop. 83 L (2024–2025), Innst. 524 L (2024–2025), Lovvedtak 125 (2024–2025). Stortingets første og andre gangs behandling hhv. 11. og 16. juni 2025. Fremmet av Barne- og familiedepartementet.</summary>
-</entry>
-<entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2023-06-09-30/lov/2025-06-20-98</id>
-  <title>Endringslov til opplæringslova, privatskolelova og barnehageloven</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-2023-06-09-30.html"/>
-  <updated>2025-06-20T00:00:00Z</updated>
-  <category term="§ 25-4" label="§ 25-4"/>
-  <category term="§ 25-5" label="§ 25-5"/>
-  <summary>Ikrafttredelse: Kongen bestemmer
-Departement: Kunnskapsdepartementet
-Endrer: lov/2003-07-04-84,lov/2005-06-17-64,lov/2023-06-09-30
-Lovtidend: 2025-0542
-Berørte paragrafer: § 25-4, § 25-5
-Prop. 131 L (2024–2025), Innst. 374 L (2024–2025), Lovvedtak 69 (2024–2025). Stortingets første og andre gangs behandling hhv. 27. mai og 2. juni 2025. Fremmet av Kunnskapsdepartementet.</summary>
 </entry>
 </feed>

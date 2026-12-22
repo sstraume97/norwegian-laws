@@ -124,7 +124,7 @@
    "path": "feeds/lov-2016-06-17-73.xml",
    "tittel": "Lov om offentlige anskaffelser (anskaffelsesloven)",
    "korttittel": "Anskaffelsesloven",
-   "count": 10
+   "count": 11
   },
   "lov/1952-11-21-3": {
    "path": "feeds/lov-1952-11-21-3.xml",
@@ -142,7 +142,7 @@
    "path": "feeds/lov-2010-02-12-4.xml",
    "tittel": "Lov om pensjonsordning for oppdragstaker i beredskapshjem eller spesialisert fosterhjem",
    "korttittel": "Lov om pensjon for oppdragstaker i barnevernet",
-   "count": 12
+   "count": 13
   },
   "lov/2021-06-18-99": {
    "path": "feeds/lov-2021-06-18-99.xml",
@@ -418,7 +418,7 @@
    "path": "feeds/lov-1990-12-21-72.xml",
    "tittel": "Lov om avgift på utslipp av CO2i petroleumsvirksomhet på kontinentalsokkelen",
    "korttittel": "Lov om avgift på utslipp av CO2",
-   "count": 6
+   "count": 7
   },
   "lov/2000-03-24-16": {
    "path": "feeds/lov-2000-03-24-16.xml",
@@ -616,7 +616,7 @@
    "path": "feeds/lov-2010-06-25-28.xml",
    "tittel": "Lov om avtalefestet pensjon for medlemmer av Statens pensjonskasse",
    "korttittel": "Lov om AFP for medlemmer av Statens pensjonskasse",
-   "count": 21
+   "count": 22
   },
   "lov/1987-12-18-93": {
    "path": "feeds/lov-1987-12-18-93.xml",
@@ -1470,6 +1470,12 @@
    "korttittel": "Nav-loven",
    "count": 34
   },
+  "lov/2023-12-20-96": {
+   "path": "feeds/lov-2023-12-20-96.xml",
+   "tittel": "Lov om oppheving av lov om avgift på utslipp av CO2i petroleumsvirksomhet på kontinentalsokkelen",
+   "korttittel": "Endringslov til lov om avgift på utslipp av CO2",
+   "count": 1
+  },
   "lov/2001-06-15-73": {
    "path": "feeds/lov-2001-06-15-73.xml",
    "tittel": "Lov om organisert kampaktivitet som tillater knockout [knockoutloven]",
@@ -1660,7 +1666,7 @@
    "path": "feeds/lov-2021-06-18-97.xml",
    "tittel": "Lov om barnevern (barnevernsloven)",
    "korttittel": "Barnevernsloven – bvl",
-   "count": 34
+   "count": 35
   },
   "lov/2017-02-10-5": {
    "path": "feeds/lov-2017-02-10-5.xml",
@@ -1726,7 +1732,7 @@
    "path": "feeds/lov-2020-05-07-37.xml",
    "tittel": "Lov om medisinsk utstyr",
    "korttittel": "Lov om medisinsk utstyr",
-   "count": 7
+   "count": 9
   },
   "lov/1949-07-28-26": {
    "path": "feeds/lov-1949-07-28-26.xml",
@@ -1888,13 +1894,13 @@
    "path": "feeds/lov-2020-04-17-29.xml",
    "tittel": "Lov om god handelsskikk i dagligvarekjeden",
    "korttittel": "Lov om god handelsskikk i dagligvarekjeden",
-   "count": 5
+   "count": 7
   },
   "lov/2025-04-25-12": {
    "path": "feeds/lov-2025-04-25-12.xml",
    "tittel": "Lov om innkreving av statlige krav mv. (innkrevingsloven)",
    "korttittel": "Innkrevingsloven",
-   "count": 4
+   "count": 5
   },
   "lov/1993-06-11-66": {
    "path": "feeds/lov-1993-06-11-66.xml",
@@ -1942,7 +1948,7 @@
    "path": "feeds/lov-2020-04-24-31.xml",
    "tittel": "Lov om tros- og livssynssamfunn (trossamfunnsloven)",
    "korttittel": "Trossamfunnsloven",
-   "count": 6
+   "count": 8
   },
   "lov/2018-06-15-40": {
    "path": "feeds/lov-2018-06-15-40.xml",
@@ -2884,7 +2890,7 @@
    "path": "feeds/lov-2020-06-19-95.xml",
    "tittel": "Lov om infrastruktur for alternativt drivstoff",
    "korttittel": "Lov om infrastruktur for alternativt drivstoff",
-   "count": 3
+   "count": 4
   },
   "lov/2011-11-25-44": {
    "path": "feeds/lov-2011-11-25-44.xml",
@@ -3166,7 +3172,7 @@
    "path": "feeds/lov-2024-01-12-1.xml",
    "tittel": "Lov om suppleringsskatt på underbeskattet inntekt i konsern (suppleringsskatteloven)",
    "korttittel": "Suppleringsskatteloven",
-   "count": 3
+   "count": 4
   },
   "lov/1985-06-21-80": {
    "path": "feeds/lov-1985-06-21-80.xml",
@@ -3424,7 +3430,7 @@
    "path": "feeds/lov-2003-12-12-108.xml",
    "tittel": "Lov om kompensasjon av merverdiavgift for kommuner, fylkeskommuner mv. (merverdiavgiftskompensasjonsloven)",
    "korttittel": "Merverdiavgiftskompensasjonsloven",
-   "count": 30
+   "count": 31
   },
   "lov/1927-07-01-1": {
    "path": "feeds/lov-1927-07-01-1.xml",
@@ -3808,7 +3814,7 @@
    "path": "feeds/forskrift-2023-10-24-1699.xml",
    "tittel": "Forskrift om 12/65 for mobilkran, betongpumpebil og liftbil på riks-, fylkes- og kommunale veger (veglister 12/65 mobilkran m.m.)",
    "korttittel": "Veglister 12/65 mobilkran m.m.",
-   "count": 33
+   "count": 34
   },
   "forskrift/2019-12-17-1872": {
    "path": "feeds/forskrift-2019-12-17-1872.xml",
@@ -4078,7 +4084,7 @@
    "path": "feeds/forskrift-2023-10-24-1695.xml",
    "tittel": "Forskrift om tømmertransport på riks-, fylkes- og kommunale veger (veglister tømmertransport)",
    "korttittel": "Veglister tømmertransport",
-   "count": 32
+   "count": 33
   },
   "forskrift/2012-02-08-139": {
    "path": "feeds/forskrift-2012-02-08-139.xml",
@@ -4769,6 +4775,12 @@
    "tittel": "Forskrift om kontroll av kjøretøy langs veg",
    "korttittel": "Forskrift om kontroll av kjøretøy langs veg",
    "count": 5
+  },
+  "forskrift/2025-12-19-2786": {
+   "path": "feeds/forskrift-2025-12-19-2786.xml",
+   "tittel": "Forskrift om avgifter til folketrygden for året 2026 for arbeidstakere utsendt til Norge fra Amerikas forente stater, Canada og Sør-Korea",
+   "korttittel": "",
+   "count": 1
   },
   "forskrift/1980-12-30-8608": {
    "path": "feeds/forskrift-1980-12-30-8608.xml",
@@ -5488,7 +5500,7 @@
    "path": "feeds/forskrift-2010-04-29-611.xml",
    "tittel": "Forskrift om styring og opplysningsplikt i petroleumsvirksomheten og på enkelte landanlegg (styringsforskriften)",
    "korttittel": "Styringsforskriften",
-   "count": 14
+   "count": 15
   },
   "forskrift/1997-04-15-318": {
    "path": "feeds/forskrift-1997-04-15-318.xml",
@@ -6196,7 +6208,7 @@
    "path": "feeds/forskrift-2024-10-11-2477.xml",
    "tittel": "Overgangsregler til lov 21. juni 2024 nr. 42 om endringer i regnskapsloven mv. (bærekraftsrapportering)",
    "korttittel": "",
-   "count": 2
+   "count": 3
   },
   "forskrift/1996-03-01-291": {
    "path": "feeds/forskrift-1996-03-01-291.xml",
@@ -7786,7 +7798,7 @@
    "path": "feeds/forskrift-1993-12-21-1219.xml",
    "tittel": "Forskrift om grossistvirksomhet med legemidler",
    "korttittel": "Forskrift om legemiddelgrossister",
-   "count": 33
+   "count": 34
   },
   "forskrift/2015-12-21-1794": {
    "path": "feeds/forskrift-2015-12-21-1794.xml",
@@ -7834,7 +7846,7 @@
    "path": "feeds/forskrift-2006-09-07-1062.xml",
    "tittel": "Forskrift til utfylling og gjennomføring mv. av regnskapsloven av 17. juli 1998 nr. 56",
    "korttittel": "Forskrift til regnskapsloven",
-   "count": 16
+   "count": 17
   },
   "forskrift/2026-06-05-1024": {
    "path": "feeds/forskrift-2026-06-05-1024.xml",
@@ -8272,7 +8284,7 @@
    "path": "feeds/forskrift-2020-02-25-186.xml",
    "tittel": "Forskrift om sikkerhet og arbeidsmiljø ved transport og injeksjon av CO2på kontinentalsokkelen",
    "korttittel": "",
-   "count": 4
+   "count": 5
   },
   "forskrift/2011-12-16-1251": {
    "path": "feeds/forskrift-2011-12-16-1251.xml",
@@ -8464,7 +8476,7 @@
    "path": "feeds/forskrift-2022-06-13-1005.xml",
    "tittel": "Forskrift om tilsynsrådet for tvangsreturer og utlendingsinternatet",
    "korttittel": "",
-   "count": 1
+   "count": 2
   },
   "forskrift/2020-01-16-53": {
    "path": "feeds/forskrift-2020-01-16-53.xml",
@@ -8507,6 +8519,12 @@
    "tittel": "Forskrift om ventelisteregistrering",
    "korttittel": "Forskrift om ventelisteregistrering",
    "count": 4
+  },
+  "forskrift/2025-12-19-2785": {
+   "path": "feeds/forskrift-2025-12-19-2785.xml",
+   "tittel": "Forskrift om avgifter til folketrygden for året 2026 for misjonærer mv. som er medlem i folketrygden i medhold av folketrygdloven § 2-8",
+   "korttittel": "",
+   "count": 1
   },
   "forskrift/2025-07-01-1379": {
    "path": "feeds/forskrift-2025-07-01-1379.xml",
@@ -8872,7 +8890,7 @@
    "path": "feeds/forskrift-2023-10-24-1696.xml",
    "tittel": "Forskrift om modulvogntog på riks-, fylkes- og kommunale veger (veglister modulvogntog)",
    "korttittel": "Veglister modulvogntog",
-   "count": 33
+   "count": 34
   },
   "forskrift/2005-12-20-1629": {
    "path": "feeds/forskrift-2005-12-20-1629.xml",
@@ -9340,7 +9358,7 @@
    "path": "feeds/forskrift-2004-12-01-1558.xml",
    "tittel": "Forskrift om bokføring",
    "korttittel": "Bokføringsforskriften",
-   "count": 35
+   "count": 36
   },
   "forskrift/2009-07-10-998": {
    "path": "feeds/forskrift-2009-07-10-998.xml",
@@ -9532,7 +9550,7 @@
    "path": "feeds/forskrift-2019-11-18-1546.xml",
    "tittel": "Forskrift om lån fra Husbanken",
    "korttittel": "Forskrift om lån fra Husbanken",
-   "count": 5
+   "count": 6
   },
   "forskrift/2004-02-05-393": {
    "path": "feeds/forskrift-2004-02-05-393.xml",
@@ -9736,7 +9754,7 @@
    "path": "feeds/forskrift-2025-01-29-115.xml",
    "tittel": "Forskrift om lagring og bruk av gjødsel mv.",
    "korttittel": "",
-   "count": 2
+   "count": 3
   },
   "forskrift/2016-09-22-1095": {
    "path": "feeds/forskrift-2016-09-22-1095.xml",
@@ -10168,7 +10186,7 @@
    "path": "feeds/forskrift-2023-10-24-1694.xml",
    "tittel": "Forskrift om normaltransport på riks-, fylkes- og kommunale veger (veglister normaltransport)",
    "korttittel": "Veglister normaltransport",
-   "count": 33
+   "count": 34
   },
   "forskrift/2022-12-22-2509": {
    "path": "feeds/forskrift-2022-12-22-2509.xml",
@@ -10726,7 +10744,7 @@
    "path": "feeds/forskrift-2010-04-29-612.xml",
    "tittel": "Forskrift om tekniske og operasjonelle forhold på landanlegg i petroleumsvirksomheten med mer (teknisk og operasjonell forskrift)",
    "korttittel": "Teknisk og operasjonell forskrift",
-   "count": 13
+   "count": 14
   },
   "forskrift/2020-06-18-1262": {
    "path": "feeds/forskrift-2020-06-18-1262.xml",
@@ -10792,7 +10810,7 @@
    "path": "feeds/forskrift-2023-10-24-1698.xml",
    "tittel": "Forskrift om 12/100 for spesialtransport på riks-, fylkes- og kommunale veger (veglister 12/100 spesialtransport)",
    "korttittel": "Veglister 12/100 spesialtransport",
-   "count": 32
+   "count": 33
   },
   "forskrift/2003-09-19-1164": {
    "path": "feeds/forskrift-2003-09-19-1164.xml",
@@ -12436,7 +12454,7 @@
    "path": "feeds/forskrift-2010-04-29-634.xml",
    "tittel": "Forskrift om utforming og utrustning av innretninger med mer i petroleumsvirksomheten (innretningsforskriften)",
    "korttittel": "Innretningsforskriften",
-   "count": 14
+   "count": 15
   },
   "forskrift/2018-06-20-923": {
    "path": "feeds/forskrift-2018-06-20-923.xml",
@@ -12958,7 +12976,7 @@
    "path": "feeds/forskrift-2024-06-26-1322.xml",
    "tittel": "Forskrift om stønad til dekning av utgifter til undersøkelse og behandling hos lege",
    "korttittel": "",
-   "count": 8
+   "count": 9
   },
   "forskrift/1997-04-15-320": {
    "path": "feeds/forskrift-1997-04-15-320.xml",
@@ -12970,7 +12988,7 @@
    "path": "feeds/forskrift-2016-03-18-260.xml",
    "tittel": "Forskrift om vilkårsparkering for allmennheten og håndheving av private parkeringsreguleringer (parkeringsforskriften)",
    "korttittel": "Parkeringsforskriften",
-   "count": 25
+   "count": 26
   },
   "forskrift/1995-11-03-875": {
    "path": "feeds/forskrift-1995-11-03-875.xml",
@@ -13294,7 +13312,7 @@
    "path": "feeds/forskrift-2023-10-24-1697.xml",
    "tittel": "Forskrift om spesialtransport på riks-, fylkes- og kommunale veger (veglister spesialtransport)",
    "korttittel": "Veglister spesialtransport",
-   "count": 33
+   "count": 34
   },
   "forskrift/2000-01-27-65": {
    "path": "feeds/forskrift-2000-01-27-65.xml",
@@ -13630,13 +13648,13 @@
    "path": "feeds/forskrift-2024-12-20-3325.xml",
    "tittel": "Forskrift om standarder for bærekraftsrapportering",
    "korttittel": "",
-   "count": 1
+   "count": 2
   },
   "forskrift/2009-12-23-1890": {
    "path": "feeds/forskrift-2009-12-23-1890.xml",
    "tittel": "Forskrift om Politiets utlendingsinternat (Utlendingsinternatforskriften)",
    "korttittel": "Utlendingsinternatforskriften",
-   "count": 6
+   "count": 7
   },
   "forskrift/2003-12-14-1572": {
    "path": "feeds/forskrift-2003-12-14-1572.xml",
@@ -14278,6 +14296,12 @@
    "path": "feeds/forskrift-2011-12-16-1254.xml",
    "tittel": "Forskrift om kommunal helse- og omsorgsinstitusjon",
    "korttittel": "Forskrift om helse- og omsorgsinstitusjon",
+   "count": 1
+  },
+  "forskrift/2025-12-19-2784": {
+   "path": "feeds/forskrift-2025-12-19-2784.xml",
+   "tittel": "Forskrift om fastsettelse av avgiftsgrunnlag og avgiftssatser i folketrygden for visse grupper medlemmer for året 2026",
+   "korttittel": "",
    "count": 1
   },
   "forskrift/2016-06-03-573": {

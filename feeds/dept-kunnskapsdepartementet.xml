@@ -3,10 +3,21 @@
   <title>Kunnskapsdepartementet — endringer</title>
   <link href="https://sondreskarsten.github.io/norwegian-laws/feeds/dept-kunnskapsdepartementet.xml" rel="self"/>
   <link href="https://sondreskarsten.github.io/norwegian-laws/"/>
-  <updated>2026-12-19T07:48:03Z</updated>
+  <updated>2026-12-22T08:50:58Z</updated>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/dept-kunnskapsdepartementet.xml</id>
   <author><name>Lovtidend</name></author>
   <subtitle>Endringer i lover og forskrifter under Kunnskapsdepartementet</subtitle>
+<entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2005-06-17-64/lov/2026-12-21-97</id>
+  <title>Endringslov til barnehageloven</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-2005-06-17-64.html"/>
+  <updated>2026-12-21T00:00:00Z</updated>
+  <summary>Ikrafttredelse: 2026-12-21
+Departement: Finansdepartementet
+Endrer: lov/2005-06-17-64
+Lovtidend: 2026-1659
+Prop. 1 LS (2026–2027), Innst. 4 L (2026–2027), Lovvedtak 22 (2026–2027). Stortingets første og andre gangs behandling hhv. 14. og 18. desember 2026. Fremmet av Finansdepartementet.</summary>
+</entry>
 <entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2024-03-08-9/forskrift/2026-12-18-2979</id>
   <title>Ikraftsetting av lov 18. desember 2026 nr. 79 om endringer i regnskapsloven mv. (forenkling)</title>
@@ -659,16 +670,5 @@ Departement: Kunnskapsdepartementet
 Endrer: forskrift/2023-06-15-1310,forskrift/2015-12-15-1681
 Lovtidend: 2026-0894
 Hjemmel:Fastsatt av styret ved OsloMet – storbyuniversitetet 8. mai 2026 med hjemmel i lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) §§ 8-1, 10-6, 10-7, 11-1, 11-2, 11-4 og 11-6.</summary>
-</entry>
-<entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2015-10-09-1166/forskrift/2026-06-29-1440</id>
-  <title>Endr. i finansieringsforskriften mfl.</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2015-10-09-1166.html"/>
-  <updated>2026-06-30T00:00:00Z</updated>
-  <summary>Ikrafttredelse: 2026-06-29
-Departement: Kunnskapsdepartementet
-Endrer: forskrift/2015-10-09-1166,forskrift/2026-03-23-454
-Lovtidend: 2026-0865
-Hjemmel:Fastsatt av Kunnskapsdepartementet 29. juni 2026 med hjemmel i lov 17. juni 2005 nr. 64 om barnehager (barnehageloven) § 19 andre ledd og lov 17. juni 2005 nr. 64 om barnehager (barnehageloven) § 19a, § 19b, § 19c og § 57 fjerde ledd.</summary>
 </entry>
 </feed>

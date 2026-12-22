@@ -3,10 +3,32 @@
   <title>Strafferett — endringer</title>
   <link href="https://sondreskarsten.github.io/norwegian-laws/feeds/topic-strafferett.xml" rel="self"/>
   <link href="https://sondreskarsten.github.io/norwegian-laws/"/>
-  <updated>2026-12-19T07:48:03Z</updated>
+  <updated>2026-12-22T08:50:58Z</updated>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/topic-strafferett.xml</id>
   <author><name>Lovtidend</name></author>
   <subtitle>Endringer i lover og forskrifter innen Strafferett</subtitle>
+<entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2005-05-20-28/forskrift/2026-12-21-3019</id>
+  <title>Ikraftsetting av lov 21. desember 2026 nr. 94 om endringer i trossamfunnsloven mv. (taushetsplikt)</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-2005-05-20-28.html"/>
+  <updated>2026-12-21T00:00:00Z</updated>
+  <summary>Ikrafttredelse: 2028-01-01
+Departement: Barne- og familiedepartementet
+Endrer: lov/2026-12-21-94,lov/1981-05-22-25,lov/2005-05-20-28,lov/2005-06-17-90,lov/2020-04-24-31
+Lovtidend: 2026-1696
+Hjemmel:Fastsatt ved kgl.res. 21. desember 2026 med hjemmel i lov 21. desember 2026 nr. 94 om endringer i trossamfunnsloven mv. (taushetsplikt) del V nr. 1. Fremmet av Barne- og familiedepartementet.</summary>
+</entry>
+<entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2005-05-20-28/lov/2026-12-21-94</id>
+  <title>Endringslov til trossamfunnsloven mv</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-2005-05-20-28.html"/>
+  <updated>2026-12-21T00:00:00Z</updated>
+  <summary>Ikrafttredelse: Kongen bestemmer
+Departement: Barne- og familiedepartementet
+Endrer: lov/1981-05-22-25,lov/2005-05-20-28,lov/2005-06-17-90,lov/2020-04-24-31
+Lovtidend: 2026-1491
+Prop. 102 L (2025–2026), Innst. 96 L (2026–2027), Lovvedtak 13 (2026–2027). Stortingets første og andre gangs behandling hhv. 8. og 14. desember 2026. Fremmet av Barne- og familiedepartementet.</summary>
+</entry>
 <entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2022-12-16-91/forskrift/2026-12-18-2988</id>
   <title>Delt ikraftsetting av lov 19. juni 2026 nr. 40 om endringer i finansforetaksloven mv. (gjennomføring av endringer i kapitalkravsdirektivet, taushetsplikt, overtredelsesgebyr mv.)</title>
@@ -538,27 +560,5 @@ Departement: Justis- og beredskapsdepartementet
 Endrer: lov/2018-04-20-7
 Lovtidend: 2024-1311
 Prop. 115 L (2023–2024), Innst. 53 L (2024–2025), Lovvedtak 9 (2024–2025). Stortingets første og andre gongs behandling hv. 26. november og 3. desember 2024. Fremja av Justis- og beredskapsdepartementet.</summary>
-</entry>
-<entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2010-02-12-156/forskrift/2024-12-06-2953</id>
-  <title>Forskrift om endring i forskrift om handel mellom Norge og land i EØS-området med stoffer som kan brukes ved ulovlig fremstilling av narkotika (narkotikaprekursorer)</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2010-02-12-156.html"/>
-  <updated>2024-12-09T00:00:00Z</updated>
-  <summary>Ikrafttredelse: 2024-12-06
-Departement: Helse- og omsorgsdepartementet
-Endrer: forskrift/2010-02-12-156
-Lovtidend: 2024-1338
-Hjemmel:Fastsatt av Helse- og omsorgsdepartementet 6. desember 2024 med hjemmel i lov 4. desember 1992 nr. 132 om legemidler m.v. (legemiddelloven) § 25a, jf. delegeringsvedtak 21. desember 2000 nr. 1362.EØS-henvisninger:EØS-avtalen vedlegg II kap. XIII nr. 15x (forordning (EU) 2024/1331).</summary>
-</entry>
-<entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/2023-12-20-110/lov/2024-11-29-73</id>
-  <title>Endringslov til konfliktrådsloven og straffeloven mv.</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-2023-12-20-110.html"/>
-  <updated>2024-11-29T00:00:00Z</updated>
-  <summary>Ikrafttredelse: Kongen bestemmer
-Departement: Justis- og beredskapsdepartementet
-Endrer: lov/1959-10-23-3,lov/1981-05-22-25,lov/2001-05-18-21,lov/2005-05-20-28,lov/2014-06-20-49,lov/2023-12-20-110
-Lovtidend: 2024-1270
-Prop. 114 L (2023–2024), Innst. 44 L (2024–2025), Lovvedtak 5 (2024–2025). Stortingets første og andre gangs behandling hhv. 21. og 26. november 2024. Fremmet av Justis- og beredskapsdepartementet.</summary>
 </entry>
 </feed>
