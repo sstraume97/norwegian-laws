@@ -1945,6 +1945,10 @@ refid: "lov/1999-03-26-14"
 
 *§ 4-19 fjerde ledd skal lyde:*
 
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 4-19 fjerde ledd skal lyde:*
+
 ## § 4-20
 
 ### 2017-06-21 — lov/2017-06-21-78
@@ -2398,6 +2402,13 @@ refid: "lov/1999-03-26-14"
 > Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf.
 >
 
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 5-13 første ledd første punktum skal lyde:*
+
+> Fordel ved privat bruk av arbeidsgivers bil fastsettes til 20 prosent av bilens listepris som ny, tillagt et beløp for kostnader ved bilholdet, som fastsettes av departementet i forskrift.
+>
+
 ## § 5-14
 
 ### 2001-12-21 — lov/2001-12-21-113
@@ -2677,6 +2688,24 @@ refid: "lov/1999-03-26-14"
 *§ 5-15 fyrste ledd bokstav m skal lyde:*
 
 > utbetalinger fra statens kompensasjons- og oppreisningsordning for pionerdykkere og utbetalinger fra kompensasjonsordningen for kjemikalieskadde oljepionerer.
+>
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 5-15 første ledd bokstav q skal lyde:*
+
+> vederlag og betalinger som politiet og Politiets sikkerhetstjeneste yter til kilder, kontakter og informanter som ledd i politiets og sikkerhetstjenestens skjermede etterretningsvirksomhet.
+>
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 5-15 første ledd bokstav f skal lyde:*
+
+> følgende ytelser til tjenestepliktige i Forsvaret og i Sivilforsvaret:dagpenger, dimisjonsgodtgjørelse, utdanningsbonus av samme størrelse og forsørgertillegg mv. etter offentlig regulativ til tjenestepliktige i Forsvaret som ikke er tilsatt,tjenestetillegg på 0,2 G til tjenestepliktige i Sivilforsvaret etter sivilforsvarsforskriften § 32 første ledd,
+>
+> dagpenger, dimisjonsgodtgjørelse, utdanningsbonus av samme størrelse og forsørgertillegg mv. etter offentlig regulativ til tjenestepliktige i Forsvaret som ikke er tilsatt,
+>
+> tjenestetillegg på 0,2 G til tjenestepliktige i Sivilforsvaret etter sivilforsvarsforskriften § 32 første ledd,
 >
 
 ## § 5-16
@@ -3273,6 +3302,13 @@ refid: "lov/1999-03-26-14"
 
 *§ 6-13 første ledd nåværende tredje punktum blir nytt fjerde punktum.*
 
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 6-13 første ledd tredje punktum skal lyde:*
+
+> Departementet kan gi nærmere regler om tidsbegrensningen i forskrift, herunder unntak for pendlere som bor på brakke og for flypiloter og kabinpersonale på fly.
+>
+
 ## § 6-14
 
 ### 2001-06-15 — lov/2001-06-15-46
@@ -3420,6 +3456,13 @@ refid: "lov/1999-03-26-14"
 > Fradrag kan enten gis med inntil 8 700 kroner eller med inntil to promille av samlet utbetalt lønn.
 >
 
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 6-19 andre ledd fjerde punktum skal lyde:*
+
+> Fradrag kan enten gis med inntil 8 950 kroner eller med inntil to promille av samlet utbetalt lønn.
+>
+
 ## § 6-20
 
 ### 2002-12-20 — lov/2002-12-20-99
@@ -3536,6 +3579,13 @@ refid: "lov/1999-03-26-14"
 *§ 6-20 tredje ledd annet punktum skal lyde:*
 
 > Fradrag kan samlet gis med inntil 8 700 kroner eller med en forholdsmessig del av dette beløpet når fradragsberettiget kontingent er betalt bare for en del av året.
+>
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 6-20 tredje ledd andre punktum skal lyde:*
+
+> Fradrag kan samlet gis med inntil 8 950 kroner eller med en forholdsmessig del av dette beløpet når fradragsberettiget kontingent er betalt bare for en del av året.
 >
 
 ## § 6-23
@@ -4492,6 +4542,13 @@ refid: "lov/1999-03-26-14"
 > Det gis særskilt fradrag i barnepensjon fra folketrygden og i barnepensjon fra andre ordninger med inntil 32 600 kroner i året.
 >
 
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 6-49 første punktum skal lyde:*
+
+> Det gis særskilt fradrag i barnepensjon fra folketrygden og i barnepensjon fra andre ordninger med inntil 33 900 kroner i året.
+>
+
 ## § 6-50
 
 ### 2002-12-20 — lov/2002-12-20-99
@@ -4772,6 +4829,10 @@ refid: "lov/1999-03-26-14"
 
 *§ 6-60 første ledd skal lyde:*
 
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 6-60 første ledd skal lyde:*
+
 ## § 6-61
 
 ### 2002-12-20 — lov/2002-12-20-99
@@ -4796,6 +4857,10 @@ refid: "lov/1999-03-26-14"
 >
 
 ### 2025-12-22 — lov/2025-12-22-119
+
+*§ 6-61 første ledd skal lyde:*
+
+### 2026-12-21 — lov/2026-12-21-95
 
 *§ 6-61 første ledd skal lyde:*
 
@@ -5671,6 +5736,10 @@ refid: "lov/1999-03-26-14"
 
 *§ 8-1 femte, sjette og åttende ledd skal lyde:*
 
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 8-1 femte og sjette ledd skal lyde:*
+
 ## § 8-2
 
 ### 2002-12-20 — lov/2002-12-20-99
@@ -6529,6 +6598,13 @@ refid: "lov/1999-03-26-14"
 > Ved overdragelse av formuesobjekter i næring mot delvis vederlag (gavesalg) til en som er arveberettiget etter lov om arv og dødsboskifte kapittel 2, 3 og 4 og vedkommende overtar hele eller deler av virksomheten, kan overdrager velge å unnlate inntektsoppgjør og i stedet la reglene i tredje ledd komme til anvendelse.
 >
 
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 9-7 femte ledd nytt femte punktum skal lyde:*
+
+> Når bolig eller fritidsbolig som nevnt i femte ledd første punktum realiseres innen ett år etter arve- eller gavetidspunktet, er det ikke skatteplikt for gevinst eller fradragsrett for tap.
+>
+
 ## § 9-11
 
 ### 2003-06-06 — lov/2003-06-06-36
@@ -6740,6 +6816,13 @@ refid: "lov/1999-03-26-14"
 *§ 9-14 annet ledd annet avsnitt skal lyde:*
 
 > Selv om vilkårene under a, b eller c er oppfylt, anses en eiendel eller forpliktelse ikke for tatt ut av norsk beskatningsområde dersom den samtidig får slik tilknytning til Norge at norsk skattelovgivning får virkning for inntekter og kostnader knyttet til eiendelen eller forpliktelsen.
+>
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 9-14 fjerde ledd bokstav b skal lyde:*
+
+> gevinst som på tidspunktet som nevnt i første ledd første punktum ville vært fritatt for skatteplikt etter § 2-38. Det samme gjelder gevinst som ville vært fritatt for beskatning i fondet etter § 10-20 første ledd, når utflyttingen er resultat av skattefri fusjon etter § 11-11 åttende ledd, eller
 >
 
 ## § 10-1
@@ -7083,6 +7166,13 @@ refid: "lov/1999-03-26-14"
 
 *§ 10-12 første ledd siste punktum oppheves.*
 
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 10-12 første ledd femte punktum skal lyde:*
+
+> Fremføringsretten omfatter ikke skjermingsfradrag som ikke er benyttet som følge av at utbyttet er fritatt for skatteplikt etter § 10-11 tiende ledd.
+>
+
 ## § 10-13
 
 ### 2003-06-06 — lov/2003-06-06-36
@@ -7134,6 +7224,13 @@ refid: "lov/1999-03-26-14"
 *§ 10-13 første ledd annet punktum skal lyde:*
 
 > Tilsvarende gjelder utbytte som tas ut fra aksjesparekonto av kontohaver som er hjemmehørende i utlandet.
+>
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 10-13 første ledd femte punktum skal lyde:*
+
+> Reglene i denne paragraf gjelder ikke for den delen av utdeling fra verdipapirfond som behandles som rente etter § 10-20 annet ledd.
 >
 
 ## § 10-20
@@ -7312,6 +7409,32 @@ refid: "lov/1999-03-26-14"
 
 > Tapet skal oppjusteres med 1,72 og kan føres til fradrag i kontohavers inntekt.
 >
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 10-21 andre ledd første og andre punktum skal lyde:*
+
+> Midler på aksjesparekonto kan bare benyttes til å investere i aksjer og egenkapitalbevis i selskap hjemmehørende i EØS og andeler i aksjefond hjemmehørende i EØS. Aksjer og egenkapitalbevis må være børsnotert eller tatt opp til handel på multilateral handelsfasilitet.
+>
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 10-21 andre ledd nåværende andre og tredje punktum blir tredje og nytt fjerde punktum.*
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 10-21 sjette ledd skal lyde:*
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 10-21 syvende ledd fjerde punktum skal lyde:*
+
+> Siste kjente kursverdi legges til grunn ved fordelingen.
+>
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 10-21 syvende ledd nåværende fjerde punktum blir nytt femte punktum.*
 
 ## § 10-30
 
@@ -10889,6 +11012,34 @@ refid: "lov/1999-03-26-14"
 > (7) Det gis kun fradrag for kostnader ved kjøp av FoU-tjenester fra foretak innenfor EØS og land som Norge har skatteavtale eller informasjonsutvekslingsavtale med.
 >
 
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 16-40 tredje ledd skal lyde:*
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 16-40 nåværende tredje og fjerde ledd blir fjerde og femte ledd.*
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 16-40 nåværende femte ledd oppheves.*
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 16-40 sjette ledd skal lyde:*
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 16-40 nåværende sjette ledd blir syvende ledd.*
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 16-40 nåværende syvende ledd blir åttende ledd og skal lyde:*
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 16-40 nåværende åttende ledd blir nytt niende ledd og skal lyde:*
+
 ## § 16-41
 
 ### 2005-06-17 — lov/2005-06-17-74
@@ -11576,6 +11727,13 @@ refid: "lov/1999-03-26-14"
 > Årlige brutto salgsinntekter settes til summen av spotmarkedspriser multiplisert med faktisk produksjon ved kraftverket i de tilhørende tidsavsnitt, med følgende unntak:
 >
 
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 18-3 tredje ledd bokstav a nr. 4 skal lyde:*
+
+> Kostnader etter denne bokstav som er pådratt i byggetiden fra og med inntektsåret 2008 kan føres til fradrag i inntektsåret forutsatt at det foreligger kostnader knyttet til kraftverket som skal behandles som en del av kostprisen etter § 18-3 tredje ledd bokstav b tredje punktum.
+>
+
 ## § 18-4
 
 ### 2003-12-12 — lov/2003-12-12-107
@@ -11744,6 +11902,13 @@ refid: "lov/1999-03-26-14"
 > Årlige brutto salgsinntekter settes til summen av spotmarkedspriser multiplisert med faktisk produksjon ved vindkraftanlegget i de tilhørende tidsavsnitt, med følgende unntak:
 >
 
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 18-10 syvende ledd bokstav b fjerde punktum skal lyde:*
+
+> Ved slik realisasjon kan negativ grunnrenteinntekt etter fjerde ledd og fremført produksjonsavgift etter § 18-11 første ledd tredje punktum, på overdragelsestidspunktet, overdras til overtaker.
+>
+
 ## § 18-11
 
 ### 2024-01-12 — lov/2024-01-12-2
@@ -11774,6 +11939,12 @@ refid: "lov/1999-03-26-14"
 
 > Til bestemmelsen i § 5-14 tredje ledd bokstav a, gjelder følgende overgangsregler for rett til erverv eller salg av opsjoner ervervet i inntektsårene 1996–2001:
 >
+
+## § 19-4
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 19-4 tredje ledd skal lyde:*
 
 ## § 19-5
 
@@ -11843,6 +12014,17 @@ refid: "lov/1999-03-26-14"
 *§ 19-6 fyrste ledd bokstav i andre punktum skal lyde:*
 
 > Fradraget tilkommer den som innehar tillatelse som nevnt i første punktum for det inntektsår fradraget kan kreves.
+>
+
+## § 19-9
+
+### 2026-12-21 — lov/2026-12-21-95
+
+*§ 19-9 skal lyde:*
+
+> § 19-9.Avgift på oppdrettsfiskAvgift på oppdrettsfisk etter tillatelse som nevnt i § 19-1 kan trekkes fra i fastsatt grunnrenteskatt til staten. Ubenyttet avgift til fratrekk for aksjeselskap samt likestilt selskap og sammenslutning, jf. § 10-1 første ledd, kan trekkes fra i fastsatt grunnrenteskatt etter samme bestemmelser som i § 10-4, i et annet selskap som tilhører samme konsern, ved utgangen av inntektsåret. Fastsatt grunnrenteskatt kan ikke bli negativ som følge av fratrukket avgift. Avgiften kan kun trekkes fra i fastsatt grunnrenteskatt for samme inntektsår. Avgift som nevnt i første punktum kan ikke trekkes fra i alminnelig inntekt.
+>
+> § 19-9.Avgift på oppdrettsfisk
 >
 
 ## § 20-2

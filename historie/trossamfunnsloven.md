@@ -32,6 +32,17 @@ refid: "lov/2020-04-24-31"
 > Bestemmelsene i § 5 femte ledd bokstav b, § 6 og § 7 første ledd fjerde punktum gjelder tilsvarende for Den norske kirke.
 >
 
+## § 20 a
+
+### 2026-12-21 — lov/2026-12-21-94
+
+*Ny § 20 a skal lyde:*
+
+> § 20 a.TaushetspliktPrester i Den norske kirke, prester og religiøse ledere i registrerte trossamfunn og personer med tilsvarende funksjoner i registrerte livssynssamfunn har taushetsplikt om opplysninger som er betrodd dem i deres stilling, og som ikke er alminnelig kjent eller alminnelig tilgjengelige.Taushetsplikten gjelder tilsvarende for medhjelpere som i sin stilling har fått kunnskap om betroelser etter første ledd. Den som har taushetsplikt etter første ledd, skal informere medhjelperen om taushetsplikten. Straffansvaret etter straffeloven § 209 gjelder bare for medhjelperen dersom slik informasjon er gitt.Dersom registreringen til et tros- eller livssynssamfunn trekkes tilbake etter trossamfunnsloven § 4 andre eller tredje ledd, gjelder taushetsplikten for opplysninger som betros i fem år fra registreringen opphørte med endelig virkning.Taushetsplikten gjelder ikke i den utstrekning den som har krav på taushet, samtykker til at opplysningene kan deles.Taushetsplikten er ikke til hinder for å melde fra til barnevernstjenesten i situasjoner som nevnt i barnevernsloven § 13-2 første ledd bokstav a til e, eller for å dele opplysningene med andre så langt det er nødvendig for å unngå fare for liv eller helse.
+>
+> § 20 a.Taushetsplikt
+>
+
 ## § 4
 
 ### 2025-03-14 — lov/2025-03-14-3

@@ -609,6 +609,13 @@ refid: "lov/1981-05-22-25"
 > § 409.
 >
 
+### 2026-12-21 — lov/2026-12-21-94
+
+*I lov 22. mai 1981 nr. 25 om rettergangsmåten i straffesaker skal § 119 første ledd lyde:*
+
+> Uten samtykke av den som har krav på hemmelighold, må retten ikke ta imot forklaring av prester og andre med taushetsplikt etter trossamfunnsloven § 20 a første eller tredje ledd, advokater, forsvarere i straffesaker, patentrådgivere oppført på listen nevnt i artikkel 134 nr. 1 i konvensjonen om meddelelse av europeiske patenter 5. oktober 1973, meklere i ekteskapssaker, leger, psykologer, apotekere, jordmødre eller sykepleiere om noe som er betrodd dem i deres stilling.
+>
+
 ## § 1
 
 ### 2003-01-01 — forskrift/2002-10-11-1094

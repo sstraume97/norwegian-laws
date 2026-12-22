@@ -1302,6 +1302,13 @@ refid: "lov/2005-06-17-90"
 > saker om patenter, kretsmønstre til integrerte kretser, planteforedlerretter, varemerker, design og opphavsrett og nærstående rettigheter, herunder kollektiv forvaltning av opphavsrett mv.,
 >
 
+### 2026-12-21 — lov/2026-12-21-94
+
+*I lov 17. juni 2005 nr. 90 om mekling og rettergang i sivile tvister skal § 22-5 første ledd første punktum lyde:*
+
+> Retten kan ikke ta imot bevis fra prester og andre med taushetsplikt etter trossamfunnsloven § 20 a første eller tredje ledd, advokater, forsvarere i straffesaker, patentrådgivere oppført på listen nevnt i artikkel 134 nr. 1 i konvensjonen om meddelelse av europeiske patenter 5. oktober 1973, meklere i ekteskapssaker, leger, psykologer, apotekere, jordmødre eller sykepleiere om noe som er betrodd dem i deres stilling.
+>
+
 ## § 152
 
 ### 2007-12-21 — lov/2007-12-21-127

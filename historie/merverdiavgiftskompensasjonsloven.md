@@ -11,6 +11,10 @@ refid: "lov/2003-12-12-108"
 
 *Nåværende annet ledd blir tredje ledd.*
 
+### 2027-01-01 — lov/2026-12-21-96
+
+*§§ 9 og 10 oppheves.*
+
 ## § 10
 
 ### 2004-06-25 — lov/2004-06-25-42

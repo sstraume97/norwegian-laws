@@ -33,6 +33,13 @@ refid: "lov/1982-12-17-86"
 > For rekonstruksjonsforhandling betales 5 ganger rettsgebyret. Tas skyldnerens bo under konkursbehandling i forbindelse med innstilling av rekonstruksjonsforhandlingen, betales i stedet gebyr etter nr. 1.
 >
 
+### 2027-01-01 — lov/2026-12-21-107
+
+*I lov 17. desember 1982 nr. 86 om rettsgebyr skal § 14 andre ledd lyde:*
+
+> Ved begjæring om tvangssalg etter tvangsfullbyrdelsesloven kapittel 8 betales 1,04 ganger rettsgebyret og i tillegg 2,2 ganger rettsgebyret når beslutning om å gjennomføre tvangssalget blir truffet.
+>
+
 ## § 1
 
 ### 2003-06-27 — lov/2003-06-27-63

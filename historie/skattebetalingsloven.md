@@ -1128,6 +1128,15 @@ refid: "lov/2005-06-17-67"
 > selskap som nevnt i regnskapsloven § 1-2 første ledd nr. 13 som er organisert etter en utenlandsk selskapsform som i det vesentligste tilsvarer definisjonen av aksjeselskap i aksjeloven § 1-1 annet ledd, og som ikke har revisjonsplikt etter revisorloven § 2-1.
 >
 
+### 2026-12-21 — lov/2026-12-21-98
+
+*§ 5-13b første ledd skal lyde:*
+
+> aksjeselskap der det er truffet beslutning i medhold av fullmakt etter aksjeloven § 7-6,
+>
+> selskap som nevnt i regnskapsloven § 1-2 første ledd nr. 13 som er organisert etter en utenlandsk selskapsform som i det vesentligste tilsvarer definisjonen av aksjeselskap i aksjeloven § 1-1 annet ledd, og som ikke har revisjonsplikt etter revisorloven § 2-1.
+>
+
 ## § 5-13c
 
 ### 2015-01-01 — lov/2014-12-19-82
@@ -1805,6 +1814,15 @@ refid: "lov/2005-06-17-67"
 > For betaling av lønnstrekk av inntekt på Svalbard gjelder § 10-10 tilsvarende.
 >
 
+### 2026-12-21 — lov/2026-12-21-98
+
+*§ 10-11 skal lyde:*
+
+> § 10-11.Lønnstrekk til SvalbardFor betaling av lønnstrekk av inntekt på Svalbard gjelder § 10-10 første og tredje ledd tilsvarende.
+>
+> § 10-11.Lønnstrekk til Svalbard
+>
+
 ## § 10-12
 
 ### 2017-06-21 — lov/2017-06-21-81
@@ -2187,6 +2205,14 @@ refid: "lov/2005-06-17-67"
 
 *§ 10-53 nytt fjerde ledd skal lyde:*
 
+### 2026-12-21 — lov/2026-12-21-98
+
+*§ 10-53 tredje ledd skal lyde:*
+
+### 2026-12-21 — lov/2026-12-21-98
+
+*§ 10-53 fjerde ledd skal lyde:*
+
 ## § 10-60
 
 ### 2006-12-15 — lov/2006-12-15-85
@@ -2241,6 +2267,10 @@ refid: "lov/2005-06-17-67"
 >
 
 ### 2024-01-01 — lov/2024-01-12-5
+
+*§ 10-60 femte ledd skal lyde:*
+
+### 2026-12-21 — lov/2026-12-21-98
 
 *§ 10-60 femte ledd skal lyde:*
 
@@ -2322,6 +2352,10 @@ refid: "lov/2005-06-17-67"
 ### 2026-12-18 — lov/2026-12-18-84
 
 *§ 11-2 fjerde ledd skal lyde:*
+
+### 2026-12-21 — lov/2026-12-21-98
+
+*§ 11-2 sjette ledd skal lyde:*
 
 ## § 11-3
 
@@ -2415,6 +2449,10 @@ refid: "lov/2005-06-17-67"
 ### 2026-12-18 — lov/2026-12-18-84
 
 *§ 11-4 femte ledd skal lyde:*
+
+### 2026-12-21 — lov/2026-12-21-98
+
+*§ 11-4 nytt syvende ledd skal lyde:*
 
 ## § 11-5
 
@@ -2581,6 +2619,10 @@ refid: "lov/2005-06-17-67"
 ### 2025-04-25 — lov/2025-04-25-12
 
 *§ 12-1 femte ledd oppheves.*
+
+### 2026-12-21 — lov/2026-12-21-98
+
+*§ 12-1 første ledd skal lyde:*
 
 ## § 13-5
 

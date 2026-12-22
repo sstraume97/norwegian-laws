@@ -198,6 +198,15 @@ refid: "lov/2005-05-20-28"
 > Ilagt inndragning av utbytte kan fullbyrdes etter den ansvarliges død, dersom det blir besluttet ved kjennelse av den retten som har pådømt saken i første instans, eller av den tingrett som saken hører under etter straffeprosessloven § 12 når inndragningen er vedtatt ved forelegg. Retten kan beslutte inndragning av et beløp istedenfor en ting.
 >
 
+### 2026-12-21 — lov/2026-12-21-94
+
+*I lov 20. mai 2005 nr. 28 om straff skal § 211 lyde:*
+
+> § 211.Brudd på taushetsplikt for enkelte yrkesgrupperMed bot eller fengsel inntil 1 år straffes forsvarere i straffesaker, meklingsmenn i ekteskapssaker, og disses hjelpere, som uberettiget røper eller unnlater å hindre at andre får adgang eller kjennskap til hemmeligheter som er betrodd dem eller deres foresatte i anledning av stillingen eller oppdraget.
+>
+> § 211.Brudd på taushetsplikt for enkelte yrkesgrupper
+>
+
 ## § 100
 
 ### 2026-06-12 — lov/2026-06-12-28

@@ -569,6 +569,10 @@ refid: "lov/2009-06-19-58"
 
 *§ 6-8 første og annet ledd skal lyde:*
 
+### 2027-01-01 — lov/2026-12-21-99
+
+*§ 6-8 første og andre ledd skal lyde:*
+
 ## § 6-9
 
 ### 2017-12-19 — lov/2017-12-19-125
@@ -641,6 +645,12 @@ refid: "lov/2009-06-19-58"
 >
 > (3) Annet ledd gjelder likevel ikke dersom leveringen av elektroniske kommunikasjonstjenester skjer gjennom fast terminal i merverdiavgiftsområdet. Skjer leveringen av slike tjenester gjennom fast terminal utenfor merverdiavgiftsområdet, er leveringen fritatt.
 >
+
+## § 6-28
+
+### 2027-01-01 — lov/2026-12-21-99
+
+*§ 6-28 sjette ledd skal lyde:*
 
 ## § 6-29
 

@@ -277,6 +277,13 @@ refid: "lov/2016-05-27-14"
 
 *§ 5-6 første ledd skal lyde:*
 
+### 2026-12-21 — lov/2026-12-21-100
+
+*§ 5-6 første ledd tredje punktum skal lyde:*
+
+> Fristen for å uttale seg er seks måneder i saker om Safe Harbour-regler gitt i medhold av suppleringsskatteloven kapittel 8.
+>
+
 ## § 5-11
 
 ### 2018-12-20 — lov/2018-12-20-110
@@ -766,6 +773,15 @@ refid: "lov/2016-05-27-14"
 > Grunnlaget for kompensasjonskravet skal kontrolleres og attesteres av statsautorisert revisor eller kommunerevisor.
 >
 
+### 2026-12-21 — lov/2026-12-21-100
+
+*§ 8-7 skal lyde:*
+
+> § 8-7.Skattemelding for merverdiavgiftskompensasjon(1) Den som krever å få kompensert merverdiavgift etter merverdiavgiftskompensasjonsloven, skal levere skattemelding med opplysninger som har betydning for fastsetting av merverdiavgiftskompensasjon.(2) Grunnlaget for kompensasjonskravet skal kontrolleres og attesteres av statsautorisert revisor eller kommunerevisor. Dette gjelder også når krav om merverdiavgiftskompensasjon blir fremmet som endringsmelding etter § 9-4 eller som anmodning om endring etter kapittel 12.
+>
+> § 8-7.Skattemelding for merverdiavgiftskompensasjon
+>
+
 ## § 8-8
 
 ### 2018-06-22 — lov/2018-06-22-71
@@ -1020,6 +1036,17 @@ refid: "lov/2016-05-27-14"
 
 *§ 9-4 første ledd skal lyde:*
 
+### 2026-12-21 — lov/2026-12-21-100
+
+*§ 9-4 første ledd første punktum skal lyde:*
+
+> Skattepliktige kan endre opplysninger i tidligere leverte skattemeldinger for formues- og inntektsskatt, svalbardskatt, petroleumsskatt, merverdiavgift, arbeidsgiveravgift, finansskatt på lønn, særavgifter og merverdiavgiftskompensasjon ved levering av endringsmelding.
+>
+
+### 2026-12-21 — lov/2026-12-21-100
+
+*§ 9-4 andre ledd skal lyde:*
+
 ## § 9-5
 
 ### 2019-12-20 — lov/2019-12-20-101
@@ -1242,6 +1269,17 @@ refid: "lov/2016-05-27-14"
 *§ 12-6 første ledd nytt siste punktum skal lyde:*
 
 > Når det ikke er fastsatt skatt etter skatteloven § 10-70 første ledd, er fristen for å ta opp saken til endring 15 år etter utgangen av skattleggingsperioden.
+>
+
+### 2026-12-21 — lov/2026-12-21-100
+
+*§ 12-6 første ledd tredje punktum oppheves. Fjerde, femte og sjette punktum blir tredje, fjerde og femte punktum.*
+
+### 2026-12-21 — lov/2026-12-21-100
+
+*§ 12-6 første ledd femte punktum skal lyde:*
+
+> Fristen for å bestride bruk av Safe Harbour-regler gitt i medhold av suppleringsskatteloven kapittel 8 er likevel tre år etter at melding for suppleringsskatt er mottatt.
 >
 
 ## § 12-8

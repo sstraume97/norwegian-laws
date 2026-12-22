@@ -41,6 +41,29 @@ refid: "lov/2020-05-07-37"
 
 *Nåværende sjette ledd blir nytt syvende ledd.*
 
+### 2026-12-21 — lov/2026-12-21-106
+
+*I lov 7. mai 2020 nr. 37 om medisinsk utstyr skal § 1 første ledd lyde:*
+
+> Forordning (EU) 2017/745 om medisinsk utstyr, som inntatt i EØS-avtalen vedlegg II, kapittel XXX nr. 11, gjelder som lov. Forordningen gjelder med tilpasninger som følger av vedlegg II, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger avforordning (EU) 2020/561forordning (EU) 2023/502forordning (EU) 2023/607forordning (EU) 2023/2197, som endret vedforordning (EU) 2025/788forordning (EU) 2024/568forordning (EU) 2024/1860forordning (EU) 2025/1920
+>
+> forordning (EU) 2020/561
+>
+> forordning (EU) 2023/502
+>
+> forordning (EU) 2023/607
+>
+> forordning (EU) 2023/2197, som endret vedforordning (EU) 2025/788
+>
+> forordning (EU) 2025/788
+>
+> forordning (EU) 2024/568
+>
+> forordning (EU) 2024/1860
+>
+> forordning (EU) 2025/1920
+>
+
 ## § 1
 
 ### 2026-06-19 — lov/2026-06-19-44
