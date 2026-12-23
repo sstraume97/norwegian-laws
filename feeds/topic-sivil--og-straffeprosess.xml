@@ -3,10 +3,25 @@
   <title>Sivil- og straffeprosess — endringer</title>
   <link href="https://sondreskarsten.github.io/norwegian-laws/feeds/topic-sivil--og-straffeprosess.xml" rel="self"/>
   <link href="https://sondreskarsten.github.io/norwegian-laws/"/>
-  <updated>2026-12-22T08:50:58Z</updated>
+  <updated>2026-12-23T08:42:16Z</updated>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/topic-sivil--og-straffeprosess.xml</id>
   <author><name>Lovtidend</name></author>
   <subtitle>Endringer i lover og forskrifter innen Sivil- og straffeprosess</subtitle>
+<entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/1983-02-15-86/forskrift/2026-12-18-3097</id>
+  <title>Endr. i rettsgebyrforskriften</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-1983-02-15-86.html"/>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <category term="§ 1-1" label="§ 1-1"/>
+  <category term="§ 1-3" label="§ 1-3"/>
+  <category term="§ 2-1" label="§ 2-1"/>
+  <summary>Ikrafttredelse: 2027-01-01
+Departement: Justis- og beredskapsdepartementet
+Endrer: forskrift/1983-02-15-86
+Lovtidend: 2026-1677
+Berørte paragrafer: § 1-1, § 1-3, § 2-1
+Hjemmel:Fastsatt av Justis- og beredskapsdepartementet 18. desember 2026 med hjemmel i lov 17. desember 1982 nr. 86 om rettsgebyr (rettsgebyrloven) § 1 annet ledd og lov 13. august 1915 nr. 5 om domstolene (domstolloven) § 105a første og annet ledd, jf. delegeringsvedtak 11. februar 1983 nr. 84.</summary>
+</entry>
 <entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/1981-05-22-25/forskrift/2026-12-21-3019</id>
   <title>Ikraftsetting av lov 21. desember 2026 nr. 94 om endringer i trossamfunnsloven mv. (taushetsplikt)</title>
@@ -556,16 +571,5 @@ Departement: Justis- og beredskapsdepartementet
 Endrer: lov/1975-06-13-39
 Lovtidend: 2026-0628
 Prop. 63 LS (2025–2026), Innst. 367 L (2025–2026), Lovvedtak 59 (2025–2026). Stortingets første og andre gangs behandling hhv. 3. og 8. juni 2026. Fremmet av Justis- og beredskapsdepartementet.</summary>
-</entry>
-<entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/lov/1975-06-13-39/forskrift/2026-06-12-1056</id>
-  <title>Ikraftsetting av lov 12. juni 2026 nr. 30 om endringer i utleveringsloven (samarbeid med Den europeiske påtalemyndighet mv.)</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/lover/lov-1975-06-13-39.html"/>
-  <updated>2026-06-12T00:00:00Z</updated>
-  <summary>Ikrafttredelse: 2026-06-12
-Departement: Justis- og beredskapsdepartementet
-Endrer: lov/1975-06-13-39
-Lovtidend: 2026-0658
-Hjemmel:Fastsatt ved kgl.res. 12. juni 2026 med hjemmel i lov 12. juni 2026 nr. 30 om endringer utleveringsloven (samarbeid med Den europeiske påtalemyndighet mv.) del II. Fremmet av Justis- og beredskapsdepartementet.</summary>
 </entry>
 </feed>
