@@ -3790,7 +3790,7 @@
    "path": "feeds/forskrift-1987-12-18-991.xml",
    "tittel": "Forskrift om regulativ for erleggelse av avgift for godkjennelse av og tilsyn med elektriske sterkstrømanlegg",
    "korttittel": "Avgiftsregulativ for sterkstrømanlegg",
-   "count": 22
+   "count": 23
   },
   "forskrift/2025-02-04-118": {
    "path": "feeds/forskrift-2025-02-04-118.xml",
@@ -4018,7 +4018,7 @@
    "path": "feeds/forskrift-2024-12-17-3183.xml",
    "tittel": "Forskrift om satser for tilskudd til frakt av slaktedyr",
    "korttittel": "",
-   "count": 3
+   "count": 4
   },
   "forskrift/2013-09-20-1099": {
    "path": "feeds/forskrift-2013-09-20-1099.xml",
@@ -4186,7 +4186,7 @@
    "path": "feeds/forskrift-2022-04-06-627.xml",
    "tittel": "Forskrift om helsesertifikater – landdyr og avlsmateriale derav – forordning (EU) 2021/403 (landdyrhelsesertifikatforskriften)",
    "korttittel": "Landdyrhelsesertifikatforskriften",
-   "count": 11
+   "count": 12
   },
   "forskrift/2004-04-01-623": {
    "path": "feeds/forskrift-2004-04-01-623.xml",
@@ -4450,7 +4450,7 @@
    "path": "feeds/forskrift-1995-07-10-684.xml",
    "tittel": "Forskrift om avgift på enkelte farlige stoffer, anlegg og innretninger som omfattes av lov om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver",
    "korttittel": "Forskrift om avgift på farlige stoffer mv.",
-   "count": 24
+   "count": 25
   },
   "forskrift/2018-12-20-2257": {
    "path": "feeds/forskrift-2018-12-20-2257.xml",
@@ -4540,7 +4540,7 @@
    "path": "feeds/forskrift-2006-10-13-1157.xml",
    "tittel": "Forskrift om spesielle tillatelser til å drive enkelte former for fiske og fangst (konsesjonsforskriften)",
    "korttittel": "Konsesjonsforskriften",
-   "count": 40
+   "count": 41
   },
   "forskrift/1997-03-25-270": {
    "path": "feeds/forskrift-1997-03-25-270.xml",
@@ -4882,7 +4882,7 @@
    "path": "feeds/forskrift-2017-01-13-37.xml",
    "tittel": "Gebyrforskrift for taubaner",
    "korttittel": "",
-   "count": 9
+   "count": 10
   },
   "forskrift/2002-06-27-754": {
    "path": "feeds/forskrift-2002-06-27-754.xml",
@@ -6154,7 +6154,7 @@
    "path": "feeds/forskrift-2009-12-21-1738.xml",
    "tittel": "Forskrift om gebyr for tjenester som utføres av Sjøfartsdirektoratet (Sjøfartsdirektoratets gebyrtariff)",
    "korttittel": "Sjøfartsdirektoratets gebyrtariff",
-   "count": 23
+   "count": 25
   },
   "forskrift/2003-01-11-41": {
    "path": "feeds/forskrift-2003-01-11-41.xml",
@@ -6418,7 +6418,7 @@
    "path": "feeds/forskrift-2005-03-04-193.xml",
    "tittel": "Forskrift om strukturkvoteordning mv. for havfiskeflåten",
    "korttittel": "Forskrift om strukturkvoteordning mv. havfiske",
-   "count": 24
+   "count": 25
   },
   "forskrift/2011-03-04-251": {
    "path": "feeds/forskrift-2011-03-04-251.xml",
@@ -7600,7 +7600,7 @@
    "path": "feeds/forskrift-1992-07-30-592.xml",
    "tittel": "Forskrift om registrering av skip i Norsk Internasjonalt Skipsregister (NIS)",
    "korttittel": "Forskrift om registrering av skip i NIS",
-   "count": 33
+   "count": 34
   },
   "forskrift/1997-03-11-210": {
    "path": "feeds/forskrift-1997-03-11-210.xml",
@@ -7906,7 +7906,7 @@
    "path": "feeds/forskrift-2017-01-17-41.xml",
    "tittel": "Gebyrforskrift for fornøyelsesinnretninger",
    "korttittel": "Gebyrforskrift for fornøyelsesinnretninger",
-   "count": 10
+   "count": 11
   },
   "forskrift/2012-06-14-530": {
    "path": "feeds/forskrift-2012-06-14-530.xml",
@@ -8050,7 +8050,7 @@
    "path": "feeds/forskrift-2003-11-07-1309.xml",
    "tittel": "Forskrift om spesielle kvoteordninger for kystfiskeflåten",
    "korttittel": "Forskrift om spesielle kystfiskekvoteordninger",
-   "count": 21
+   "count": 22
   },
   "forskrift/2021-03-15-1008": {
    "path": "feeds/forskrift-2021-03-15-1008.xml",
@@ -8512,7 +8512,7 @@
    "path": "feeds/forskrift-2025-06-12-1278.xml",
    "tittel": "Forskrift om studier og eksamen ved Universitetet i Stavanger",
    "korttittel": "",
-   "count": 2
+   "count": 3
   },
   "forskrift/1983-11-23-1779": {
    "path": "feeds/forskrift-1983-11-23-1779.xml",
@@ -8590,7 +8590,7 @@
    "path": "feeds/forskrift-2007-12-20-1723.xml",
    "tittel": "Forskrift om målenheter og måling",
    "korttittel": "",
-   "count": 40
+   "count": 41
   },
   "forskrift/2008-12-19-1480": {
    "path": "feeds/forskrift-2008-12-19-1480.xml",
@@ -8620,6 +8620,12 @@
    "path": "feeds/forskrift-2002-06-28-651.xml",
    "tittel": "Forskrift om båndtvang for hund på Svalbard",
    "korttittel": "Forskrift om båndtvang for hund på Svalbard",
+   "count": 1
+  },
+  "forskrift/2025-12-10-2852": {
+   "path": "feeds/forskrift-2025-12-10-2852.xml",
+   "tittel": "Forskrift om gebyrer for utstedelse av radiooperatørsertifikat og lisenser til skipsradio",
+   "korttittel": "",
    "count": 1
   },
   "forskrift/2009-12-18-1600": {
@@ -9310,7 +9316,7 @@
    "path": "feeds/forskrift-1992-07-30-593.xml",
    "tittel": "Forskrift om registrering av skip i norsk ordinært skipsregister",
    "korttittel": "Forskrift om registrering av skip i norsk ordinært skipsregister",
-   "count": 34
+   "count": 35
   },
   "forskrift/2024-10-22-2546": {
    "path": "feeds/forskrift-2024-10-22-2546.xml",
@@ -9454,7 +9460,7 @@
    "path": "feeds/forskrift-2008-10-10-1132.xml",
    "tittel": "Forskrift om fordeling av tollkvoter for landbruksvarer",
    "korttittel": "Forskrift om fordeling av landbrukstollkvoter",
-   "count": 23
+   "count": 24
   },
   "forskrift/2008-04-03-320": {
    "path": "feeds/forskrift-2008-04-03-320.xml",
@@ -9574,7 +9580,7 @@
    "path": "feeds/forskrift-2014-06-25-865.xml",
    "tittel": "Forskrift om aktivitetshjelpemidler til personer over 26 år",
    "korttittel": "",
-   "count": 4
+   "count": 5
   },
   "forskrift/2008-03-14-256": {
    "path": "feeds/forskrift-2008-03-14-256.xml",
@@ -9904,6 +9910,12 @@
    "path": "feeds/forskrift-2012-06-22-568.xml",
    "tittel": "Forskrift om overgangsregler til lov 22. juni 2012 nr. 35 om endringer i bokføringsloven, verdipapirhandelloven, eiendomsmeglingsloven m.m.",
    "korttittel": "Overgangsregler til lov 2012:35",
+   "count": 1
+  },
+  "forskrift/2024-09-25-2263": {
+   "path": "feeds/forskrift-2024-09-25-2263.xml",
+   "tittel": "Forskrift om kost-nytteanalyse av mulighetene for å utnytte overskuddsvarme",
+   "korttittel": "",
    "count": 1
   },
   "forskrift/2005-08-29-941": {
@@ -10420,7 +10432,7 @@
    "path": "feeds/forskrift-2024-03-26-541.xml",
    "tittel": "Forskrift til utfylling og gjennomføring mv. av suppleringsskatteloven av 12. januar 2024 nr. 1",
    "korttittel": "",
-   "count": 4
+   "count": 5
   },
   "forskrift/1996-01-19-4263": {
    "path": "feeds/forskrift-1996-01-19-4263.xml",
@@ -10806,6 +10818,12 @@
    "korttittel": "Forskrift om rekefiske, Norge",
    "count": 1
   },
+  "forskrift/2019-11-21-2304": {
+   "path": "feeds/forskrift-2019-11-21-2304.xml",
+   "tittel": "Forskrift for graden doctor philosophiae (dr.philos.) ved Universitetet i Sørøst-Norge",
+   "korttittel": "Forskrift for graden doctor philosophiae (dr.philos.) ved Universitetet i Sørøst-Norge",
+   "count": 1
+  },
   "forskrift/1967-03-28-9350": {
    "path": "feeds/forskrift-1967-03-28-9350.xml",
    "tittel": "Forskrift om bruk av utenlandsk motorvogn i riket og om særskilt registrering av motorvogn for midlertidig bruk.",
@@ -10942,7 +10960,7 @@
    "path": "feeds/forskrift-2012-12-20-1424.xml",
    "tittel": "Forskrift om fastsettelse av nedsatte tollavgiftssatser ved import av industrielt bearbeidede landbruksvarer",
    "korttittel": "RÅK-importforskriften",
-   "count": 22
+   "count": 23
   },
   "forskrift/1985-06-28-1679": {
    "path": "feeds/forskrift-1985-06-28-1679.xml",
@@ -11218,7 +11236,7 @@
    "path": "feeds/forskrift-2006-01-23-66.xml",
    "tittel": "Forskrift om særskilte beskyttelsestiltak i forbindelse med aviær influensa ved import av burfugl i privat eie fra visse tredjeland",
    "korttittel": "Forskrift om import av burfugl",
-   "count": 12
+   "count": 13
   },
   "forskrift/1993-11-10-1019": {
    "path": "feeds/forskrift-1993-11-10-1019.xml",
@@ -12154,7 +12172,7 @@
    "path": "feeds/forskrift-2003-07-09-945.xml",
    "tittel": "Forskrift om særskilte beskyttelsestiltak ved innførsel av præriehunder fra USA, samt ikke-domestiserte gnagere og ekorn fra subsahariske land i Afrika i forbindelse med utbrudd av apekoppevirus",
    "korttittel": "Forskrift om tiltak mot apekoppvirus",
-   "count": 2
+   "count": 3
   },
   "forskrift/2004-11-02-1441": {
    "path": "feeds/forskrift-2004-11-02-1441.xml",
@@ -12244,7 +12262,7 @@
    "path": "feeds/forskrift-2022-04-06-632.xml",
    "tittel": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om melding, rapportering, overvåkning, utryddelsesprogram og sykdomsfri status for bestemte dyresykdommer (dyrehelseovervåkningsforskriften)",
    "korttittel": "Dyrehelseovervåkningsforskriften",
-   "count": 25
+   "count": 26
   },
   "forskrift/2014-07-01-1099": {
    "path": "feeds/forskrift-2014-07-01-1099.xml",
@@ -13366,13 +13384,13 @@
    "path": "feeds/forskrift-2016-05-19-542.xml",
    "tittel": "Forskrift om ikke-kommersiell forflytning av kjæledyr (kjæledyrforskriften)",
    "korttittel": "Kjæledyrforskriften",
-   "count": 10
+   "count": 11
   },
   "forskrift/2024-01-17-79": {
    "path": "feeds/forskrift-2024-01-17-79.xml",
    "tittel": "Forskrift om sektoravgift og gebyr til Nasjonal kommunikasjonsmyndigheit",
    "korttittel": "",
-   "count": 4
+   "count": 5
   },
   "forskrift/2024-06-20-1069": {
    "path": "feeds/forskrift-2024-06-20-1069.xml",
@@ -14226,6 +14244,12 @@
    "korttittel": "Forskrift om refusjon for opphold i institusjon",
    "count": 3
   },
+  "forskrift/2025-03-14-531": {
+   "path": "feeds/forskrift-2025-03-14-531.xml",
+   "tittel": "Forskrift om saksbehandlingsgebyr for Statens jernbanetilsyn",
+   "korttittel": "",
+   "count": 1
+  },
   "forskrift/2004-02-16-426": {
    "path": "feeds/forskrift-2004-02-16-426.xml",
    "tittel": "Forskrift om nummerressurser for elektroniske kommunikasjonsnett og -tjenester (nummerforskriften)",
@@ -14646,6 +14670,12 @@
    "korttittel": "",
    "count": 4
   },
+  "forskrift/2026-04-27-745": {
+   "path": "feeds/forskrift-2026-04-27-745.xml",
+   "tittel": "Forskrift om gebyr til Mattilsynet",
+   "korttittel": "",
+   "count": 1
+  },
   "forskrift/2021-09-08-2712": {
    "path": "feeds/forskrift-2021-09-08-2712.xml",
    "tittel": "Forskrift om gjennomføring av forordning (EU) 2019/779 av 16. mai 2019 om detaljerte bestemmelser vedrørende et system for sertifisering av enhet med ansvar for vedlikehold av kjøretøy etter direktiv (EU) 2016/798 og som opphever forordning (EU) nr. 445/2011",
@@ -14824,7 +14854,7 @@
    "path": "feeds/forskrift-2018-12-28-2247.xml",
    "tittel": "Forskrift om krav til CO2-utslipp mv. for produsenter av person- og varebiler og tunge kjøretøy (M, N og O)",
    "korttittel": "",
-   "count": 38
+   "count": 40
   },
   "forskrift/2003-09-12-1131": {
    "path": "feeds/forskrift-2003-09-12-1131.xml",
@@ -15196,7 +15226,7 @@
    "path": "feeds/forskrift-1993-08-06-832.xml",
    "tittel": "Forskrift om planteforedlerrett",
    "korttittel": "",
-   "count": 15
+   "count": 16
   },
   "forskrift/2009-07-01-956": {
    "path": "feeds/forskrift-2009-07-01-956.xml",
@@ -15472,7 +15502,7 @@
    "path": "feeds/forskrift-2022-04-07-637.xml",
    "tittel": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om landdyranlegg og rugerier og sporbarhet av landdyr og rugeegg (landdyrsporbarhetsforskriften)",
    "korttittel": "Landdyrsporbarhetsforskriften",
-   "count": 6
+   "count": 7
   },
   "forskrift/2015-12-17-1710": {
    "path": "feeds/forskrift-2015-12-17-1710.xml",
@@ -15916,7 +15946,7 @@
    "path": "feeds/forskrift-2025-09-25-1997.xml",
    "tittel": "Forskrift om innkjøpsordning for funksjonell internettilgang",
    "korttittel": "",
-   "count": 1
+   "count": 2
   },
   "forskrift/2021-12-14-3530": {
    "path": "feeds/forskrift-2021-12-14-3530.xml",
@@ -15952,7 +15982,7 @@
    "path": "feeds/forskrift-2022-04-07-636.xml",
    "tittel": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om forflytning av landdyr, rugeegg og animalske produkter fra landdyr i EØS-området (landdyrforflytningsforskriften)",
    "korttittel": "Landdyrforflytningsforskriften",
-   "count": 8
+   "count": 9
   },
   "forskrift/2000-11-15-1274": {
    "path": "feeds/forskrift-2000-11-15-1274.xml",
