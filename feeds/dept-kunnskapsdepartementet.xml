@@ -3,10 +3,21 @@
   <title>Kunnskapsdepartementet — endringer</title>
   <link href="https://sondreskarsten.github.io/norwegian-laws/feeds/dept-kunnskapsdepartementet.xml" rel="self"/>
   <link href="https://sondreskarsten.github.io/norwegian-laws/"/>
-  <updated>2026-12-28T09:43:20Z</updated>
+  <updated>2026-12-29T09:27:22Z</updated>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/dept-kunnskapsdepartementet.xml</id>
   <author><name>Lovtidend</name></author>
   <subtitle>Endringer i lover og forskrifter under Kunnskapsdepartementet</subtitle>
+<entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2017-12-14-2411/forskrift/2026-12-17-3209</id>
+  <title>Forskrift om graden philosophiae doctor (ph.d.) ved Universitetet i Sørøst-Norge</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2017-12-14-2411.html"/>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <summary>Ikrafttredelse: 2027-01-01
+Departement: Kunnskapsdepartementet
+Endrer: forskrift/2017-12-14-2411
+Lovtidend: 2026-1764
+Hjemmel:Fastsatt av styret ved Universitetet i Sørøst-Norge 17. desember 2026 med hjemmel i lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 13-1 fjerde ledd.</summary>
+</entry>
 <entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2025-06-12-1278/forskrift/2026-11-11-3157</id>
   <title>Forskrift om endring i forskrift om studier og eksamen ved Universitetet i Stavanger</title>
@@ -632,16 +643,5 @@ Departement: Kunnskapsdepartementet
 Endrer: forskrift/2025-03-11-440
 Lovtidend: 2026-1142
 Hjemmel:Fastsatt av styret ved Høyskolen Kristiania 9. september 2026 med hjemmel i lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) §§ 3-4, 11-6, 11-7, 13-1, 13-2 og 17-3.</summary>
-</entry>
-<entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2005-12-16-1576/forskrift/2026-09-11-1770</id>
-  <title>Tilpasningsforskrift for PHS</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2005-12-16-1576.html"/>
-  <updated>2026-09-11T00:00:00Z</updated>
-  <summary>Ikrafttredelse: 2026-09-11
-Departement: Kunnskapsdepartementet
-Endrer: forskrift/2005-12-16-1576,forskrift/2005-11-25-1330
-Lovtidend: 2026-1041
-Hjemmel:Fastsatt ved kgl.res. 11. september 2026 med hjemmel i lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 1-2 tredje ledd bokstav a og lov 4. august 1995 nr. 53 om politiet (politiloven) § 24a, § 24b annet ledd og § 24c. Fremmet av Kunnskapsdepartementet.</summary>
 </entry>
 </feed>
