@@ -3,10 +3,23 @@
   <title>Nærings- og fiskeridepartementet — endringer</title>
   <link href="https://sondreskarsten.github.io/norwegian-laws/feeds/dept-naerings--og-fiskeridepartementet.xml" rel="self"/>
   <link href="https://sondreskarsten.github.io/norwegian-laws/"/>
-  <updated>2026-12-30T09:16:12Z</updated>
+  <updated>2026-12-31T09:17:38Z</updated>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/dept-naerings--og-fiskeridepartementet.xml</id>
   <author><name>Lovtidend</name></author>
   <subtitle>Endringer i lover og forskrifter under Nærings- og fiskeridepartementet</subtitle>
+<entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2022-09-08-1573/forskrift/2026-12-19-3301</id>
+  <title>Endr. i legemiddelforskriften m.m.</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2022-09-08-1573.html"/>
+  <updated>2026-12-30T00:00:00Z</updated>
+  <category term="§ 12-4" label="§ 12-4"/>
+  <summary>Ikrafttredelse: 2027-01-01
+Departement: Helse- og omsorgsdepartementet
+Endrer: forskrift/2009-12-18-1839,forskrift/2022-09-08-1573
+Lovtidend: 2026-1690
+Berørte paragrafer: § 12-4
+Hjemmel:Fastsatt av Helse- og omsorgsdepartementet 19. desember 2026 med hjemmel i lov 4. desember 1992 nr. 132 om legemidler m.v. (legemiddelloven) §§ 3, 10 og 18.</summary>
+</entry>
 <entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/1996-02-02-115/forskrift/2026-12-19-3294</id>
   <title>Endr. i Sjøfartsdirektoratets gebyrforskrift</title>
@@ -587,16 +600,5 @@ Departement: Landbruks- og matdepartementet
 Endrer: forskrift/2022-06-11-1171
 Lovtidend: 2026-1456
 Hjemmel:Fastsatt av Mattilsynet 11. desember 2026 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 10 og § 15, jf. delegeringsvedtak 19. desember 2003 nr. 1790 og delegeringsvedtak 5. mai 2004 nr. 884.EØS-henvisninger:EØS-avtalen vedlegg II kapittel XII nr</summary>
-</entry>
-<entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2022-04-06-632/forskrift/2026-12-11-2785</id>
-  <title>Endr. i dyrehelseforskriften mfl.</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2022-04-06-632.html"/>
-  <updated>2026-12-15T00:00:00Z</updated>
-  <summary>Ikrafttredelse: 2026-12-11
-Departement: Landbruks- og matdepartementet
-Endrer: forskrift/2022-04-06-631,forskrift/2022-04-06-632,forskrift/2022-04-06-634
-Lovtidend: 2026-1452
-Hjemmel:Fastsatt av Mattilsynet 11. desember 2026 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) §§ 12, 13, 14 og 19, jf. delegeringsvedtak 19. desember 2003 nr. 1790 og delegeringsvedtak 5. mai 2004 nr. 884.EØS-henvisninger:EØS-avtalen vedlegg I kap. I de</summary>
 </entry>
 </feed>

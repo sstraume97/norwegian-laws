@@ -3,10 +3,23 @@
   <title>Landbruks- og matdepartementet — endringer</title>
   <link href="https://sondreskarsten.github.io/norwegian-laws/feeds/dept-landbruks--og-matdepartementet.xml" rel="self"/>
   <link href="https://sondreskarsten.github.io/norwegian-laws/"/>
-  <updated>2026-12-30T09:16:12Z</updated>
+  <updated>2026-12-31T09:17:38Z</updated>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/dept-landbruks--og-matdepartementet.xml</id>
   <author><name>Lovtidend</name></author>
   <subtitle>Endringer i lover og forskrifter under Landbruks- og matdepartementet</subtitle>
+<entry>
+  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2022-09-08-1573/forskrift/2026-12-19-3301</id>
+  <title>Endr. i legemiddelforskriften m.m.</title>
+  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2022-09-08-1573.html"/>
+  <updated>2026-12-30T00:00:00Z</updated>
+  <category term="§ 12-4" label="§ 12-4"/>
+  <summary>Ikrafttredelse: 2027-01-01
+Departement: Helse- og omsorgsdepartementet
+Endrer: forskrift/2009-12-18-1839,forskrift/2022-09-08-1573
+Lovtidend: 2026-1690
+Berørte paragrafer: § 12-4
+Hjemmel:Fastsatt av Helse- og omsorgsdepartementet 19. desember 2026 med hjemmel i lov 4. desember 1992 nr. 132 om legemidler m.v. (legemiddelloven) §§ 3, 10 og 18.</summary>
+</entry>
 <entry>
   <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2009-06-10-636/forskrift/2026-12-23-3221</id>
   <title>Forskrift om endring i forskrift om råvareprisutjevning for bearbeidede jordbruksvarer</title>
@@ -569,16 +582,5 @@ Departement: Landbruks- og matdepartementet
 Endrer: forskrift/2015-05-06-455
 Lovtidend: 2026-1200
 Hjemmel:Fastsatt av Mattilsynet 26. oktober 2026 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 9, § 12 og § 33, jf. delegeringsvedtak 19. desember 2003 nr. 1790 og delegeringsvedtak 5. mai 2004 nr. 884.EØS-henvisninger:EØS-avtalen vedlegg II kap. XV (fo</summary>
-</entry>
-<entry>
-  <id>https://sondreskarsten.github.io/norwegian-laws/feeds/forskrift/2022-04-06-633/forskrift/2026-10-29-2204</id>
-  <title>Endr. i dyreimportforskriften</title>
-  <link href="https://sondreskarsten.github.io/norwegian-laws/forskrifter/forskrift-2022-04-06-633.html"/>
-  <updated>2026-10-30T00:00:00Z</updated>
-  <summary>Ikrafttredelse: 2026-10-30
-Departement: Landbruks- og matdepartementet
-Endrer: forskrift/2022-04-06-633
-Lovtidend: 2026-1233
-Hjemmel:Fastsatt av Mattilsynet 29. oktober 2026 med hjemmel i lov 19. desember 2003 nr. 124 om matproduksjon og mattrygghet mv. (matloven) § 23 tredje ledd, jf. § 12 og § 19.EØS-henvisninger:EØS-avtalen vedlegg I kap. I innledende del nr. 7 (forordning (EU) 2026/2466).</summary>
 </entry>
 </feed>
